@@ -2,7 +2,8 @@ name: 메자닌 수집
 
 on:
   schedule:
-    - cron: "37 22 * * *"   # 매일 07:37 (한국시간)
+    - cron: "37 22 * * *"   # 매일 07:37 (한국시간) - 공시 수집
+    - cron: "17 5 * * 1-5"  # 평일 14:17 (한국시간) - 전일 종가가 올라온 뒤 주가 갱신
   workflow_dispatch:         # Actions 탭에서 수동 실행 버튼
 
 permissions:
@@ -26,6 +27,7 @@ jobs:
           MAIL_TO: ${{ secrets.MAIL_TO }}
           OUR_KEYWORDS: ${{ secrets.OUR_KEYWORDS }}
           SITE_URL: ${{ secrets.SITE_URL }}
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
       - name: 결과 저장
         if: always()   # 수집이 중간에 실패해도 받은 데까지는 저장
         run: |
