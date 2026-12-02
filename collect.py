@@ -777,35 +777,58 @@ HANGUL_LETTER = dict(zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ",
 
 def name_key(n: str) -> str:
     """회사명 비교용: 'HD현대마린솔루션' 과 '에이치디현대마린솔루션 주식회사' 를 같게 만든다."""
-    n = re.sub(r"\(.*?\)|주식회사|㈜|\(주\)|기명식|무기명식|보통주식?|우선주식?|종류주식?|주권|[\s.,·\-]", "", n)
+    n = re.sub(r"\(주\)|주식회사|㈜|\(.*?\)|기명식|무기명식|보통주식?|우선주식?|종류주식?|주권|[\s.,·\-\"“”'‘’]", "", n)
     return "".join(HANGUL_LETTER.get(ch, ch) for ch in n.upper())
 
 
+def clean_target(v: str) -> str:
+    """'발행회사가 보유한 "(주)안트로젠" 기명식 보통주' → '(주)안트로젠'."""
+    q = re.search(r"[\"“'‘]([^\"”'’]+)[\"”'’]", v)
+    if q:
+        v = q.group(1)
+    v = re.sub(r"발행회사가\s*보유(?:한|하고\s*있는)|발행\s*(?=기명식)|의?\s*기명식.*$|보통주.*$|우선주.*$|주권.*$", "", v)
+    v = re.sub(r"\(주\)|㈜|주식회사", "", v)
+    return v.strip(" ,.") or v
+
+
 def eb_target_name(html: str) -> str | None:
-    """EB 발행결정 원문의 '교환대상 | 종류 | ○○ 기명식 보통주'."""
-    _, tables = doc_tables(html)
+    """EB 발행결정 원문의 교환대상 회사명.
+    1순위: 표의 '교환대상 | 종류 | ○○ 기명식 보통주' 줄 (교환대상이 칸 이름 자체인 줄만)
+    2순위: 본문의 '교환대상주식(○○ 기명식 보통주)', '○○(이하 "대상회사")', '대상회사(○○)'"""
+    text, tables = doc_tables(html)
     for t in tables:
         for r in t:
-            j = "".join(r).replace(" ", "")
-            if "교환대상" in j and len(r) >= 2 and re.search(r"[가-힣A-Za-z]", r[-1]) and "종류" not in r[-1]:
-                v = r[-1].strip()
-                if v not in ("-",) and not re.fullmatch(r"[\d,.%]+", v):
-                    return v
+            cells = [c.strip() for c in r]
+            labels = [c.replace(" ", "") for c in cells]
+            if any(l in ("교환대상", "교환대상주식", "교환대상증권") for l in labels) and len(cells) >= 2:
+                v = cells[-1]
+                if v and v != "-" and len(v) <= 80 and not re.fullmatch(r"[\d,.%\s]+", v) and "가액" not in v:
+                    return clean_target(v)
+    t = re.sub(r"\s+", " ", text)
+    for pat in (r"교환대상\s*(?:주식|유가증권)?\s*\(\s*([^()]{2,40}?)\s*기명식",
+                r"대상회사\s*\(\s*([^()]{2,40}?(?:\(주\))?)\s*\)",
+                r"((?:주식회사\s*)?[가-힣A-Za-z0-9&]+(?:\(주\))?)\s*\(이하\s*[\"“']?\s*대상회사"):
+        m = re.search(pat, t)
+        if m:
+            return clean_target(m.group(1))
     return None
+
+
+EB_PARSER = 2  # 교환대상 읽는 방식을 고치면 올림 → 못 찾은 EB를 다시 읽는다
 
 
 def ensure_eb_targets(dart: Dart, deals: dict, names: dict[str, str]):
     """EB마다 교환대상 회사와 종목코드를 찾는다. names: name_key(회사명) → 종목코드."""
     n = 0
     for d in deals.values():
-        if d["kind"] != "EB" or d.get("target_name"):
+        if d["kind"] != "EB" or d.get("target_code") or d.get("target_checked") == EB_PARSER:
             continue
         try:
             t = eb_target_name(dart.document_text(d["rcept_no"]))
         except Exception as e:
             print(f"  EB 교환대상 실패 {d['corp']}: {e}")
             continue
-        d["target_name"] = t or "확인 안 됨"
+        d["target_name"], d["target_checked"] = t or "확인 안 됨", EB_PARSER
         k = name_key(t or "")
         if not t:
             continue
@@ -1030,7 +1053,7 @@ def main():
     save(store, deals, seen, backfill_done)
     try:
         need_codes = any(not d.get("stock_code") for d in deals.values())
-        need_eb = any(d["kind"] == "EB" and not d.get("target_name") for d in deals.values())
+        need_eb = any(d["kind"] == "EB" and not d.get("target_code") and d.get("target_checked") != EB_PARSER for d in deals.values())
         if need_codes or need_eb:
             by_code, by_name = dart.stock_codes()
             for d in deals.values():
