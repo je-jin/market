@@ -60,6 +60,8 @@
   label.row{display:flex;gap:10px;align-items:center;margin:8px 0}
   label.row span{min-width:190px}
   .empty{padding:30px;text-align:center;color:var(--sub)}
+  .pbar{display:inline-block;height:6px;border-radius:3px;vertical-align:middle;margin-right:6px;background:var(--line)}
+  .p-in{color:var(--ok);font-weight:600} .p-mid{color:var(--ink)} .p-out{color:var(--warn)}
   button.star{border:0;background:none;cursor:pointer;font-size:16px;color:var(--line);padding:0 2px;line-height:1}
   button.star.on{color:var(--ours)} button.star:hover{color:var(--ours)}
 </style>
@@ -72,6 +74,7 @@
 <nav id="nav">
   <button data-t="sum" class="on">요약</button>
   <button data-t="list">발행 목록</button>
+  <button data-t="px">주가 비교</button>
   <button data-t="rank">인수인 랭킹</button>
   <button data-t="ours">우리 회사 비교</button>
   <button data-t="set">설정</button>
@@ -91,6 +94,21 @@
     </div>
     <div class="tw"><table id="t-list"></table></div>
     <p class="note">☆를 누르면 우리 딜로 표시(키워드로 잡힌 건은 ★를 눌러 해제). 증권사가 먼저 인수한 뒤 넘겨받은 딜은 공시에 조합명이 없어 직접 표시해야 합니다. 회색 기울임 = 원문 서술에서 자동 추정한 값. 회사명을 누르면 DART 원문.</p>
+  </section>
+  <section id="px">
+    <div class="bar" id="p-period"></div>
+    <div class="bar" id="p-kind"></div>
+    <div class="bar">
+      <button class="chip" id="p-ours">우리 딜만</button>
+      <button class="chip" id="p-vc">신기술·VC 참여 건만</button>
+      <button class="chip" id="p-live">잔액 남은 건만</button>
+      <span class="sep"></span>
+      <input type="text" id="p-q" placeholder="회사 검색" size="14">
+      <span class="note" id="p-meta"></span>
+    </div>
+    <div class="cards" id="p-cards"></div>
+    <div class="tw"><table id="t-px"></table></div>
+    <p class="note">패리티 = 주가 ÷ 현재 전환가 × 100 (100 이상이면 전환하면 이익인 구간). 현재 전환가는 '전환가액의 조정' 공시를 반영한 값이고, 하한까지 여지 = 현재 전환가가 리픽싱 하한가보다 몇 % 높은지(0이면 더 내려갈 수 없음). 주가는 공공데이터포털의 전 영업일 종가이고, EB는 교환대상 회사 주가로 비교합니다. 잔액은 '전환청구권 행사' 공시의 미전환사채 잔액과 '만기전 취득결정' 공시의 취득 후 잔액 중 가장 최근 값입니다(마우스를 올리면 내역). 행사 공시는 누적 주식수가 일정 기준을 넘을 때만 나오므로 소액 전환은 늦게 반영될 수 있고, 회사가 사들인 사채를 다시 판 경우(재매각)는 아직 반영하지 않습니다.</p>
   </section>
   <section id="rank">
     <div class="bar" id="r-period"></div>
@@ -137,7 +155,8 @@ const store = { get(k,d){ try{const v=localStorage.getItem('mezz.'+k); return v=
 let S = Object.assign({ ours:'', call:50, ytm:2, put:24, refix:true, prem:false, alias:'' }, store.get('settings',{}));
 let MINE = new Set(store.get('mine', []));   // 직접 표시한 우리 딜 (key)
 let NOT_MINE = new Set(store.get('notmine', []));   // 키워드로 잡혔지만 우리 딜이 아닌 것
-let DEALS = [], UPDATED = '';
+let DEALS = [], UPDATED = '', PRICES = {date:null, px:{}};
+let PF = { period:'전체', kind:'전체', ours:false, vc:false, live:true, q:'', sort:'parity', dir:-1 };
 let LF = { kind:'전체', period:'최근 90일', vc:false, flag:false, ours:false, q:'', sort:'first_dt', dir:-1 };
 let RF = { period:'2026 누적', type:'신기술·VC', sel:null };
 
@@ -210,6 +229,7 @@ function renderSum(){
     <div class="cards">
       <div class="card"><div class="k">최근 30일 발행</div><div class="v">${fmt(c.n)}건</div><div class="s">${fmt(c.amt)}억</div></div>
       <div class="card"><div class="k">최근 30일 신기술·VC 참여</div><div class="v">${fmt(c.vc)}건</div><div class="s">${pct(c.vc,c.n)}</div></div>
+      <div class="card"><div class="k">주가가 전환가 이상</div><div class="v">${DEALS.filter(d=>parityOf(d)>=100).length}건</div><div class="s">${PRICES.date?'주가 '+PRICES.date+' 기준':'주가 데이터 없음'}</div></div>
       <div class="card"><div class="k">최근 30일 불리 조건</div><div class="v">${fmt(c.flagged)}건</div><div class="s">설정 기준</div></div>
       <div class="card"><div class="k">우리 회사 참여 (누적)</div><div class="v">${(oursKw().length||MINE.size)?fmt(st[0].ours)+'건':'—'}</div><div class="s">${(oursKw().length||MINE.size)?'':'설정에서 키워드 입력'}</div></div>
     </div>
@@ -231,7 +251,7 @@ function monthly(){
 /* ── 목록 ── */
 const COLS = [
   ['star','★'],['corp','회사'],['first_dt','공시일'],['market','시장'],['kind','종류'],['amount_eok','금액(억)','n'],
-  ['ytm','표면/만기(%)','n'],['tenor_y','만기','n'],['price','전환가(원)','n'],['refix_floor','리픽싱 하한','n'],
+  ['ytm','표면/만기(%)','n'],['tenor_y','만기','n'],['cur','전환가(원)','n'],['px','주가','n'],['parity','패리티','n'],['refix_floor','리픽싱 하한','n'],
   ['put_start_m','Put 시작','n'],['call_pct','Call','n'],['pay_date','납입일'],['investors','인수인'],['flags','불리 조건']
 ];
 function renderList(){
@@ -243,7 +263,8 @@ function renderList(){
   let a=DEALS.filter(d=>(LF.kind==='전체'||d.kind===LF.kind) && inPeriod(d,LF.period)
     && (!LF.vc||d.investors.some(i=>VC_TYPES.has(i.type))) && (!LF.flag||flagsOf(d).length) && (!LF.ours||isOurs(d))
     && (!q||d.corp.includes(q)||d.investors.some(i=>i.name.includes(q))));
-  const k=LF.sort; a.sort((x,y)=>{const u=x[k]??'', v=y[k]??''; return (u>v?1:u<v?-1:0)*LF.dir;});
+  const k=LF.sort; const val=d=>k==='cur'?curOf(d):k==='px'?pxOf(d):k==='parity'?parityOf(d):d[k];
+  a.sort((x,y)=>{const u=val(x)??-1e18, v=val(y)??-1e18; return (u>v?1:u<v?-1:0)*LF.dir;});
   $('#f-count').textContent=`${a.length}건 · ${fmt(a.reduce((s,d)=>s+(d.amount_eok||0),0))}억`;
   const est=v=>`<span class="est">${v}</span>`;
   $('#t-list').innerHTML=`<tr>${COLS.map(([k,l,c])=>`<th class="${c||''}" data-k="${k}">${l}${LF.sort===k?(LF.dir>0?' ▲':' ▼'):''}</th>`).join('')}</tr>`+
@@ -255,7 +276,8 @@ function renderList(){
         <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=${d.rcept_no}" target="_blank" rel="noopener">${d.corp}</a>${d.corrections?` <span class="note">정정${d.corrections}</span>`:''}${o?' <span class="tag t-ours">우리</span>':''}</td>
         <td>${d.first_dt.slice(2)}</td><td>${d.market}</td><td>${d.kind} ${d.round??''}회</td>
         <td class="n">${fmt(d.amount_eok)}</td><td class="n">${d.coupon??'-'}/${d.ytm??'-'}</td>
-        <td class="n">${d.tenor_y>=30?'영구':d.tenor_y!=null?d.tenor_y+'년':'-'}</td><td class="n">${fmt(d.price)}</td>
+        <td class="n">${d.tenor_y>=30?'영구':d.tenor_y!=null?d.tenor_y+'년':'-'}</td><td class="n" title="${adjTitle(d)}">${fmt(curOf(d))}${d.adjustments&&d.adjustments.length?` <span class="note">▼${d.adjustments.length}</span>`:''}</td>
+        <td class="n">${fmt(pxOf(d))}</td><td class="n">${parityCell(parityOf(d))}</td>
         <td class="n">${d.refix_floor!=null?d.refix_floor+'%':(d.kind==='EB'?'-':'없음')}</td>
         <td class="n">${d.put===false?est('없음'):d.put_start_m!=null?est(d.put_start_m+'M'):'-'}</td>
         <td class="n">${d.call===false?est('없음'):d.call_pct!=null?est(d.call_pct+'%'+(d.call_ytc!=null?' · YTC '+d.call_ytc+'%':'')):d.call?est('있음'):'-'}</td>
@@ -266,6 +288,59 @@ function renderList(){
   $('#t-list').querySelectorAll('button.star').forEach(b=>b.onclick=()=>toggleMine(b.dataset.key));
   $('#t-list').querySelectorAll('th').forEach(th=>th.onclick=()=>{const k=th.dataset.k; if(k==='investors'||k==='flags'||k==='star')return;
     LF.dir = LF.sort===k ? -LF.dir : -1; LF.sort=k; renderList();});
+}
+
+/* ── 주가 비교 ── */
+const curOf = d => d.price_now ?? d.price ?? null;                 // 조정 공시를 반영한 현재 전환가
+// EB는 교환대상 회사 주가, 나머지는 발행회사 주가
+const pxCodeOf = d => d.kind==='EB' ? (d.target_code || null) : d.stock_code;
+const pxOf = d => { const c=pxCodeOf(d); return (c && PRICES.px) ? (PRICES.px[c] ?? null) : null; };
+const faceOf = d => d.amount_eok ? d.amount_eok*1e8 : null;
+const balOf = d => d.balance ?? faceOf(d);                          // 공시로 확인된 잔액이 없으면 발행액 그대로
+const balPctOf = d => { const f=faceOf(d), b=balOf(d); return f&&b!=null ? b/f*100 : null; };
+const evTitle = d => (d.events||[]).map(e=>`${e.dt} ${e.type}${e.amt?' '+fmt(e.amt/1e8,1)+'억':''}${e.bal!=null?' → 잔액 '+fmt(e.bal/1e8,1)+'억':''}${e.plan?' ('+e.plan+')':''}${e.sellers&&e.sellers.length?' 매도: '+e.sellers.join(', '):''}`).join('\n') || '전환·만기전 취득 공시 없음';
+const targetShort = d => (d.target_name||'').replace(/주식회사|\(주\)|㈜|기명식|무기명식|보통주식?|우선주식?|\s+/g,' ').trim();
+const parityOf = d => { const c=curOf(d), p=pxOf(d); return c&&p ? p/c*100 : null; };
+const floorPxOf = d => d.refix_floor!=null && d.price ? d.price*d.refix_floor/100 : null;
+const roomOf = d => { const c=curOf(d), f=floorPxOf(d); return c&&f ? Math.max(0,(c-f)/c*100) : null; };
+const adjTitle = d => (d.adjustments||[]).map(h=>`${h.dt}: ${fmt(h.before)} → ${fmt(h.after)} (${h.reason||''})`).join('\n') || '조정 공시 없음';
+function parityCell(v){ if(v==null) return '-'; const c=v>=100?'p-in':v>=70?'p-mid':'p-out'; return `<span class="${c}">${fmt(v,0)}</span>`; }
+function renderPx(){
+  const months=[...new Set(DEALS.map(d=>d.first_dt.slice(0,7)))].sort().reverse();
+  chips($('#p-period'),['전체','최근 90일','최근 30일',...months],PF.period,v=>{PF.period=v;renderPx();});
+  chips($('#p-kind'),['전체','CB','BW','EB'],PF.kind,v=>{PF.kind=v;renderPx();});
+  ['ours','vc','live'].forEach(k=>$('#p-'+k).classList.toggle('on',PF[k]));
+  $('#p-meta').textContent = PRICES.date ? `주가 기준일 ${PRICES.date}` : '주가 데이터 없음 (DATA_GO_KR_KEY 설정 필요)';
+  const q=PF.q.trim();
+  const a=DEALS.filter(d=>inPeriod(d,PF.period) && (PF.kind==='전체'||d.kind===PF.kind) && (!PF.ours||isOurs(d))
+    && (!PF.vc||d.investors.some(i=>VC_TYPES.has(i.type))) && (!PF.live||balOf(d)==null||balOf(d)>0) && (!q||d.corp.includes(q)||targetShort(d).includes(q)));
+  const B=[['패리티 130 이상',v=>v>=130],['100 ~ 130',v=>v>=100&&v<130],['70 ~ 100',v=>v>=70&&v<100],['70 미만',v=>v<70]];
+  const withP=a.filter(d=>parityOf(d)!=null);
+  const adjN=a.filter(d=>d.adjustments&&d.adjustments.length).length, floorN=a.filter(d=>roomOf(d)===0).length;
+  $('#p-cards').innerHTML = B.map(([k,f])=>{const n=withP.filter(d=>f(parityOf(d))).length;
+      return `<div class="card"><div class="k">${k}</div><div class="v">${n}건</div><div class="s">${pct(n,withP.length)}</div></div>`}).join('')
+    + `<div class="card"><div class="k">전환가 하향 조정됨</div><div class="v">${adjN}건</div><div class="s">하한 도달 ${floorN}건</div></div>`
+    + `<div class="card"><div class="k">일부·전부 소진</div><div class="v">${a.filter(d=>d.balance!=null&&balPctOf(d)<100).length}건</div><div class="s">전액 소진 ${DEALS.filter(d=>d.balance===0).length}건 (전체)</div></div>`;
+  const k=PF.sort, val=d=>({parity:parityOf(d), room:roomOf(d), cur:curOf(d), px:pxOf(d), floor:floorPxOf(d), adj:(d.adjustments||[]).length, bal:balOf(d)})[k] ?? d[k];
+  a.sort((x,y)=>{const u=val(x)??-1e18, v=val(y)??-1e18; return (u>v?1:u<v?-1:0)*PF.dir;});
+  const H=[['corp','회사'],['first_dt','공시일'],['kind','종류'],['amount_eok','발행(억)','n'],['bal','잔액(억)','n'],['price','최초 전환가','n'],['cur','현재 전환가','n'],['adj','조정','n'],
+           ['floor','하한가','n'],['room','하한까지 여지','n'],['px','주가','n'],['parity','패리티','n'],['put_start_m','Put 시작','n']];
+  $('#t-px').innerHTML=`<tr>${H.map(([k,l,c])=>`<th class="${c||''}" data-k="${k}">${l}${PF.sort===k?(PF.dir>0?' ▲':' ▼'):''}</th>`).join('')}</tr>`+
+    (a.length? a.map(d=>{const v=parityOf(d), r=roomOf(d), n=(d.adjustments||[]).length;
+      return `<tr class="${isOurs(d)?'ours':''}">
+        <td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=${d.rcept_no}" target="_blank" rel="noopener">${d.corp}</a>${isOurs(d)?' <span class="tag t-ours">우리</span>':''}</td>
+        <td>${d.first_dt.slice(2)}</td><td>${d.kind} ${d.round??''}회${d.kind==='EB'&&d.target_name&&!d.target_self?`<br><span class="note" title="${d.target_name}">→ ${targetShort(d)}${d.target_code?'':' (코드 미확인)'}</span>`:''}</td><td class="n">${fmt(d.amount_eok)}</td>
+        <td class="n" title="${evTitle(d)}">${d.balance!=null?`${fmt(d.balance/1e8,1)} <span class="note">${fmt(balPctOf(d),0)}%</span>`:'<span class="note">변동 공시 없음</span>'}</td>
+        <td class="n">${fmt(d.price)}</td>
+        <td class="n" title="${adjTitle(d)}">${fmt(curOf(d))}</td>
+        <td class="n" title="${adjTitle(d)}">${n?`${n}회 <span class="note">${(d.price_now_dt||'').slice(2)}</span>`:'-'}</td>
+        <td class="n">${fmt(floorPxOf(d))}</td>
+        <td class="n">${r==null?(d.kind==='EB'?'-':'리픽싱 없음'):r===0?'<span class="tag t-warn">하한 도달</span>':fmt(r,0)+'%'}</td>
+        <td class="n">${fmt(pxOf(d))}</td>
+        <td class="n">${v==null?'-':`<span class="pbar" style="width:${Math.min(80,Math.round(v/2))}px;background:${v>=100?'var(--ok)':v>=70?'var(--accent)':'var(--warn)'}"></span>${parityCell(v)}`}</td>
+        <td class="n est">${d.put_start_m!=null?d.put_start_m+'M':'-'}</td></tr>`}).join('')
+     : `<tr><td colspan="${H.length}" class="empty">조건에 맞는 건이 없습니다</td></tr>`);
+  $('#t-px').querySelectorAll('th').forEach(th=>th.onclick=()=>{const k=th.dataset.k; PF.dir = PF.sort===k ? -PF.dir : -1; PF.sort=k; renderPx();});
 }
 
 /* ── 랭킹 ── */
@@ -337,7 +412,7 @@ function bindSettings(){
       store.set('settings',S); renderAll(); }; }
 }
 
-function renderAll(){ renderSum(); renderList(); renderRank(); renderOurs();
+function renderAll(){ renderSum(); renderList(); renderPx(); renderRank(); renderOurs();
   const sm=$('#s-mine'); if(sm) sm.textContent = `직접 표시한 딜 ${MINE.size}건 · 키워드에서 제외한 딜 ${NOT_MINE.size}건`; }
 
 $('#nav').onclick=e=>{ const t=e.target.dataset.t; if(!t) return;
@@ -345,6 +420,8 @@ $('#nav').onclick=e=>{ const t=e.target.dataset.t; if(!t) return;
   document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===t)); };
 ['vc','flag','ours'].forEach(k=>$('#f-'+k).onclick=()=>{LF[k]=!LF[k];renderList();});
 $('#f-q').oninput=e=>{LF.q=e.target.value;renderList();};
+['ours','vc','live'].forEach(k=>$('#p-'+k).onclick=()=>{PF[k]=!PF[k];renderPx();});
+$('#p-q').oninput=e=>{PF.q=e.target.value;renderPx();};
 
 async function load(){
   let data = window.__DATA__;
@@ -352,6 +429,7 @@ async function load(){
     catch(e){ $('#meta').textContent='데이터가 아직 없습니다. GitHub Actions에서 첫 수집을 실행해 주세요.'; return; } }
   UPDATED = data.updated||'';
   DEALS = Object.values(data.deals).filter(d=>!d.withdrawn);
+  PRICES = data.prices || PRICES;
   $('#meta').textContent=`유가·코스닥 CB·BW·EB 발행결정 · DART 자동 수집 · ${DEALS.length}건 · 갱신 ${UPDATED}`;
   bindSettings(); renderAll();
 }
