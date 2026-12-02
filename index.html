@@ -41,9 +41,13 @@
   .sep{width:1px;height:20px;background:var(--line);margin:0 4px}
   input[type=text],input[type=number]{font:inherit;border:1px solid var(--line);border-radius:7px;padding:5px 9px;background:var(--card);color:var(--ink)}
   .tw{overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:10px}
+  /* 큰 표는 페이지와 함께 스크롤하고 머리글을 탭 바로 아래에 고정 (가로로 넓으면 페이지가 가로 스크롤) */
+  .tw.pin{overflow:visible}
+  .tw.pin th{top:var(--navh,42px)}
   table{border-collapse:collapse;width:100%;font-size:13px}
   th,td{padding:7px 9px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
-  th{position:sticky;top:0;background:var(--card);font-weight:600;color:var(--sub);cursor:pointer;font-size:12.5px}
+  th{position:sticky;top:0;z-index:2;background:var(--card);font-weight:600;color:var(--sub);cursor:pointer;font-size:12.5px;
+     box-shadow:inset 0 -1px 0 var(--line)}
   td.n,th.n{text-align:right}
   td.inv{white-space:normal;min-width:220px;max-width:340px;font-size:12.5px}
   tr.ours td{background:var(--ours-soft)}
@@ -92,7 +96,7 @@
       <input type="text" id="f-q" placeholder="회사·인수인 검색" size="18">
       <span class="note" id="f-count"></span>
     </div>
-    <div class="tw"><table id="t-list"></table></div>
+    <div class="tw pin"><table id="t-list"></table></div>
     <p class="note">☆를 누르면 우리 딜로 표시(키워드로 잡힌 건은 ★를 눌러 해제). 증권사가 먼저 인수한 뒤 넘겨받은 딜은 공시에 조합명이 없어 직접 표시해야 합니다. 회색 기울임 = 원문 서술에서 자동 추정한 값. 회사명을 누르면 DART 원문.</p>
   </section>
   <section id="px">
@@ -106,14 +110,14 @@
       <span class="note" id="p-meta"></span>
     </div>
     <div class="cards" id="p-cards"></div>
-    <div class="tw"><table id="t-px"></table></div>
+    <div class="tw pin"><table id="t-px"></table></div>
     <p class="note">패리티 = 주가 ÷ 현재 전환가 × 100 (100 이상이면 전환하면 이익인 구간). 현재 전환가는 '전환가액의 조정' 공시를 반영한 값이고, 하한까지 여지 = 현재 전환가가 리픽싱 하한가보다 몇 % 높은지(0이면 더 내려갈 수 없음). 주가는 공공데이터포털의 전 영업일 종가이고, EB는 교환대상 회사 주가로 비교합니다. 이미 전환·상환된 사채도 목록에 남아 있습니다(잔액은 추적하지 않음).</p>
   </section>
   <section id="rank">
     <div class="bar" id="r-period"></div>
     <div class="bar" id="r-type"></div>
     <div class="grid2">
-      <div class="panel"><h2>운용사별</h2><div class="tw"><table id="t-rank"></table></div>
+      <div class="panel"><h2>운용사별</h2><div class="tw pin"><table id="t-rank"></table></div>
         <p class="note">공시의 업무집행조합원(업무집행사원)·집합투자업자 기준으로 묶었습니다. 공동 GP 조합은 양쪽에 1건씩 셉니다. 공시에 정보가 없으면 조합명 앞머리로 추정합니다. 같은 회사가 다른 이름으로 나오면(예: 엔에이치투자증권 / NH투자증권) 설정에서 별칭으로 합치세요.</p></div>
       <div class="panel"><h2 id="co-title">함께 들어간 곳</h2><div id="co"></div></div>
     </div>
@@ -408,6 +412,8 @@ function bindSettings(){
 function renderAll(){ renderSum(); renderList(); renderPx(); renderRank(); renderOurs();
   const sm=$('#s-mine'); if(sm) sm.textContent = `직접 표시한 딜 ${MINE.size}건 · 키워드에서 제외한 딜 ${NOT_MINE.size}건`; }
 
+const setNavH=()=>document.documentElement.style.setProperty('--navh', $('#nav').offsetHeight+'px');
+setNavH(); window.addEventListener('resize', setNavH);
 $('#nav').onclick=e=>{ const t=e.target.dataset.t; if(!t) return;
   document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.t===t));
   document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===t)); };
