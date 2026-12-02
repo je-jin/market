@@ -6,5 +6,6 @@
     "ytm_min": 2,
     "put_start_max_m": 24
   },
-  "group_aliases": {}
+  "group_aliases": {},
+  "track_balance": false
 }

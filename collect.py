@@ -472,13 +472,37 @@ def investor_group(name: str) -> str:
 
 
 # ───────────────────────── 한 건 처리 ─────────────────────────
+def fields_from_text(text: str) -> dict:
+    """구조화 API가 비어 있을 때 원문 본문에서 핵심 항목을 직접 읽는다."""
+    t = re.sub(r"\s+", " ", text)
+    def g(pat):
+        m = re.search(pat, t)
+        return m.group(1) if m else None
+    return {
+        "bd_tm": g(r"사채의\s*종류\s*회차\s*(\d+)"),
+        "bd_fta": g(r"사채의\s*권면\s*\(전자등록\)\s*총액\s*\(원\)\s*([\d,]+)"),
+        "bd_intr_ex": g(r"표면이자율\s*\(%\)\s*([\d.]+)"),
+        "bd_intr_sf": g(r"만기이자율\s*\(%\)\s*([\d.]+)"),
+        "bd_mtd": g(r"사채만기일\s*(\d{4}\s*년\s*\d{1,2}\s*월\s*\d{1,2}\s*일|\d{4}-\d{2}-\d{2})"),
+        "cv_prc": g(r"(?:전환|교환|행사)\s*가액\s*\(원\s*/\s*주\)\s*([\d,]+)"),
+        "pymd": g(r"납입일\s*(\d{4}\s*년\s*\d{1,2}\s*월\s*\d{1,2}\s*일|\d{4}-\d{2}-\d{2})"),
+        "act_mktprcfl_cvprc_lwtrsprc": g(r"최저\s*조정가액\s*\(원\)\s*([\d,]+)"),
+    }
+
+
 def build_deal(dart: Dart, rep: dict, kind: str) -> dict | None:
     api = KINDS[kind][1]
     rows = dart.decision(api, rep["corp_code"], rep["rcept_dt"])
-    row = next((r for r in rows if r.get("rcept_no") == rep["rcept_no"]), rows[-1] if rows else None)
-    if not row:
-        print(f"  상세 없음: {rep['corp_name']} {rep['rcept_no']}")
-        return None
+    row = next((r for r in rows if r.get("rcept_no") == rep["rcept_no"]), None) or {}
+    html = dart.document_text(rep["rcept_no"])
+    text, tables = doc_tables(html) if html else ("", [])
+    # 구조화 API가 비었거나 다른 건이면 원문에서 채운다
+    if not num(row.get("bd_fta")) or not row.get("bd_tm"):
+        alt = fields_from_text(text)
+        row = {**row, **{k: v for k, v in alt.items() if v and not num(row.get(k)) and row.get(k) in (None, "", "-")}}
+        if not alt.get("bd_fta") and not rows:
+            print(f"  상세 없음: {rep['corp_name']} {rep['rcept_no']}")
+            return None
 
     amount = num(pick(row, "bd_fta"))
     price = num(pick(row, "cv_prc", "ex_prc", "exrqpd_prc"))
@@ -486,8 +510,6 @@ def build_deal(dart: Dart, rep: dict, kind: str) -> dict | None:
     pay = ymd(pick(row, "pymd"))
     mat = ymd(pick(row, "bd_mtd"))
 
-    html = dart.document_text(rep["rcept_no"])
-    text, tables = doc_tables(html) if html else ("", [])
     invs = resolve_investors(investors_from_tables(tables), fund_map_from_tables(tables), gp_map_from_tables(tables))
     opts = parse_options(text, pay)
 
@@ -704,7 +726,8 @@ def apply_early(deals: dict, rep: dict, info: dict) -> int:
 def collect_events(dart: Dart, store: dict, deals: dict, today: date):
     """전환가액 조정·전환청구권 행사·만기전 취득 공시를 사채별로 기록.
     처음 한 번은 사채를 발행한 회사별로 전체 기간을, 그 뒤로는 최근 며칠만 훑는다."""
-    want = lambda n: REFIX_NAME.search(n) or EARLY_NAME.search(n) or (EXER_NAME.search(n) and "전환주식" not in n)
+    track_bal = CONFIG.get("track_balance", False)   # 잔액(행사·만기전취득)은 설정으로 켤 때만
+    want = lambda n: REFIX_NAME.search(n) or (track_bal and (EARLY_NAME.search(n) or (EXER_NAME.search(n) and "전환주식" not in n)))
     eseen = set(store.get("event_seen", []))
     done = set(store.get("event_corps_done", []))
     corps = {d["corp_code"] for d in deals.values()}
@@ -714,12 +737,13 @@ def collect_events(dart: Dart, store: dict, deals: dict, today: date):
     if todo:
         print(f"사채 관련 공시(조정·행사·만기전취득): 회사 {len(todo)}곳 처음부터 조회")
     for i, c in enumerate(todo):
-        reports += [r for r in dart.list_range(start, today, corp_code=c) if want(r["report_nm"])]
+        filt = {} if track_bal else {"pblntf_ty": "I"}
+        reports += [r for r in dart.list_range(start, today, corp_code=c, **filt) if want(r["report_nm"])]
         done.add(c)
         if i % 50 == 49:
             store["event_corps_done"] = sorted(done)
     lb = today - timedelta(days=CONFIG.get("lookback_days", 10))
-    for filt in ({"pblntf_ty": "I"}, {"pblntf_detail_ty": "B001"}):
+    for filt in ({"pblntf_ty": "I"}, {"pblntf_detail_ty": "B001"}) if track_bal else ({"pblntf_ty": "I"},):
         reports += [r for r in dart.list_range(lb, today, **filt) if r["corp_code"] in corps and want(r["report_nm"])]
     cnt = {"조정": 0, "행사": 0, "만기전취득": 0}
     for rep in sorted({r["rcept_no"]: r for r in reports}.values(), key=lambda r: r["rcept_no"]):
@@ -743,7 +767,7 @@ def collect_events(dart: Dart, store: dict, deals: dict, today: date):
             continue
         eseen.add(rep["rcept_no"])
     store["event_seen"], store["event_corps_done"] = sorted(eseen), sorted(done)
-    print(f"반영: 전환가 조정 {cnt['조정']}건, 행사·잔액 {cnt['행사']}건, 만기전 취득 {cnt['만기전취득']}건")
+    print(f"반영: 전환가 조정 {cnt['조정']}건" + (f", 행사·잔액 {cnt['행사']}건, 만기전 취득 {cnt['만기전취득']}건" if track_bal else ""))
 
 
 # ───────────────────────── EB 교환대상 ─────────────────────────
@@ -908,6 +932,31 @@ def propagate_gps(deals: dict) -> int:
     return fixed
 
 
+def repair_blank(dart: Dart, deals: dict) -> int:
+    """금액·회차가 비어 저장된 건을 원문으로 다시 만든다 (키가 바뀌면 옮김)."""
+    fixed = 0
+    for key, d in list(deals.items()):
+        if d.get("amount_eok") is not None and d.get("round") not in (None, "", "-"):
+            continue
+        rep = {"rcept_no": d["rcept_no"], "corp_code": d["corp_code"], "corp_name": d["corp"],
+               "corp_cls": {"유가": "Y", "코스닥": "K"}.get(d["market"], d["market"]),
+               "rcept_dt": d["rcept_no"][:8], "report_nm": "", "stock_code": d.get("stock_code")}
+        try:
+            nd = build_deal(dart, rep, d["kind"])
+        except Exception as e:
+            print(f"  보완 실패 {d['corp']}: {e}")
+            continue
+        if not nd or nd.get("amount_eok") is None:
+            continue
+        for k in ("first_dt", "corrections", "adjustments", "price_now", "price_now_dt", "events", "target_name", "target_code", "target_self"):
+            if k in d:
+                nd[k] = d[k]
+        del deals[key]
+        deals[nd["key"]] = nd
+        fixed += 1
+    return fixed
+
+
 def save(store: dict, deals: dict, seen: set, backfill_done: bool):
     store.update({"version": DATA_VERSION, "updated": datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
                   "backfill_done": backfill_done, "deals": deals, "seen": sorted(seen)})
@@ -968,6 +1017,12 @@ def main():
         save(store, deals, seen, backfill_done)
 
     # 아래는 부가 정보라 실패해도 위에서 저장한 발행 데이터에는 영향이 없다
+    try:
+        n = repair_blank(dart, deals)
+        if n:
+            print(f"빈 항목 원문으로 보완 {n}건")
+    except Exception as e:
+        print(f"빈 항목 보완 실패: {e}")
     try:
         collect_events(dart, store, deals, today)
     except Exception as e:
