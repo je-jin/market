@@ -1,6 +1,6 @@
 {
 "version": 4,
-"updated": "2026-12-02 09:11",
+"updated": "2026-12-02 09:33",
 "backfill_done": true,
 "deals": {
 "01336762-CB-5": {
@@ -48,7 +48,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "347700"
 },
 "01594791-CB-2": {
 "key": "01594791-CB-2",
@@ -407,7 +408,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "459510"
 },
 "00769158-CB-5": {
 "key": "00769158-CB-5",
@@ -454,7 +456,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "272110"
 },
 "00367482-CB-15": {
 "key": "00367482-CB-15",
@@ -501,7 +504,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "069540"
 },
 "00543107-EB-10": {
 "key": "00543107-EB-10",
@@ -548,7 +552,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "080580",
+"target_name": "교환대상 주식 1주로 교환되는 가격인 교환가액은 \"증권의 발행 및 공시등에 관한 규정 제5-22조\"을 준용하여 본 사채 발행을 결의한 이사회결의일 전일을 기산일로 하여 다음 각목의 가액 중 높은 가액을 기준주가로 하여, 기준주가의 110%를 최초 교환가액으로 하되 원단위 미만은 절상한다. ① 1개월 가중산술평균주가, 1주일 가중산술평균주가 및 최근일 가중산술평균주가를 산술평균한가액 ② 최근일 가중산술평균주가",
+"target_code": null,
+"target_self": false
 },
 "00918222-CB-12": {
 "key": "00918222-CB-12",
@@ -795,7 +803,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-08-19",
+"before": 13534.0,
+"after": 9474.0,
+"reason": "시가 하락에 따른 전환가액 조정",
+"rcept_no": "20260819900332"
+}
+],
+"price_now": 9474.0,
+"price_now_dt": "2026-08-19",
+"stock_code": "156100"
 },
 "01035368-EB-2": {
 "key": "01035368-EB-2",
@@ -842,7 +862,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "425420",
+"target_name": "본 교환사채 발행을 위한 이사회 결의일 전일을 기산일로 하여 그 기산일로부터 소급하여 산정한 다음 각 호의 가액 중 가장 높은 가액을 기준가격으로 하여, 기준가격의 110%에 해당하는 가액을 최초 교환가액으로 하되 호가 단위 미만은 절상한다. 단, 교환가액이 교환대상 주식의 액면가 미만일 경우에는 교환대상 주식의 액면가를 교환가액으로 한다. 가. 교환대상주식의 1개월 가중산술평균주가, 1주일 가중산술평균주가, 최근일 가중산술평균주가를 산술 평균한 금액.나. 교환대상 주식의 최근일 가중산술평균주가.",
+"target_code": null,
+"target_self": false
 },
 "00233653-EB-49": {
 "key": "00233653-EB-49",
@@ -1025,7 +1049,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "034830",
+"target_name": "교환가액은 본 사채 발행을 위한 발행회사의 이사회결의일 전 영업일인 2026년 01월 14일을 기산일로 하여, 그 기산일로부터 소급 산정한 아래 항목의 가액 중 높은 가액을 기준주가로 하여, 기준주가의 110%를 최초 교환가액으로 하되 원단위 미만은 절상한다. (1) 교환대상 주식의 1개월 가중산술평균주가(가중산술평균주가는 해당 기간 동안 한국거래소에서 거래된 교환대상 주식의 총 거래금액을 총 거래량으로 나눈 가격을 말한다.), 1주일 가중산술평균주가 및 기산일 가중산술평균주가를 산술평균한 가액 (2) 교환대상 주식의 기산일 가중산술평균주가",
+"target_code": null,
+"target_self": false
 },
 "01573381-CB-3": {
 "key": "01573381-CB-3",
@@ -1072,7 +1100,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "412350"
 },
 "00129989-CB-68": {
 "key": "00129989-CB-68",
@@ -1119,7 +1148,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "005070"
 },
 "01265251-CB-3": {
 "key": "01265251-CB-3",
@@ -1166,7 +1196,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "291650"
 },
 "01253636-CB-3": {
 "key": "01253636-CB-3",
@@ -1405,7 +1436,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "435570"
 },
 "01435489-EB-3": {
 "key": "01435489-EB-3",
@@ -1482,7 +1514,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "382900",
+"target_name": "교환가격은 본 사채 발행을 위한 발행회사의 이사회결의일 전 영업일인 2026년 01월 16일을 기산일로 하여, 그 기산일로부터 소급 산정한 아래 항목의 가액 중 높은 가액에 23.0%를 할증한 금액으로 하되, 원단위 미만은 절상한다. (1) 교환대상 주식의 1개월 가중산술평균주가(가중산술평균주가는 해당 기간 동안 한국거래소에서 거래된 교환대상 주식의 총 거래금액을 총 거래량으로 나눈 가격을 말한다), 1주일 가중산술평균주가 및 기산일 가중산술평균주가를 산술평균한 가액 (2) 교환대상 주식의 기산일 가중산술평균주가",
+"target_code": null,
+"target_self": false
 },
 "00120872-EB-1": {
 "key": "00120872-EB-1",
@@ -1587,7 +1623,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "001080",
+"target_name": "한국선재 주식회사 기명식 보통주식",
+"target_code": "025550",
+"target_self": false
 },
 "01011526-CB-16": {
 "key": "01011526-CB-16",
@@ -1634,7 +1674,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-08-30",
+"before": 63833.0,
+"after": 44700.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20260831900215"
+}
+],
+"price_now": 44700.0,
+"price_now_dt": "2026-08-30",
+"stock_code": "348370"
 },
 "00479705-CB-11": {
 "key": "00479705-CB-11",
@@ -1753,7 +1805,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "079190"
 },
 "01169434-CB-7": {
 "key": "01169434-CB-7",
@@ -1818,7 +1871,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-07-30",
+"before": 194.0,
+"after": 6800.0,
+"reason": "- 조정근거 1) 회사가 주식배당, 본 전환사채 전환가액을 하회하는 발행가격으로 유상증자 또는 주식관련사채(전환사채, 신주인수권부사채, 교환사채",
+"rcept_no": "20260730900248"
+}
+],
+"price_now": 6800.0,
+"price_now_dt": "2026-07-30",
+"stock_code": "900300"
 },
 "00107677-CB-5": {
 "key": "00107677-CB-5",
@@ -1866,7 +1931,26 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-08-06",
+"before": 17447.0,
+"after": 12213.0,
+"reason": "1. 조정 근거 가. 본 사채를 소유한 자가 전환권 행사청구를 하기 이전에, 발행회사가 시가를 하회하는 발행가액으로 유상증자, 주식배당 및 준비",
+"rcept_no": "20260806800326"
+},
+{
+"dt": "2026-11-05",
+"before": 12213.0,
+"after": 6116.0,
+"reason": "1. 조정근거 가. 본 사채를 소유한 자가 전환청구를 하기 전에 발행회사가 본 사채의 직전 전환가액을 하회하는 발행가액으로 유상증자를 하는 경우",
+"rcept_no": "20261106800725"
+}
+],
+"price_now": 6116.0,
+"price_now_dt": "2026-11-05",
+"stock_code": "002070"
 },
 "00406037-CB-4": {
 "key": "00406037-CB-4",
@@ -1913,7 +1997,26 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-06-30",
+"before": 456.0,
+"after": 320.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20260630901370"
+},
+{
+"dt": "2026-11-30",
+"before": 320.0,
+"after": 2329.0,
+"reason": "시가 변동에 따른 전환가액 조정",
+"rcept_no": "20261130901259"
+}
+],
+"price_now": 2329.0,
+"price_now_dt": "2026-11-30",
+"stock_code": "083660"
 },
 "00141404-CB-3": {
 "key": "00141404-CB-3",
@@ -1960,7 +2063,33 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-05-08",
+"before": 847.0,
+"after": 10164.0,
+"reason": "1. 조정근거 : 블루산업개발(주) 제3회 무기명식 이권부 무보증 사모 전환사채 인수계약서 제10조 제2항 제3호 다목 가. 본 사채권을 소유한",
+"rcept_no": "20260508801197"
+},
+{
+"dt": "2026-06-30",
+"before": 2033.0,
+"after": 1441.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20260701801099"
+},
+{
+"dt": "2026-11-30",
+"before": 7205.0,
+"after": 6200.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20261130801109"
+}
+],
+"price_now": 6200.0,
+"price_now_dt": "2026-11-30",
+"stock_code": "006740"
 },
 "00799539-EB-4": {
 "key": "00799539-EB-4",
@@ -2078,7 +2207,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "122310",
+"target_name": "교환가격은 본 사채 발행을 위한 발행회사의 이사회결의일 전 영업일인 2026년 01월 21일을 기산일로 하여, 그 기산일로부터 소급 산정한 아래 항목의 가액 중 높은 가액에 20%를 할증한 금액으로 하되, 원단위 미만은 절상한다.(1) 교환대상 주식의 1개월 가중산술평균주가(가중산술평균주가는 해당 기간 동안 한국거래소에서 거래된 교환대상 주식의 총 거래금액을 총 거래량으로 나눈 가격을 말한다.), 1주일 가중산술평균주가 및 최근일 가중산술평균주가를 산술평균한 가액 (2) 교환대상 주식의 최근일 가중산술평균주가",
+"target_code": null,
+"target_self": false
 },
 "00130879-CB-24": {
 "key": "00130879-CB-24",
@@ -2127,7 +2260,26 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-04-29",
+"before": 146.0,
+"after": 1460.0,
+"reason": "1)조정근거 가. 본 사채권을 소유한 자가 전환청구를 하기 전에 발행회사가 시가를 하회하는 발행가액으로 유상증자, 주식배당 및 준비금의 자본전입",
+"rcept_no": "20260429801157"
+},
+{
+"dt": "2026-08-31",
+"before": 1460.0,
+"after": 1279.0,
+"reason": "1)조정근거 가. 본 사채권을 소유한 자가 전환청구를 하기 전에 발행회사가 시가를 하회하는 발행가액으로 유상증자, 주식배당 및 준비금의 자본전입",
+"rcept_no": "20260831800449"
+}
+],
+"price_now": 1279.0,
+"price_now_dt": "2026-08-31",
+"stock_code": "004410"
 },
 "00365590-EB-16": {
 "key": "00365590-EB-16",
@@ -2211,7 +2363,36 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-05-20",
+"before": 56363.0,
+"after": 53045.0,
+"reason": "시가하락에 따른 교환가액 조정",
+"rcept_no": "20260521900511"
+},
+{
+"dt": "2026-08-20",
+"before": 53045.0,
+"after": 41999.0,
+"reason": "시가하락에 따른 교환가액 조정",
+"rcept_no": "20260820900342"
+},
+{
+"dt": "2026-11-20",
+"before": 41999.0,
+"after": 39455.0,
+"reason": "시가하락에 따른 교환가액 조정",
+"rcept_no": "20261120900769"
+}
+],
+"price_now": 39455.0,
+"price_now_dt": "2026-11-20",
+"stock_code": "067630",
+"target_name": "에이치엘비 주식회사 기명식 보통주식",
+"target_code": "028300",
+"target_self": false
 },
 "01011526-CB-17": {
 "key": "01011526-CB-17",
@@ -2248,7 +2429,19 @@
 "call_ytc"
 ],
 "corrections": 2,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-08-30",
+"before": 62937.0,
+"after": 44100.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20260831900218"
+}
+],
+"price_now": 44100.0,
+"price_now_dt": "2026-08-30",
+"stock_code": "348370"
 },
 "00230814-CB-16": {
 "key": "00230814-CB-16",
@@ -2296,7 +2489,26 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-04-30",
+"before": 845.0,
+"after": 650.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20260430900387"
+},
+{
+"dt": "2026-07-30",
+"before": 6500.0,
+"after": 5920.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20260730900785"
+}
+],
+"price_now": 5920.0,
+"price_now_dt": "2026-07-30",
+"stock_code": "078590"
 },
 "00550082-CB-7": {
 "key": "00550082-CB-7",
@@ -2343,7 +2555,8 @@
 "call_ytc"
 ],
 "corrections": 2,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "210120"
 },
 "00104999-CB-35": {
 "key": "00104999-CB-35",
@@ -2390,7 +2603,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "008600"
 },
 "00105138-CB-4": {
 "key": "00105138-CB-4",
@@ -2438,7 +2652,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-11-18",
+"before": 4745.0,
+"after": 3325.0,
+"reason": "시가 하락에 따른 전환가액 조정",
+"rcept_no": "20261118900441"
+}
+],
+"price_now": 3325.0,
+"price_now_dt": "2026-11-18",
+"stock_code": "033540"
 },
 "00486705-EB-20": {
 "key": "00486705-EB-20",
@@ -2532,106 +2758,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
-},
-"00220109-CB-18": {
-"key": "00220109-CB-18",
-"rcept_no": "20260127000435",
-"first_dt": "2026-01-27",
-"corp": "알파AI",
-"corp_code": "00220109",
-"market": "코스닥",
-"kind": "CB",
-"round": "18",
-"amount_eok": null,
-"coupon": null,
-"ytm": null,
-"maturity": null,
-"tenor_y": null,
-"price": null,
-"refix_floor": null,
-"pay_date": null,
-"use": [],
-"method": "사모",
-"investors": [
-{
-"name": "이인순",
-"type": "개인/기타",
-"group": "이인순",
-"gps": [
-"이인순"
-],
-"gp_src": "본인"
-},
-{
-"name": "김용우",
-"type": "개인/기타",
-"group": "김용우",
-"gps": [
-"김용우"
-],
-"gp_src": "본인"
-},
-{
-"name": "김정태",
-"type": "개인/기타",
-"group": "김정태",
-"gps": [
-"김정태"
-],
-"gp_src": "본인"
-},
-{
-"name": "구현숙",
-"type": "개인/기타",
-"group": "구현숙",
-"gps": [
-"구현숙"
-],
-"gp_src": "본인"
-},
-{
-"name": "이창훈",
-"type": "개인/기타",
-"group": "이창훈",
-"gps": [
-"이창훈"
-],
-"gp_src": "본인"
-},
-{
-"name": "임이자",
-"type": "개인/기타",
-"group": "임이자",
-"gps": [
-"임이자"
-],
-"gp_src": "본인"
-},
-{
-"name": "오윤만",
-"type": "개인/기타",
-"group": "오윤만",
-"gps": [
-"오윤만"
-],
-"gp_src": "본인"
-}
-],
-"put": true,
-"put_start_m": 12,
-"call": false,
-"call_pct": null,
-"call_ytc": null,
-"est": [
-"put",
-"put_start_m",
-"call",
-"call_pct",
-"call_ytc"
-],
-"corrections": 2,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "139990",
+"target_name": "\"증권의 발행 및 공시 등에 관한 규정 제5-22조\"을 준용하여 본 사채 발행을 결의한 이사회결의일 전일을 기산일로 하여 다음 각목의 가액 중 높은 가액을 기준주가로 하여, 기준주가의 105%를 최초 교환가액으로 하되 원단위 미만은 절상 하며 교환가액이 액면가액보다 낮은 경우에는 액면가액으로 한다. 가. 교환대상 주식의 1개월 거래량 가중산술평균주가, 1주일 거래량 가중산술평균주가 및 최근일 거래량 가중산술평균주가를 산술평균한 가액 나. 교환대상 주식의 최근일 거래량 가중산술평균주가",
+"target_code": null,
+"target_self": false
 },
 "01359815-CB-5": {
 "key": "01359815-CB-5",
@@ -2678,7 +2809,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "320000"
 },
 "00521390-EB-1": {
 "key": "00521390-EB-1",
@@ -2727,7 +2859,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "144960",
+"target_name": "교환대상 주식 1주로 교환되는 가격인 교환가액은 \"증권의 발행 및 공시등에 관한 규정 제5-22조\"을 준용하여 본 사채 발행을 결의한 이사회결의일 전 영업일을 기산일로 하여 다음 각목의 가액 중 높은 가액을 기준주가로 하여, 기준주가의 115.75%를 최초 교환가액으로 하되 원단위 미만은 절상한다. 다만, 산정된 교환가액이 교환대상주식의 액면가액보다 낮은 경우에는 교환대상주식의 액면가액을 교환가액으로 한다. ① 1개월 가중산술평균주가, 1주일 가중산술평균주가 및 기산일 가중산술평균주가를 산술평균한가액 ② 교환대상주식의 기산일 가중산술평균주가",
+"target_code": null,
+"target_self": false
 },
 "00525882-EB-2": {
 "key": "00525882-EB-2",
@@ -2792,7 +2928,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "096240",
+"target_name": "본 사채의 교환가액은 교환대상 주식 1주당 금 [12,097]원으로 한다. 해당 교환가액은 본 사채 발행을 위한 이사회 결의일 전일을 기산일로 하여 그 기산일로부터 소급하여 산정한 교환대상 주식의 1개월 가중산술평균주가, 1주일 가중산술평균주가 및 최근일 가중산술평균주가를 산술평균한 가액과 최근일 가중산술평균주가 중 높은 가액을 기준주가로 하여 기준주가의 100%를 최초 교환가액으로 하되, 원단위 미만은 절상하여 산정한다.",
+"target_code": null,
+"target_self": false
 },
 "00363510-CB-34": {
 "key": "00363510-CB-34",
@@ -2839,7 +2979,26 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-06-23",
+"before": 2060.0,
+"after": 1490.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20260623900439"
+},
+{
+"dt": "2026-07-23",
+"before": 1490.0,
+"after": 1445.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20260723900521"
+}
+],
+"price_now": 1445.0,
+"price_now_dt": "2026-07-23",
+"stock_code": "060230"
 },
 "00125822-CB-4": {
 "key": "00125822-CB-4",
@@ -2886,7 +3045,19 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-07-06",
+"before": 1784.0,
+"after": 1249.0,
+"reason": "시가하락에 따른 전환가액의 조정",
+"rcept_no": "20260706900610"
+}
+],
+"price_now": 1249.0,
+"price_now_dt": "2026-07-06",
+"stock_code": "009620"
 },
 "01423916-CB-2": {
 "key": "01423916-CB-2",
@@ -2954,7 +3125,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-09-09",
+"before": 11436.0,
+"after": 8006.0,
+"reason": "시가변동에 의한 전환가액 조정",
+"rcept_no": "20260909900386"
+}
+],
+"price_now": 8006.0,
+"price_now_dt": "2026-09-09",
+"stock_code": "382150"
 },
 "01429840-EB-4": {
 "key": "01429840-EB-4",
@@ -3002,7 +3185,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "372800",
+"target_name": "주식회사 나이스홀딩스 발행 기명식 보통주",
+"target_code": null,
+"target_self": false
 },
 "01429840-CB-3": {
 "key": "01429840-CB-3",
@@ -3109,7 +3296,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-09-11",
+"before": 6372.0,
+"after": 4461.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20260911900140"
+}
+],
+"price_now": 4461.0,
+"price_now_dt": "2026-09-11",
+"stock_code": "372800"
 },
 "00838962-EB-3": {
 "key": "00838962-EB-3",
@@ -3207,7 +3406,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "131370",
+"target_name": "교환가격은 본 사채 발행을 위한 발행회사의 이사회결의일 전 영업일인 2026년 2월 2일을 기산일로 하여, 그 기산일로부터 소급 산정한 아래 항목의 가액 중 높은 가액에 20%를 할증한 금액으로 하되, 호가단위 미만은 절상한다.(1) 교환대상 주식의 1개월 가중산술평균주가(가중산술평균주가는 해당 기간 동안 한국거래소에서 거래된 교환대상 주식의 총 거래금액을 총 거래량으로 나눈 가격을 말한다.), 1주일 가중산술평균주가 및 최근일 가중산술평균주가를 산술평균한 가액(2) 교환대상 주식의 최근일 가중산술평균주가",
+"target_code": null,
+"target_self": false
 },
 "01114586-CB-1": {
 "key": "01114586-CB-1",
@@ -3272,7 +3475,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "331920"
 },
 "01534577-BW-11": {
 "key": "01534577-BW-11",
@@ -3640,7 +3844,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "362320"
 },
 "01437432-CB-2": {
 "key": "01437432-CB-2",
@@ -3687,7 +3892,40 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-05-20",
+"before": 2473.0,
+"after": 1978.0,
+"reason": "시가하락으로 인한 전환가액 조정",
+"rcept_no": "20260820900095"
+},
+{
+"dt": "2026-08-20",
+"before": 2473.0,
+"after": 1978.0,
+"reason": "시가하락으로 인한 전환가액 조정",
+"rcept_no": "20260820900247"
+},
+{
+"dt": "2026-08-20",
+"before": 2473.0,
+"after": 1979.0,
+"reason": "시가하락으로 인한 전환가액 조정",
+"rcept_no": "20260929900480"
+},
+{
+"dt": "2026-11-20",
+"before": 1979.0,
+"after": 2008.0,
+"reason": "시가변동(상승)에 따른 전환가액 조정",
+"rcept_no": "20261120900606"
+}
+],
+"price_now": 2008.0,
+"price_now_dt": "2026-11-20",
+"stock_code": "383930"
 },
 "01437432-BW-3": {
 "key": "01437432-BW-3",
@@ -3735,7 +3973,40 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-05-20",
+"before": 2473.0,
+"after": 1978.0,
+"reason": "시가변동(하락)에 따른 행사가액의 조정",
+"rcept_no": "20260820900096"
+},
+{
+"dt": "2026-08-20",
+"before": 2473.0,
+"after": 1978.0,
+"reason": "시가변동(하락)에 따른 행사가액의 조정",
+"rcept_no": "20260820900239"
+},
+{
+"dt": "2026-08-20",
+"before": 2473.0,
+"after": 1979.0,
+"reason": "시가변동(하락)에 따른 행사가액의 조정",
+"rcept_no": "20260929900493"
+},
+{
+"dt": "2026-11-20",
+"before": 1979.0,
+"after": 2008.0,
+"reason": "시가변동(상승)에 따른 행사가액의 조정",
+"rcept_no": "20261120900611"
+}
+],
+"price_now": 2008.0,
+"price_now_dt": "2026-11-20",
+"stock_code": "383930"
 },
 "00309503-CB-31": {
 "key": "00309503-CB-31",
@@ -3782,7 +4053,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "047810"
 },
 "00159254-EB-3": {
 "key": "00159254-EB-3",
@@ -3829,7 +4101,22 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-04-30",
+"before": 746.0,
+"after": 3730.0,
+"reason": "액면병합에 따른 교환가액 조정",
+"rcept_no": "20260511800706"
+}
+],
+"price_now": 3730.0,
+"price_now_dt": "2026-04-30",
+"stock_code": "006200",
+"target_name": "교환가격은 본 사채 발행을 위한 발행회사의 이사회결의일 전 영업일을 기산일로 하여, 그 기산일로부터 소급 산정한 아래 항목의 가액 중 높은 가액에 10%를 할증한 금액으로 하되, 원단위 미만은 절상한다.(1) 교환대상 주식의 1개월 가중산술평균주가(가중산술평균주가는 해당 기간 동안 한국거래소에서 거래된 교환대상 주식의 총 거래금액을 총 거래량으로 나눈 가격을 말한다.), 1주일 가중산술평균주가 및 최근일 가중산술평균주가를 산술평균한 가액 (2) 교환대상 주식의 최근일 가중산술평균주가",
+"target_code": null,
+"target_self": false
 },
 "00542898-CB-21": {
 "key": "00542898-CB-21",
@@ -3876,7 +4163,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "106080"
 },
 "00615723-CB-6": {
 "key": "00615723-CB-6",
@@ -3923,7 +4211,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "123010"
 },
 "00814582-CB-4": {
 "key": "00814582-CB-4",
@@ -3971,7 +4260,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "336680"
 },
 "01042429-CB-6": {
 "key": "01042429-CB-6",
@@ -4048,7 +4338,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "205500"
 },
 "01344202-CB-5": {
 "key": "01344202-CB-5",
@@ -4095,7 +4386,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "338220"
 },
 "00896753-CB-16": {
 "key": "00896753-CB-16",
@@ -4142,7 +4434,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "159910"
 },
 "01035678-EB-4": {
 "key": "01035678-EB-4",
@@ -4361,7 +4654,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "193250",
+"target_name": "교환가액은 본 건 사채 발행을 위한 이사회 결의일 전일을 기산일로 하여 산정한 다음 각 항의 가액 중 높은 가액에 10.0%를 할증한 금액으로 한다. 단, 위의 산식에 의한 교환가액의 일(1)원 단위 미만은 절상한다. (i) 주식회사 넥써쓰의 직전 1개월 간 가중산술평균주가(가중산술평균주가는 해당 기간 동안 한국거래소에서 거래된 교환대상주식의 총 거래금액을 총 거래량으로 나눈 가격을 말한다.), 직전 1주일 간 가중산술평균주가, 최근일(기산일) 가중산술평균주가를 산술평균한 가액 (ii) 주식회사 넥써쓰의 최근일(기산일) 가중산술평균주가",
+"target_code": null,
+"target_self": false
 },
 "00351579-CB-16": {
 "key": "00351579-CB-16",
@@ -4440,7 +4737,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-09-23",
+"before": 4365.0,
+"after": 3492.0,
+"reason": "시가하락에 따른 전환가액의 조정",
+"rcept_no": "20260923900310"
+}
+],
+"price_now": 3492.0,
+"price_now_dt": "2026-09-23",
+"stock_code": "049470"
 },
 "01512575-CB-3": {
 "key": "01512575-CB-3",
@@ -4693,7 +5002,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "384470"
 },
 "00601191-CB-4": {
 "key": "00601191-CB-4",
@@ -5139,7 +5449,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-09-23",
+"before": 31402.0,
+"after": 25122.0,
+"reason": "시가하락에 따른 전환가격의 조정",
+"rcept_no": "20260923900169"
+}
+],
+"price_now": 25122.0,
+"price_now_dt": "2026-09-23",
+"stock_code": "299030"
 },
 "00795135-EB-70": {
 "key": "00795135-EB-70",
@@ -5195,7 +5517,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "120110",
+"target_name": "본 사채 발행을 결의한 이사회결의일 전일을 기산일로 하여 다음 각목의 가액 중 높은 가액을 기준주가로 하여, 기준주가의 118%를 최초 교환가액으로 하되 원단위 미만은 절상한다. 가. 교환대상주식(우리금융지주 기명식 보통주)의 1개월 가중산술평균주가, 1주일 가중산술평균주가 및 최근일 가중산술평균주가를 산술평균한가액나. 교환대상주식(우리금융지주 기명식 보통주)의 최근일 가중산술평균주가",
+"target_code": null,
+"target_self": false
 },
 "00672603-CB-5": {
 "key": "00672603-CB-5",
@@ -5252,7 +5578,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "199430"
 },
 "01160512-CB-4": {
 "key": "01160512-CB-4",
@@ -5299,7 +5626,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-05-25",
+"before": 1740.0,
+"after": 1218.0,
+"reason": "1) 회사가 주식배당, 본 전환사채 전환가액을 하회하는 발행가격으로 유상증자 또는 주식관련사채(전환사채, 신주인수권부사채, 교환사채 등)를 발행",
+"rcept_no": "20260526900788"
+}
+],
+"price_now": 1218.0,
+"price_now_dt": "2026-05-25",
+"stock_code": "900270"
 },
 "00626011-CB-6": {
 "key": "00626011-CB-6",
@@ -5703,7 +6042,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-09-27",
+"before": 8882.0,
+"after": 6275.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20260928900694"
+}
+],
+"price_now": 6275.0,
+"price_now_dt": "2026-09-27",
+"stock_code": "119830"
 },
 "00568461-CB-5": {
 "key": "00568461-CB-5",
@@ -5797,7 +6148,33 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-06-26",
+"before": 2945.0,
+"after": 2356.0,
+"reason": "시가하락에 의한 전환가액 조정",
+"rcept_no": "20260626900775"
+},
+{
+"dt": "2026-10-26",
+"before": 2356.0,
+"after": 2589.0,
+"reason": "시가상승에 따른 전환가액 조정",
+"rcept_no": "20261026900433"
+},
+{
+"dt": "2026-11-26",
+"before": 2589.0,
+"after": 2356.0,
+"reason": "시가하락에 의한 전환가액 조정",
+"rcept_no": "20261126900610"
+}
+],
+"price_now": 2356.0,
+"price_now_dt": "2026-11-26",
+"stock_code": "225530"
 },
 "00914341-CB-1": {
 "key": "00914341-CB-1",
@@ -5914,52 +6291,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
-},
-"00556615-CB-": {
-"key": "00556615-CB-",
-"rcept_no": "20260220002116",
-"first_dt": "2026-02-20",
-"corp": "모바일어플라이언스",
-"corp_code": "00556615",
-"market": "코스닥",
-"kind": "CB",
-"round": "-",
-"amount_eok": null,
-"coupon": null,
-"ytm": null,
-"maturity": null,
-"tenor_y": null,
-"price": null,
-"refix_floor": null,
-"pay_date": null,
-"use": [],
-"method": "사모",
-"investors": [
+"withdrawn": false,
+"adjustments": [
 {
-"name": "드라마카트 주식회사",
-"type": "기타법인",
-"group": "드라마카트",
-"gps": [
-"드라마카트"
-],
-"gp_src": "본인"
+"dt": "2026-09-27",
+"before": 33633.0,
+"after": 26907.0,
+"reason": "시가하락에 따른 전환가액의 조정",
+"rcept_no": "20260928900531"
 }
 ],
-"put": true,
-"put_start_m": 18,
-"call": true,
-"call_pct": 30.0,
-"call_ytc": 0.5,
-"est": [
-"put",
-"put_start_m",
-"call",
-"call_pct",
-"call_ytc"
-],
-"corrections": 0,
-"withdrawn": false
+"price_now": 26907.0,
+"price_now_dt": "2026-09-27",
+"stock_code": "309710"
 },
 "01577952-CB-5": {
 "key": "01577952-CB-5",
@@ -6371,117 +6715,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
-},
-"00293886-EB-": {
-"key": "00293886-EB-",
-"rcept_no": "20260224002371",
-"first_dt": "2026-02-24",
-"corp": "위닉스",
-"corp_code": "00293886",
-"market": "코스닥",
-"kind": "EB",
-"round": "-",
-"amount_eok": null,
-"coupon": null,
-"ytm": null,
-"maturity": null,
-"tenor_y": null,
-"price": null,
-"refix_floor": null,
-"pay_date": null,
-"use": [],
-"method": "사모",
-"investors": [
+"withdrawn": false,
+"adjustments": [
 {
-"name": "제이비우리캐피탈(주)",
-"type": "캐피탈",
-"group": "제이비우리캐피탈",
-"gps": [
-"제이비우리캐피탈"
-],
-"gp_src": "본인"
-},
-{
-"name": "부국증권 주식회사",
-"type": "증권사",
-"group": "부국증권",
-"gps": [
-"부국증권"
-],
-"gp_src": "본인"
-},
-{
-"name": "주식회사 이브이오리서치",
-"type": "기타법인",
-"group": "이브이오리서치",
-"gps": [
-"이브이오리서치"
-],
-"gp_src": "본인"
-},
-{
-"name": "라이프코스닥IPO벤처일반사모투자신탁 제11호",
-"type": "자산운용",
-"group": "라이프자산운용",
-"gps": [
-"라이프자산운용"
-],
-"gp_src": "펀드표",
-"via": "삼성증권 주식회사"
-},
-{
-"name": "라이프코스닥IPO벤처일반사모투자신탁 제12호",
-"type": "자산운용",
-"group": "라이프자산운용",
-"gps": [
-"라이프자산운용"
-],
-"gp_src": "다른 공시",
-"via": "삼성증권 주식회사"
-},
-{
-"name": "이진수",
-"type": "개인/기타",
-"group": "이진수",
-"gps": [
-"이진수"
-],
-"gp_src": "본인"
-},
-{
-"name": "박상선",
-"type": "개인/기타",
-"group": "박상선",
-"gps": [
-"박상선"
-],
-"gp_src": "본인"
-},
-{
-"name": "서정애",
-"type": "개인/기타",
-"group": "서정애",
-"gps": [
-"서정애"
-],
-"gp_src": "본인"
+"dt": "2026-09-12",
+"before": 91700.0,
+"after": 64200.0,
+"reason": "시가하락에 따른 전환가액의 조정",
+"rcept_no": "20260914900307"
 }
 ],
-"put": true,
-"put_start_m": 24,
-"call": true,
-"call_pct": null,
-"call_ytc": null,
-"est": [
-"put",
-"put_start_m",
-"call",
-"call_pct",
-"call_ytc"
-],
-"corrections": 0,
-"withdrawn": false
+"price_now": 64200.0,
+"price_now_dt": "2026-09-12",
+"stock_code": "456160"
 },
 "01430475-CB-3": {
 "key": "01430475-CB-3",
@@ -6529,7 +6775,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "357120"
 },
 "01430475-CB-4": {
 "key": "01430475-CB-4",
@@ -6577,7 +6824,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "357120"
 },
 "01075126-CB-12": {
 "key": "01075126-CB-12",
@@ -6678,7 +6926,26 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-06-09",
+"before": 8790.0,
+"after": 7590.0,
+"reason": "시가하락 및 액면병합",
+"rcept_no": "20260609900492"
+},
+{
+"dt": "2026-09-09",
+"before": 7590.0,
+"after": 5932.0,
+"reason": "1. 조정 근거 1) 본 사채를 소유한 자가 전환청구권 행사를 하기 전에 발행회사가 시가를 하회하는 발행가액으로 유상증자, 주식배당 및 준비금의",
+"rcept_no": "20260909900607"
+}
+],
+"price_now": 5932.0,
+"price_now_dt": "2026-09-09",
+"stock_code": "223310"
 },
 "01423837-CB-13": {
 "key": "01423837-CB-13",
@@ -6734,7 +7001,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-10-09",
+"before": 687.0,
+"after": 500.0,
+"reason": "1) 조정근거 가. 본 사채권을 소유한 자가 전환청구하기 전에 발행회사가 시가를 하회하는 발행가액으로 유상증자, 주식배당 및 준비금의 자본전입 ",
+"rcept_no": "20261012900301"
+}
+],
+"price_now": 500.0,
+"price_now_dt": "2026-10-09",
+"stock_code": "288980"
 },
 "01065013-CB-9": {
 "key": "01065013-CB-9",
@@ -6783,7 +7062,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "215380"
 },
 "01276026-CB-4": {
 "key": "01276026-CB-4",
@@ -7079,7 +7359,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-10-13",
+"before": 6420.0,
+"after": 5240.0,
+"reason": "시가 하락에 따른 전환가액 조정",
+"rcept_no": "20261013900486"
+}
+],
+"price_now": 5240.0,
+"price_now_dt": "2026-10-13",
+"stock_code": "314130"
 },
 "00152862-EB-256": {
 "key": "00152862-EB-256",
@@ -7229,7 +7521,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "002020",
+"target_name": "교환가액은 본건 사채 발행을 위한 이사회 결의일 전일을 기산일로 하여 산정한 다음 각 항의 가액 중 낮은 가액으로 한다. 단, 위의 산식에 의한 교환가액의 원 단위 미만은 절하한다. (1) 대상회사(코오롱티슈진(주))의 직전 1개월 간 가중산술평균KDR 가격, 직전 1주일 간 가중산술평균KDR가격(가중산술평균KDR가격은 해당 기간 동안 한국거래소에서 거래된 교환대상유가증권의 총 거래금액을 총 거래량으로 나눈 가격을 말한다.), 최근일(기산일) 가중산술평균KDR가격을 산술평균한 가액 (2) 대상회사(코오롱티슈진(주))의 최근일(기산일) 가중산술평균KDR가격",
+"target_code": null,
+"target_self": false
 },
 "01516456-CB-4": {
 "key": "01516456-CB-4",
@@ -7529,7 +7825,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "389470"
 },
 "01516456-BW-5": {
 "key": "01516456-BW-5",
@@ -7656,7 +7953,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "389470"
 },
 "00146427-CB-6": {
 "key": "00146427-CB-6",
@@ -7739,7 +8037,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "058450"
 },
 "00180865-CB-34": {
 "key": "00180865-CB-34",
@@ -7786,7 +8085,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "031860"
 },
 "00146427-CB-8": {
 "key": "00146427-CB-8",
@@ -7833,7 +8133,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "058450"
 },
 "00112378-CB-55": {
 "key": "00112378-CB-55",
@@ -7881,7 +8182,19 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-07-07",
+"before": 500.0,
+"after": 2500.0,
+"reason": "가.조정근거:KR모터스(주) 제 52,53,54,55,56,57회 무기명식 사모전환사채 인수계약서 제6조 \"사채발행조건\" 중 (3)전환에 관한사",
+"rcept_no": "20260708800443"
+}
+],
+"price_now": 2500.0,
+"price_now_dt": "2026-07-07",
+"stock_code": "000040"
 },
 "01136001-CB-3": {
 "key": "01136001-CB-3",
@@ -7929,7 +8242,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-11-02",
+"before": 2836.0,
+"after": 2713.0,
+"reason": "시가하락에 따른 조정",
+"rcept_no": "20261102900540"
+}
+],
+"price_now": 2713.0,
+"price_now_dt": "2026-11-02",
+"stock_code": "286750"
 },
 "00563518-CB-3": {
 "key": "00563518-CB-3",
@@ -8398,7 +8723,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "126340"
 },
 "00519252-CB-22": {
 "key": "00519252-CB-22",
@@ -8455,7 +8781,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "089230"
 },
 "00297989-CB-12": {
 "key": "00297989-CB-12",
@@ -8502,7 +8829,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-07-10",
+"before": 6401.0,
+"after": 5356.0,
+"reason": "시가변동 따른 전환가액의 조정",
+"rcept_no": "20260710900574"
+}
+],
+"price_now": 5356.0,
+"price_now_dt": "2026-07-10",
+"stock_code": "046120"
 },
 "00409140-CB-11": {
 "key": "00409140-CB-11",
@@ -8549,52 +8888,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
-},
-"00530413-CB-10": {
-"key": "00530413-CB-10",
-"rcept_no": "20260313000004",
-"first_dt": "2026-03-13",
-"corp": "더코디",
-"corp_code": "00530413",
-"market": "코스닥",
-"kind": "CB",
-"round": "10",
-"amount_eok": null,
-"coupon": null,
-"ytm": null,
-"maturity": null,
-"tenor_y": null,
-"price": null,
-"refix_floor": null,
-"pay_date": null,
-"use": [],
-"method": "사모",
-"investors": [
-{
-"name": "주식회사 카이로스",
-"type": "기타법인",
-"group": "카이로스",
-"gps": [
-"카이로스"
-],
-"gp_src": "본인"
-}
-],
-"put": true,
-"put_start_m": 12,
-"call": false,
-"call_pct": null,
-"call_ytc": null,
-"est": [
-"put",
-"put_start_m",
-"call",
-"call_pct",
-"call_ytc"
-],
-"corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "088290"
 },
 "00447487-CB-9": {
 "key": "00447487-CB-9",
@@ -8650,7 +8945,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "080220"
 },
 "00447487-BW-4": {
 "key": "00447487-BW-4",
@@ -8697,7 +8993,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "080220"
 },
 "00447487-BW-5": {
 "key": "00447487-BW-5",
@@ -8744,7 +9041,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "080220"
 },
 "01540453-CB-2": {
 "key": "01540453-CB-2",
@@ -8814,7 +9112,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-10-23",
+"before": 31517.0,
+"after": 25214.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20261023900816"
+}
+],
+"price_now": 25214.0,
+"price_now_dt": "2026-10-23",
+"stock_code": "445090"
 },
 "00519252-CB-23": {
 "key": "00519252-CB-23",
@@ -8861,7 +9171,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "089230"
 },
 "01577952-CB-6": {
 "key": "01577952-CB-6",
@@ -8908,7 +9219,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-09-23",
+"before": 116900.0,
+"after": 81900.0,
+"reason": "시가하락에 따른 전환가액의 조정",
+"rcept_no": "20260923900344"
+}
+],
+"price_now": 81900.0,
+"price_now_dt": "2026-09-23",
+"stock_code": "456160"
 },
 "00620558-CB-18": {
 "key": "00620558-CB-18",
@@ -8991,7 +9314,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "195990"
 },
 "00942131-CB-5": {
 "key": "00942131-CB-5",
@@ -9047,7 +9371,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "238090"
 },
 "01555215-CB-2": {
 "key": "01555215-CB-2",
@@ -9464,7 +9789,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "424960"
 },
 "00681249-CB-11": {
 "key": "00681249-CB-11",
@@ -9530,7 +9856,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-08-30",
+"before": 2665.0,
+"after": 2317.0,
+"reason": "- 액면병합에 따른 전환가액 조정 - 시가하락에 따른 전환가액 조정",
+"rcept_no": "20260831900900"
+}
+],
+"price_now": 2317.0,
+"price_now_dt": "2026-08-30",
+"stock_code": "115480"
 },
 "01047707-CB-6": {
 "key": "01047707-CB-6",
@@ -9577,7 +9915,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "208710"
 },
 "00527491-CB-3": {
 "key": "00527491-CB-3",
@@ -9651,7 +9990,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "101670"
 },
 "00463342-CB-7": {
 "key": "00463342-CB-7",
@@ -9787,7 +10127,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-07-26",
+"before": 9106.0,
+"after": 6375.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20260727900656"
+}
+],
+"price_now": 6375.0,
+"price_now_dt": "2026-07-26",
+"stock_code": "041910"
 },
 "00120872-EB-2": {
 "key": "00120872-EB-2",
@@ -9894,7 +10246,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "001080",
+"target_name": "한국선재 주식회사 기명식 보통주식",
+"target_code": "025550",
+"target_self": false
 },
 "00173449-CB-7": {
 "key": "00173449-CB-7",
@@ -9941,7 +10297,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "044480"
 },
 "01326792-CB-6": {
 "key": "01326792-CB-6",
@@ -9988,7 +10345,26 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-06-30",
+"before": 1031.0,
+"after": 1016.0,
+"reason": "시가하락에 따른 조정",
+"rcept_no": "20260630900934"
+},
+{
+"dt": "2026-09-30",
+"before": 1016.0,
+"after": 1031.0,
+"reason": "시가상승에 따른 조정",
+"rcept_no": "20260930900648"
+}
+],
+"price_now": 1031.0,
+"price_now_dt": "2026-09-30",
+"stock_code": "307870"
 },
 "01506848-CB-2": {
 "key": "01506848-CB-2",
@@ -10045,7 +10421,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-08-14",
+"before": 4600.0,
+"after": 3220.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20260814900546"
+}
+],
+"price_now": 3220.0,
+"price_now_dt": "2026-08-14",
+"stock_code": "419540"
 },
 "00367482-CB-16": {
 "key": "00367482-CB-16",
@@ -10092,7 +10480,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "069540"
 },
 "00112378-CB-57": {
 "key": "00112378-CB-57",
@@ -10140,7 +10529,19 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-07-07",
+"before": 500.0,
+"after": 2500.0,
+"reason": "가.조정근거:KR모터스(주) 제 52,53,54,55,56,57회 무기명식 사모전환사채 인수계약서 제6조 \"사채발행조건\" 중 (3)전환에 관한사",
+"rcept_no": "20260708800443"
+}
+],
+"price_now": 2500.0,
+"price_now_dt": "2026-07-07",
+"stock_code": "000040"
 },
 "01246034-CB-9": {
 "key": "01246034-CB-9",
@@ -10187,7 +10588,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "290660"
 },
 "01137383-CB-3": {
 "key": "01137383-CB-3",
@@ -10234,7 +10636,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "293490"
 },
 "00494546-CB-2": {
 "key": "00494546-CB-2",
@@ -10290,7 +10693,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-11-14",
+"before": 4436.0,
+"after": 4112.0,
+"reason": "시가하락에 의한 전환가액 조정",
+"rcept_no": "20261116900414"
+}
+],
+"price_now": 4112.0,
+"price_now_dt": "2026-11-14",
+"stock_code": "352910"
 },
 "01144569-CB-3": {
 "key": "01144569-CB-3",
@@ -10376,7 +10791,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-09-03",
+"before": 3191.0,
+"after": 2234.0,
+"reason": "시가하락에 따른 전환가액의 조정",
+"rcept_no": "20260907900444"
+}
+],
+"price_now": 2234.0,
+"price_now_dt": "2026-09-03",
+"stock_code": "257370"
 },
 "01274310-CB-5": {
 "key": "01274310-CB-5",
@@ -10423,7 +10850,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "294090"
 },
 "00527491-CB-4": {
 "key": "00527491-CB-4",
@@ -10848,7 +11276,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "101670"
 },
 "01114586-CB-2": {
 "key": "01114586-CB-2",
@@ -10949,7 +11378,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "331920"
 },
 "00164830-EB-2": {
 "key": "00164830-EB-2",
@@ -10987,7 +11417,22 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-03-31",
+"before": 523125.0,
+"after": 516897.0,
+"reason": "1) 조정근거 : 주식병합, 주식분할, 주식 종류 변경, 자본감소, 주식배당, 현금배당, 주주배정증자, 주주에 대한 옵션, 워런트 기타 권리 부",
+"rcept_no": "20260729800785"
+}
+],
+"price_now": 516897.0,
+"price_now_dt": "2026-03-31",
+"stock_code": "009540",
+"target_name": "에이치디현대중공업 주식회사 기명식 보통주",
+"target_code": "329180",
+"target_self": false
 },
 "01546101-CB-5": {
 "key": "01546101-CB-5",
@@ -11136,7 +11581,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "451220"
 },
 "00116268-CB-37": {
 "key": "00116268-CB-37",
@@ -11202,7 +11648,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "002210"
 },
 "01423837-CB-14": {
 "key": "01423837-CB-14",
@@ -11249,7 +11696,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "288980"
 },
 "01011368-CB-2": {
 "key": "01011368-CB-2",
@@ -11936,7 +12384,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "295310"
 },
 "00429694-CB-6": {
 "key": "00429694-CB-6",
@@ -12204,7 +12653,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-11-10",
+"before": 2740.0,
+"after": 2192.0,
+"reason": "시가하락에 따른 전환가액의 조정",
+"rcept_no": "20261110900472"
+}
+],
+"price_now": 2192.0,
+"price_now_dt": "2026-11-10",
+"stock_code": "177830"
 },
 "00527002-CB-7": {
 "key": "00527002-CB-7",
@@ -12400,7 +12861,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "127980"
 },
 "01299106-CB-1": {
 "key": "01299106-CB-1",
@@ -12498,7 +12960,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "403490"
 },
 "01573381-CB-4": {
 "key": "01573381-CB-4",
@@ -12545,7 +13008,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-11-13",
+"before": 7481.0,
+"after": 5237.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20261113901877"
+}
+],
+"price_now": 5237.0,
+"price_now_dt": "2026-11-13",
+"stock_code": "412350"
 },
 "00122825-CB-39": {
 "key": "00122825-CB-39",
@@ -12592,7 +13067,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "006490"
 },
 "00816933-CB-2": {
 "key": "00816933-CB-2",
@@ -12732,7 +13208,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "285800"
 },
 "00199252-CB-43": {
 "key": "00199252-CB-43",
@@ -12816,7 +13293,26 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-07-15",
+"before": 51237.0,
+"after": 35866.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20260715900545"
+},
+{
+"dt": "2026-10-15",
+"before": 35866.0,
+"after": 42710.0,
+"reason": "시가상승에 따른 전환가액 조정",
+"rcept_no": "20261015900184"
+}
+],
+"price_now": 42710.0,
+"price_now_dt": "2026-10-15",
+"stock_code": "028300"
 },
 "01387164-CB-1": {
 "key": "01387164-CB-1",
@@ -13001,7 +13497,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "378800"
 },
 "01291317-CB-6": {
 "key": "01291317-CB-6",
@@ -13057,7 +13554,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "393890"
 },
 "00426086-CB-4": {
 "key": "00426086-CB-4",
@@ -13104,7 +13602,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "069260"
 },
 "00519252-CB-24": {
 "key": "00519252-CB-24",
@@ -13152,7 +13651,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-10-08",
+"before": 2268.0,
+"after": 2101.0,
+"reason": "시가하락 등에 따른 전환가액 조정",
+"rcept_no": "20261008900841"
+}
+],
+"price_now": 2101.0,
+"price_now_dt": "2026-10-08",
+"stock_code": "089230"
 },
 "01782004-CB-2": {
 "key": "01782004-CB-2",
@@ -13467,7 +13978,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-11-20",
+"before": 23014.0,
+"after": 16110.0,
+"reason": "시가하락에 따른 전환가액의 조정",
+"rcept_no": "20261120900755"
+}
+],
+"price_now": 16110.0,
+"price_now_dt": "2026-11-20",
+"stock_code": "380550"
 },
 "00152127-EB-1": {
 "key": "00152127-EB-1",
@@ -13514,7 +14037,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "036710",
+"target_name": "교환가액은 본건 사채 발행을 위한 이사회 결의일 전일을 기산일로 하여 산정한 다음 각 항의 가액 중 높은 가액에 7%를 할증한 금액으로 한다. 단, 위의 산식에 의한 교환가액의 일(1)원 단위 미만은 절상한다. (1) 주식회사 심텍(이하 “대상회사”)의 직전 1개월 간 가중산술평균주가, 직전 1주일 간 가중산술평균주가 (가중산술평균주가는 해당 기간 동안 한국거래소에서 거래된 교환대상주식의 총 거래금액을 총 거래량으로 나눈 가격을 말한다.), 최근일(기산일) 가중산술평균주가를 산술평균한 가액 (2) 대상회사의 최근일(기산일) 가중산술평균주가 (3) 대상회사의 본건 사채 청약일(청약일이 없는 경우에는 납입일) 전 제3거래일의 가중산술평균주가",
+"target_code": null,
+"target_self": false
 },
 "00152127-EB-2": {
 "key": "00152127-EB-2",
@@ -13562,7 +14089,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "036710",
+"target_name": "교환가액은 본건 사채 발행을 위한 이사회 결의일 전일을 기산일로 하여 산정한 다음 각 항의 가액 중 높은 가액에 7%를 할증한 금액으로 한다. 단, 위의 산식에 의한 교환가액의 일(1)원 단위 미만은 절상한다. (1) 주식회사 심텍(이하 “대상회사”)의 직전 1개월 간 가중산술평균주가, 직전 1주일 간 가중산술평균주가 (가중산술평균주가는 해당 기간 동안 한국거래소에서 거래된 교환대상주식의 총 거래금액을 총 거래량으로 나눈 가격을 말한다.), 최근일(기산일) 가중산술평균주가를 산술평균한 가액 (2) 대상회사의 최근일(기산일) 가중산술평균주가 (3) 대상회사의 본건 사채 청약일(청약일이 없는 경우에는 납입일) 전 제3거래일의 가중산술평균주가",
+"target_code": null,
+"target_self": false
 },
 "01440153-CB-7": {
 "key": "01440153-CB-7",
@@ -13609,7 +14140,8 @@
 "call_ytc"
 ],
 "corrections": 5,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "351320"
 },
 "01440153-CB-5": {
 "key": "01440153-CB-5",
@@ -13674,7 +14206,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "351320"
 },
 "01258020-CB-7": {
 "key": "01258020-CB-7",
@@ -13921,52 +14454,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
-},
-"00683007-CB-5": {
-"key": "00683007-CB-5",
-"rcept_no": "20260414002446",
-"first_dt": "2026-04-14",
-"corp": "퀀텀레일",
-"corp_code": "00683007",
-"market": "코스닥",
-"kind": "CB",
-"round": "5",
-"amount_eok": null,
-"coupon": null,
-"ytm": null,
-"maturity": null,
-"tenor_y": null,
-"price": null,
-"refix_floor": null,
-"pay_date": null,
-"use": [],
-"method": "사모",
-"investors": [
-{
-"name": "스카이라인투자조합",
-"type": "VC펀드",
-"group": "스카이라인",
-"gps": [
-"스카이라인"
-],
-"gp_src": "이름"
-}
-],
-"put": true,
-"put_start_m": 12,
-"call": false,
-"call_pct": null,
-"call_ytc": null,
-"est": [
-"put",
-"put_start_m",
-"call",
-"call_pct",
-"call_ytc"
-],
-"corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "304360"
 },
 "00781202-CB-31": {
 "key": "00781202-CB-31",
@@ -14013,7 +14502,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "900100"
 },
 "00126186-CB-24": {
 "key": "00126186-CB-24",
@@ -14060,7 +14550,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "018260"
 },
 "01376715-CB-2": {
 "key": "01376715-CB-2",
@@ -14584,7 +15075,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-10-30",
+"before": 77736.0,
+"after": 54416.0,
+"reason": "시가하락에 따른 전환가액의 조정",
+"rcept_no": "20261030901174"
+}
+],
+"price_now": 54416.0,
+"price_now_dt": "2026-10-30",
+"stock_code": "347850"
 },
 "01275489-CB-3": {
 "key": "01275489-CB-3",
@@ -14737,7 +15240,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-11-23",
+"before": 36048.0,
+"after": 30641.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20261123900226"
+}
+],
+"price_now": 30641.0,
+"price_now_dt": "2026-11-23",
+"stock_code": "308430"
 },
 "01305869-CB-2": {
 "key": "01305869-CB-2",
@@ -14784,7 +15299,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "188260"
 },
 "00141404-CB-5": {
 "key": "00141404-CB-5",
@@ -14831,7 +15347,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "006740"
 },
 "00541163-EB-3": {
 "key": "00541163-EB-3",
@@ -14956,7 +15473,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "091120",
+"target_name": "발행회사가 보유한 \"(주)안트로젠\" 기명식 보통주",
+"target_code": null,
+"target_self": false
 },
 "00115612-CB-5": {
 "key": "00115612-CB-5",
@@ -15297,52 +15818,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
-},
-"00587925-CB-13": {
-"key": "00587925-CB-13",
-"rcept_no": "20260416000488",
-"first_dt": "2026-04-16",
-"corp": "모아라이프플러스",
-"corp_code": "00587925",
-"market": "코스닥",
-"kind": "CB",
-"round": "13",
-"amount_eok": null,
-"coupon": 2.0,
-"ytm": 4.0,
-"maturity": null,
-"tenor_y": null,
-"price": null,
-"refix_floor": null,
-"pay_date": null,
-"use": [],
-"method": "사모",
-"investors": [
+"withdrawn": false,
+"adjustments": [
 {
-"name": "아레스1호투자조합",
-"type": "VC펀드",
-"group": "아레스",
-"gps": [
-"아레스"
-],
-"gp_src": "이름"
+"dt": "2026-11-24",
+"before": 9589.0,
+"after": 6713.0,
+"reason": "시가 하락에 의한 전환가액 조정",
+"rcept_no": "20261124800525"
 }
 ],
-"put": true,
-"put_start_m": 12,
-"call": true,
-"call_pct": 4.0,
-"call_ytc": 4.0,
-"est": [
-"put",
-"put_start_m",
-"call",
-"call_pct",
-"call_ytc"
-],
-"corrections": 0,
-"withdrawn": false
+"price_now": 6713.0,
+"price_now_dt": "2026-11-24",
+"stock_code": "005960"
 },
 "01136348-BW-9": {
 "key": "01136348-BW-9",
@@ -15429,7 +15917,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "242040"
 },
 "01492651-CB-4": {
 "key": "01492651-CB-4",
@@ -15773,7 +16262,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-11-27",
+"before": 60200.0,
+"after": 42150.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20261127901010"
+}
+],
+"price_now": 42150.0,
+"price_now_dt": "2026-11-27",
+"stock_code": "372320"
 },
 "00925295-CB-4": {
 "key": "00925295-CB-4",
@@ -15820,7 +16321,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-11-19",
+"before": 4638.0,
+"after": 3711.0,
+"reason": "시가하락에 따른 전환가액의 조정",
+"rcept_no": "20261119900543"
+}
+],
+"price_now": 3711.0,
+"price_now_dt": "2026-11-19",
+"stock_code": "173940"
 },
 "01023211-CB-6": {
 "key": "01023211-CB-6",
@@ -16059,7 +16572,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "209640"
 },
 "00872656-CB-3": {
 "key": "00872656-CB-3",
@@ -16108,7 +16622,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "282720"
 },
 "00657002-CB-4": {
 "key": "00657002-CB-4",
@@ -16555,7 +17070,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "200710"
 },
 "01142075-BW-7": {
 "key": "01142075-BW-7",
@@ -16611,7 +17127,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "163730"
 },
 "01142075-CB-6": {
 "key": "01142075-CB-6",
@@ -16703,7 +17220,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "163730"
 },
 "00562245-CB-2": {
 "key": "00562245-CB-2",
@@ -16781,7 +17299,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "124560"
 },
 "01243161-CB-12": {
 "key": "01243161-CB-12",
@@ -16967,7 +17486,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-11-30",
+"before": 1185.0,
+"after": 8295.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20261130900510"
+}
+],
+"price_now": 8295.0,
+"price_now_dt": "2026-11-30",
+"stock_code": "277410"
 },
 "00909835-CB-3": {
 "key": "00909835-CB-3",
@@ -17113,7 +17644,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "351870"
 },
 "00356802-CB-3": {
 "key": "00356802-CB-3",
@@ -17178,7 +17710,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "060280"
 },
 "01336762-CB-6": {
 "key": "01336762-CB-6",
@@ -17314,7 +17847,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "347700"
 },
 "00527491-CB-5": {
 "key": "00527491-CB-5",
@@ -17361,7 +17895,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "101670"
 },
 "01113499-CB-4": {
 "key": "01113499-CB-4",
@@ -17459,7 +17994,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-08-04",
+"before": 3966.0,
+"after": 2777.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20260804900495"
+}
+],
+"price_now": 2777.0,
+"price_now_dt": "2026-08-04",
+"stock_code": "232830"
 },
 "01015160-EB-5": {
 "key": "01015160-EB-5",
@@ -17637,7 +18184,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "332570",
+"target_name": "발행회사가 보유한 \"(주)두산테스나\" 기명식 보통주",
+"target_code": null,
+"target_self": false
 },
 "01015160-EB-6": {
 "key": "01015160-EB-6",
@@ -17685,7 +18236,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "332570",
+"target_name": "발행회사가 보유한 \"하나마이크론(주)\" 기명식 보통주",
+"target_code": null,
+"target_self": false
 },
 "01015160-EB-7": {
 "key": "01015160-EB-7",
@@ -17773,7 +18328,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "332570",
+"target_name": "발행회사가 보유한 \"(주)코리아써키트\" 기명식 보통주",
+"target_code": null,
+"target_self": false
 },
 "01015160-EB-8": {
 "key": "01015160-EB-8",
@@ -17821,7 +18380,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "332570",
+"target_name": "발행회사가 보유한 \"(주)와이솔\" 기명식 보통주",
+"target_code": null,
+"target_self": false
 },
 "01015160-EB-9": {
 "key": "01015160-EB-9",
@@ -17869,7 +18432,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "332570",
+"target_name": "발행회사가 보유한 \"(주)에스에프에이\" 기명식 보통주",
+"target_code": null,
+"target_self": false
 },
 "01015160-EB-10": {
 "key": "01015160-EB-10",
@@ -17927,7 +18494,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "332570",
+"target_name": "발행회사가 보유한 \"해성디에스(주)\" 기명식 보통주",
+"target_code": null,
+"target_self": false
 },
 "01506617-CB-1": {
 "key": "01506617-CB-1",
@@ -18034,7 +18605,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "394800"
 },
 "01144569-CB-4": {
 "key": "01144569-CB-4",
@@ -18121,7 +18693,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "257370"
 },
 "01409095-CB-6": {
 "key": "01409095-CB-6",
@@ -18168,7 +18741,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "377030"
 },
 "00181299-CB-8": {
 "key": "00181299-CB-8",
@@ -18320,7 +18894,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "089980"
 },
 "00152385-CB-30": {
 "key": "00152385-CB-30",
@@ -18367,7 +18942,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "007460"
 },
 "00492894-CB-14": {
 "key": "00492894-CB-14",
@@ -18414,7 +18990,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "082270"
 },
 "00492894-CB-15": {
 "key": "00492894-CB-15",
@@ -18461,7 +19038,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "082270"
 },
 "01626391-CB-1": {
 "key": "01626391-CB-1",
@@ -18835,7 +19413,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "476040"
 },
 "00808022-CB-6": {
 "key": "00808022-CB-6",
@@ -19322,7 +19901,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "140410"
 },
 "01636565-CB-1": {
 "key": "01636565-CB-1",
@@ -19371,7 +19951,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "474170"
 },
 "01636565-CB-2": {
 "key": "01636565-CB-2",
@@ -19420,7 +20001,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "474170"
 },
 "01579570-CB-1": {
 "key": "01579570-CB-1",
@@ -19467,7 +20049,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "418250"
 },
 "00480783-CB-3": {
 "key": "00480783-CB-3",
@@ -19655,7 +20238,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "091580"
 },
 "00620868-CB-16": {
 "key": "00620868-CB-16",
@@ -19703,7 +20287,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-08-08",
+"before": 54315.0,
+"after": 38021.0,
+"reason": "시가하락에 의한 전환가액 조정",
+"rcept_no": "20260810900127"
+}
+],
+"price_now": 38021.0,
+"price_now_dt": "2026-08-08",
+"stock_code": "124500"
 },
 "00308896-CB-12": {
 "key": "00308896-CB-12",
@@ -19750,7 +20346,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "068940"
 },
 "01230255-CB-13": {
 "key": "01230255-CB-13",
@@ -19797,7 +20394,19 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-10-10",
+"before": 3904.0,
+"after": 2733.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20261012900651"
+}
+],
+"price_now": 2733.0,
+"price_now_dt": "2026-10-10",
+"stock_code": "276730"
 },
 "00155586-CB-4": {
 "key": "00155586-CB-4",
@@ -19982,7 +20591,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "024850"
 },
 "01231786-CB-7": {
 "key": "01231786-CB-7",
@@ -20029,7 +20639,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "317770"
 },
 "01353024-CB-4": {
 "key": "01353024-CB-4",
@@ -20107,7 +20718,26 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-08-15",
+"before": 1585.0,
+"after": 1216.0,
+"reason": "시가변동에 따른 전환가액 조정",
+"rcept_no": "20260909900632"
+},
+{
+"dt": "2026-11-16",
+"before": 1216.0,
+"after": 5550.0,
+"reason": "시가변동에 따른 전환가액 조정",
+"rcept_no": "20261116902345"
+}
+],
+"price_now": 5550.0,
+"price_now_dt": "2026-11-16",
+"stock_code": "317240"
 },
 "01325429-CB-9": {
 "key": "01325429-CB-9",
@@ -20256,7 +20886,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "306620"
 },
 "00346407-CB-24": {
 "key": "00346407-CB-24",
@@ -20321,7 +20952,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-11-18",
+"before": 3585.0,
+"after": 2510.0,
+"reason": "- 이 조정은 전환가액 조정사유에 의한 조정으로 별도의 이사회를 개최하지 않았습니다.",
+"rcept_no": "20261118900295"
+}
+],
+"price_now": 2510.0,
+"price_now_dt": "2026-11-18",
+"stock_code": "040350"
 },
 "00141404-CB-6": {
 "key": "00141404-CB-6",
@@ -20368,7 +21011,8 @@
 "call_ytc"
 ],
 "corrections": 3,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "006740"
 },
 "00327396-CB-18": {
 "key": "00327396-CB-18",
@@ -20415,7 +21059,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "082210"
 },
 "00577335-CB-7": {
 "key": "00577335-CB-7",
@@ -20462,7 +21107,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "129920"
 },
 "00298377-BW-6": {
 "key": "00298377-BW-6",
@@ -20725,7 +21371,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "040910"
 },
 "00117300-CB-42": {
 "key": "00117300-CB-42",
@@ -20893,7 +21540,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "002710"
 },
 "00617314-CB-1": {
 "key": "00617314-CB-1",
@@ -21039,7 +21687,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "219130"
 },
 "00615723-CB-7": {
 "key": "00615723-CB-7",
@@ -21086,7 +21735,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "123010"
 },
 "00605522-CB-8": {
 "key": "00605522-CB-8",
@@ -21135,7 +21785,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-10-14",
+"before": 3452.0,
+"after": 3122.0,
+"reason": "시가하락에 의한 전환가액 조정",
+"rcept_no": "20261014900502"
+}
+],
+"price_now": 3122.0,
+"price_now_dt": "2026-10-14",
+"stock_code": "290690"
 },
 "00545114-CB-5": {
 "key": "00545114-CB-5",
@@ -21182,7 +21844,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-08-20",
+"before": 1466.0,
+"after": 1173.0,
+"reason": "시가변동에 따른 전환가 조정",
+"rcept_no": "20260820900312"
+}
+],
+"price_now": 1173.0,
+"price_now_dt": "2026-08-20",
+"stock_code": "084650"
 },
 "01405451-CB-4": {
 "key": "01405451-CB-4",
@@ -21249,7 +21923,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "347860"
 },
 "00642541-CB-18": {
 "key": "00642541-CB-18",
@@ -21296,7 +21971,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "127120"
 },
 "01718407-CB-2": {
 "key": "01718407-CB-2",
@@ -21544,7 +22220,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "478560"
 },
 "01255652-CB-2": {
 "key": "01255652-CB-2",
@@ -21870,7 +22547,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "281740"
 },
 "00364740-CB-7": {
 "key": "00364740-CB-7",
@@ -21956,7 +22634,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "100590"
 },
 "01246034-CB-10": {
 "key": "01246034-CB-10",
@@ -22004,7 +22683,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "290660"
 },
 "01407909-CB-3": {
 "key": "01407909-CB-3",
@@ -22062,7 +22742,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "336570"
 },
 "00351579-CB-17": {
 "key": "00351579-CB-17",
@@ -22110,7 +22791,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "049470"
 },
 "00259545-EB-43": {
 "key": "00259545-EB-43",
@@ -22418,7 +23100,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "123040",
+"target_name": "명신산업 주식회사 기명식 보통주",
+"target_code": "009900",
+"target_self": false
 },
 "00475976-CB-13": {
 "key": "00475976-CB-13",
@@ -22476,7 +23162,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "083640"
 },
 "00896753-CB-17": {
 "key": "00896753-CB-17",
@@ -22542,7 +23229,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-10-08",
+"before": 3420.0,
+"after": 3017.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20261008900742"
+}
+],
+"price_now": 3017.0,
+"price_now_dt": "2026-10-08",
+"stock_code": "159910"
 },
 "00605522-CB-9": {
 "key": "00605522-CB-9",
@@ -22589,7 +23288,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-10-20",
+"before": 3412.0,
+"after": 2955.0,
+"reason": "시가하락에 의한 전환가액 조정",
+"rcept_no": "20261020900418"
+}
+],
+"price_now": 2955.0,
+"price_now_dt": "2026-10-20",
+"stock_code": "290690"
 },
 "01141599-CB-6": {
 "key": "01141599-CB-6",
@@ -22636,7 +23347,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-06-30",
+"before": 3210.0,
+"after": 3198.0,
+"reason": "1. 조정근거 본 사채를 소유한 자가 전환청구권 행사를 하기 전에 발행회사가 시가를 하회하는 발행가액으로 유상증자, 주식배당 및 준비금의 자본전",
+"rcept_no": "20260630900796"
+}
+],
+"price_now": 3198.0,
+"price_now_dt": "2026-06-30",
+"stock_code": "261780"
 },
 "00367482-CB-17": {
 "key": "00367482-CB-17",
@@ -22683,7 +23406,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-08-26",
+"before": 5769.0,
+"after": 4039.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20260826900489"
+}
+],
+"price_now": 4039.0,
+"price_now_dt": "2026-08-26",
+"stock_code": "069540"
 },
 "01046391-CB-7": {
 "key": "01046391-CB-7",
@@ -22798,7 +23533,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "217330"
 },
 "00453442-CB-3": {
 "key": "00453442-CB-3",
@@ -22865,7 +23601,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-10-27",
+"before": 10352.0,
+"after": 7247.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20261027900338"
+}
+],
+"price_now": 7247.0,
+"price_now_dt": "2026-10-27",
+"stock_code": "059270"
 },
 "00608839-CB-18": {
 "key": "00608839-CB-18",
@@ -22931,7 +23679,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "096690"
 },
 "00108612-CB-32": {
 "key": "00108612-CB-32",
@@ -23099,7 +23848,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "017860"
 },
 "00187770-CB-5": {
 "key": "00187770-CB-5",
@@ -23246,7 +23996,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "032300"
 },
 "00107677-CB-6": {
 "key": "00107677-CB-6",
@@ -23293,7 +24044,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-11-27",
+"before": 10095.0,
+"after": 3539.0,
+"reason": "1. 조정근거 가. 본 사채를 소유한 자가 전환청구를 하기 전에 발행회사가 본 사채의 직전 전환가액을 하회하는 발행가액으로 유상증자를 하는 경우",
+"rcept_no": "20261130800710"
+}
+],
+"price_now": 3539.0,
+"price_now_dt": "2026-11-27",
+"stock_code": "002070"
 },
 "01587056-BW-2": {
 "key": "01587056-BW-2",
@@ -23411,7 +24174,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "419080"
 },
 "00303703-CB-6": {
 "key": "00303703-CB-6",
@@ -23548,7 +24312,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "065770"
 },
 "00110431-CB-10": {
 "key": "00110431-CB-10",
@@ -23595,7 +24360,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "067290"
 },
 "00244747-BW-2": {
 "key": "00244747-BW-2",
@@ -23654,7 +24420,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "140860"
 },
 "00961774-CB-6": {
 "key": "00961774-CB-6",
@@ -23731,7 +24498,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "179900"
 },
 "00110750-CB-24": {
 "key": "00110750-CB-24",
@@ -23778,7 +24546,33 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2024-08-29",
+"before": 4245.0,
+"after": 2975.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20260831900617"
+},
+{
+"dt": "2024-08-29",
+"before": 4245.0,
+"after": 2972.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20260901900324"
+},
+{
+"dt": "2026-08-29",
+"before": 4250.0,
+"after": 2975.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20260918900339"
+}
+],
+"price_now": 2975.0,
+"price_now_dt": "2026-08-29",
+"stock_code": "019570"
 },
 "01686755-CB-10": {
 "key": "01686755-CB-10",
@@ -24218,7 +25012,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "441270"
 },
 "00152385-CB-31": {
 "key": "00152385-CB-31",
@@ -24265,7 +25060,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "007460"
 },
 "00101044-CB-19": {
 "key": "00101044-CB-19",
@@ -24312,7 +25108,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-07-28",
+"before": 4433.0,
+"after": 4402.0,
+"reason": "직전 전환가액 및 시가를 하회하는 발행가액으로 유상증자를 함에 따른 전환가액 조정",
+"rcept_no": "20260728800825"
+}
+],
+"price_now": 4402.0,
+"price_now_dt": "2026-07-28",
+"stock_code": "003060"
 },
 "00469799-CB-31": {
 "key": "00469799-CB-31",
@@ -24359,7 +25167,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "074610"
 },
 "00495633-CB-7": {
 "key": "00495633-CB-7",
@@ -24687,7 +25496,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "146060"
 },
 "00492894-CB-16": {
 "key": "00492894-CB-16",
@@ -24734,7 +25544,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "082270"
 },
 "00403766-CB-3": {
 "key": "00403766-CB-3",
@@ -24790,7 +25601,26 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-09-10",
+"before": 5604.0,
+"after": 3923.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20260910900380"
+},
+{
+"dt": "2026-09-10",
+"before": 5531.0,
+"after": 3872.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20260911900450"
+}
+],
+"price_now": 3872.0,
+"price_now_dt": "2026-09-10",
+"stock_code": "062970"
 },
 "00101044-CB-20": {
 "key": "00101044-CB-20",
@@ -24837,7 +25667,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-07-28",
+"before": 2353.0,
+"after": 2337.0,
+"reason": "직전 전환가액 및 시가를 하회하는 발행가액으로 유상증자를 함에 따른 전환가액 조정",
+"rcept_no": "20260728800825"
+}
+],
+"price_now": 2337.0,
+"price_now_dt": "2026-07-28",
+"stock_code": "003060"
 },
 "01409095-CB-7": {
 "key": "01409095-CB-7",
@@ -24885,7 +25727,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-09-04",
+"before": 2567.0,
+"after": 1797.0,
+"reason": "시가하락에 의한 조정",
+"rcept_no": "20260904900349"
+}
+],
+"price_now": 1797.0,
+"price_now_dt": "2026-09-04",
+"stock_code": "377030"
 },
 "00766106-CB-18": {
 "key": "00766106-CB-18",
@@ -24932,7 +25786,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-09-16",
+"before": 3770.0,
+"after": 2639.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20260916900571"
+}
+],
+"price_now": 2639.0,
+"price_now_dt": "2026-09-16",
+"stock_code": "105550"
 },
 "00365590-CB-17": {
 "key": "00365590-CB-17",
@@ -24979,7 +25845,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "067630"
 },
 "01022902-CB-10": {
 "key": "01022902-CB-10",
@@ -25026,7 +25893,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "179530"
 },
 "00681373-EB-3": {
 "key": "00681373-EB-3",
@@ -25134,7 +26002,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "197140",
+"target_name": "발행회사는 만기일 전에 교환대상주식으로 교환되지 아니한 본건 교환사채에 대하여 그 전자등록금액의 100%를 만기일에 일시 상환한다. 다만, 그 만기일 또는 상환일이 영업일이 아닌 경우에는 추가 이자 없이 그다음 영업일에 상환한다.",
+"target_code": null,
+"target_self": false
 },
 "00667425-CB-5": {
 "key": "00667425-CB-5",
@@ -25231,7 +26103,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-11-16",
+"before": 9635.0,
+"after": 9560.0,
+"reason": "1. 조정근거 - 제3회 전환사채:인수계약서 제3조 26항 4)목 전환가액의 조정 가. 본 사채를 소유한 자가 전환청구를 하기 전에 발행회사가 ",
+"rcept_no": "20261117900358"
+}
+],
+"price_now": 9560.0,
+"price_now_dt": "2026-11-16",
+"stock_code": "200470"
 },
 "00392691-CB-17": {
 "key": "00392691-CB-17",
@@ -25341,7 +26225,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "064800"
 },
 "01326279-CB-8": {
 "key": "01326279-CB-8",
@@ -25817,7 +26702,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "307180"
 },
 "00389998-CB-34": {
 "key": "00389998-CB-34",
@@ -25992,7 +26878,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "066980"
 },
 "00144243-CB-18": {
 "key": "00144243-CB-18",
@@ -26041,7 +26928,40 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-07-08",
+"before": 1071.0,
+"after": 997.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20260708900633"
+},
+{
+"dt": "2026-08-10",
+"before": 997.0,
+"after": 937.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20260810900508"
+},
+{
+"dt": "2026-09-08",
+"before": 937.0,
+"after": 1071.0,
+"reason": "시가상승에 따른 전환가액 조정",
+"rcept_no": "20260908900491"
+},
+{
+"dt": "2026-11-08",
+"before": 5355.0,
+"after": 4760.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20261109900503"
+}
+],
+"price_now": 4760.0,
+"price_now_dt": "2026-11-08",
+"stock_code": "018000"
 },
 "00125664-CB-4": {
 "key": "00125664-CB-4",
@@ -26410,7 +27330,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "012210"
 },
 "00105299-EB-54": {
 "key": "00105299-EB-54",
@@ -26772,7 +27693,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "014280",
+"target_name": "삼미금속 주식회사 기명식 보통주",
+"target_code": "012210",
+"target_self": false
 },
 "01370863-CB-3": {
 "key": "01370863-CB-3",
@@ -27000,7 +27925,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "402490"
 },
 "01370863-BW-4": {
 "key": "01370863-BW-4",
@@ -27109,7 +28035,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "402490"
 },
 "00101433-EB-40": {
 "key": "00101433-EB-40",
@@ -27175,7 +28102,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "002100",
+"target_name": "본 사채 발행을 결의한 이사회결의일 전일을 기산일로 하여 다음 각목의 가액 중 높은 가액을 기준주가로 하여, 기준주가의 123.96%를 최초 교환가액으로 하되 원단위 미만은 절상한다. 가. 교환대상주식(주식회사 아이스크림미디어 기명식 보통주)의 1개월 가중산술평균주가, 1주일 가중산술평균주가 및 최근일 가중산술평균주가를 산술평균한가액나. 교환대상주식(주식회사 아이스크림미디어 기명식 보통주)의 최근일 가중산술평균주가",
+"target_code": null,
+"target_self": false
 },
 "00164478-CB-312": {
 "key": "00164478-CB-312",
@@ -27240,7 +28171,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "000720"
 },
 "00260392-CB-27": {
 "key": "00260392-CB-27",
@@ -27288,7 +28220,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "006340"
 },
 "01110474-CB-3": {
 "key": "01110474-CB-3",
@@ -27336,7 +28269,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "298060"
 },
 "00110750-CB-25": {
 "key": "00110750-CB-25",
@@ -27383,7 +28317,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-09-18",
+"before": 4250.0,
+"after": 2975.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20260918900344"
+}
+],
+"price_now": 2975.0,
+"price_now_dt": "2026-09-18",
+"stock_code": "019570"
 },
 "00128032-CB-24": {
 "key": "00128032-CB-24",
@@ -27520,7 +28466,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "000520"
 },
 "00406037-CB-5": {
 "key": "00406037-CB-5",
@@ -27567,7 +28514,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "083660"
 },
 "01062867-CB-9": {
 "key": "01062867-CB-9",
@@ -27746,7 +28694,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "214680"
 },
 "00761952-CB-8": {
 "key": "00761952-CB-8",
@@ -27793,7 +28742,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "123860"
 },
 "00141404-CB-7": {
 "key": "00141404-CB-7",
@@ -27849,7 +28799,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "006740"
 },
 "00247975-CB-3": {
 "key": "00247975-CB-3",
@@ -27896,7 +28847,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "036830"
 },
 "00313649-CB-12": {
 "key": "00313649-CB-12",
@@ -27943,7 +28895,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "048410"
 },
 "00158024-CB-5": {
 "key": "00158024-CB-5",
@@ -28258,7 +29211,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "024840"
 },
 "00942131-CB-6": {
 "key": "00942131-CB-6",
@@ -28305,7 +29259,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "238090"
 },
 "01042429-CB-7": {
 "key": "01042429-CB-7",
@@ -28779,7 +29734,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "205500"
 },
 "01585155-CB-2": {
 "key": "01585155-CB-2",
@@ -28907,7 +29863,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "440320"
 },
 "01222867-CB-11": {
 "key": "01222867-CB-11",
@@ -29166,7 +30123,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "216080"
 },
 "00367695-CB-35": {
 "key": "00367695-CB-35",
@@ -29222,7 +30180,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "060900"
 },
 "00442905-CB-5": {
 "key": "00442905-CB-5",
@@ -29389,7 +30348,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "104040"
 },
 "01075126-CB-13": {
 "key": "01075126-CB-13",
@@ -29445,7 +30405,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "223310"
 },
 "00220613-CB-7": {
 "key": "00220613-CB-7",
@@ -29493,7 +30454,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "092790"
 },
 "01228515-CB-10": {
 "key": "01228515-CB-10",
@@ -29540,7 +30502,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "270520"
 },
 "00842619-CB-6": {
 "key": "00842619-CB-6",
@@ -29605,7 +30568,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "141080"
 },
 "01559637-BW-4": {
 "key": "01559637-BW-4",
@@ -29743,7 +30707,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "439580"
 },
 "00332927-CB-5": {
 "key": "00332927-CB-5",
@@ -29791,7 +30756,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "194370"
 },
 "00332927-CB-6": {
 "key": "00332927-CB-6",
@@ -29839,7 +30805,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "194370"
 },
 "01022902-CB-11": {
 "key": "01022902-CB-11",
@@ -29886,7 +30853,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "179530"
 },
 "00874803-CB-1": {
 "key": "00874803-CB-1",
@@ -30275,7 +31243,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "211270"
 },
 "01364297-CB-5": {
 "key": "01364297-CB-5",
@@ -30350,7 +31319,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "322780"
 },
 "00380429-CB-9": {
 "key": "00380429-CB-9",
@@ -30757,7 +31727,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "058820"
 },
 "00292434-CB-9": {
 "key": "00292434-CB-9",
@@ -30846,7 +31817,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "048530"
 },
 "01146220-CB-4": {
 "key": "01146220-CB-4",
@@ -31046,7 +32018,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "271830"
 },
 "00104120-CB-4": {
 "key": "00104120-CB-4",
@@ -31093,7 +32066,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "026910"
 },
 "01514005-CB-2": {
 "key": "01514005-CB-2",
@@ -31140,7 +32114,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-10-13",
+"before": 2105.0,
+"after": 1561.0,
+"reason": "시가변동에 따른 전환가액 조정",
+"rcept_no": "20261013900328"
+}
+],
+"price_now": 1561.0,
+"price_now_dt": "2026-10-13",
+"stock_code": "355390"
 },
 "00161781-CB-7": {
 "key": "00161781-CB-7",
@@ -31421,7 +32407,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "025980"
 },
 "00148531-CB-5": {
 "key": "00148531-CB-5",
@@ -31477,7 +32464,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "023440"
 },
 "00961774-CB-7": {
 "key": "00961774-CB-7",
@@ -31524,7 +32512,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "179900"
 },
 "01569102-CB-2": {
 "key": "01569102-CB-2",
@@ -31732,7 +32721,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "388790"
 },
 "00141404-CB-8": {
 "key": "00141404-CB-8",
@@ -31779,7 +32769,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "006740"
 },
 "00753643-CB-12": {
 "key": "00753643-CB-12",
@@ -31826,7 +32817,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "109070"
 },
 "00372226-CB-1": {
 "key": "00372226-CB-1",
@@ -31903,7 +32895,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "131290"
 },
 "01075126-CB-14": {
 "key": "01075126-CB-14",
@@ -31950,7 +32943,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-10-20",
+"before": 4225.0,
+"after": 3005.0,
+"reason": "1. 조정 근거 1) 본 사채를 소유한 자가 전환청구권 행사를 하기 전에 발행회사가 시가를 하회하는 발행가액으로 유상증자, 주식배당 및 준비금의",
+"rcept_no": "20261020900320"
+}
+],
+"price_now": 3005.0,
+"price_now_dt": "2026-10-20",
+"stock_code": "223310"
 },
 "01335453-CB-4": {
 "key": "01335453-CB-4",
@@ -32015,7 +33020,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "309930"
 },
 "00765897-CB-3": {
 "key": "00765897-CB-3",
@@ -32093,7 +33099,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "448900"
 },
 "00252269-CB-9": {
 "key": "00252269-CB-9",
@@ -32142,7 +33149,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "038880"
 },
 "00152385-CB-32": {
 "key": "00152385-CB-32",
@@ -32189,7 +33197,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "007460"
 },
 "01565054-CB-6": {
 "key": "01565054-CB-6",
@@ -32664,7 +33673,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "318060"
 },
 "00148531-CB-6": {
 "key": "00148531-CB-6",
@@ -32711,7 +33721,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "023440"
 },
 "01515864-CB-2": {
 "key": "01515864-CB-2",
@@ -32767,7 +33778,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-10-22",
+"before": 2491.0,
+"after": 1987.0,
+"reason": "시가 하락에 따른 전환가액 조정",
+"rcept_no": "20261022900607"
+}
+],
+"price_now": 1987.0,
+"price_now_dt": "2026-10-22",
+"stock_code": "396270"
 },
 "00267906-EB-2": {
 "key": "00267906-EB-2",
@@ -32816,7 +33839,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "019010",
+"target_name": "삼성전자 주식회사 기명식 보통주",
+"target_code": "005930",
+"target_self": false
 },
 "01416642-CB-4": {
 "key": "01416642-CB-4",
@@ -32863,7 +33890,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "340360"
 },
 "00122205-CB-37": {
 "key": "00122205-CB-37",
@@ -32910,7 +33938,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-10-29",
+"before": 1216.0,
+"after": 1185.0,
+"reason": "시가하락에 의한 전환가액 조정",
+"rcept_no": "20261029900268"
+}
+],
+"price_now": 1185.0,
+"price_now_dt": "2026-10-29",
+"stock_code": "018700"
 },
 "00896753-CB-18": {
 "key": "00896753-CB-18",
@@ -32957,7 +33997,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "159910"
 },
 "00117276-CB-5": {
 "key": "00117276-CB-5",
@@ -33131,7 +34172,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-11-09",
+"before": 24307.0,
+"after": 22104.0,
+"reason": "시가하락에 따른 전환가액 조정",
+"rcept_no": "20261109900727"
+}
+],
+"price_now": 22104.0,
+"price_now_dt": "2026-11-09",
+"stock_code": "007390"
 },
 "00367482-CB-18": {
 "key": "00367482-CB-18",
@@ -33189,7 +34242,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "069540"
 },
 "01381984-CB-6": {
 "key": "01381984-CB-6",
@@ -33256,7 +34310,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-10-30",
+"before": 2685.0,
+"after": 1880.0,
+"reason": "1. 조정근거 가. 본 사채권을 소유한 자가 전환청구를 하기 전에 발행회사가 시가를 하회하는 발행가액으로 유상증자, 무상증자, 주식배당 및 준비",
+"rcept_no": "20261030900451"
+}
+],
+"price_now": 1880.0,
+"price_now_dt": "2026-10-30",
+"stock_code": "357880"
 },
 "00579980-CB-6": {
 "key": "00579980-CB-6",
@@ -33425,7 +34491,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "084850"
 },
 "01038693-CB-4": {
 "key": "01038693-CB-4",
@@ -33675,7 +34742,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "203650"
 },
 "00111111-CB-25": {
 "key": "00111111-CB-25",
@@ -33722,7 +34790,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-09-08",
+"before": 1863.0,
+"after": 1857.0,
+"reason": "1. 조정근거 : (주)대양금속 제25회 무기명식 이권부 무보증 사모 전환사채 인수계약서 제3조 제26항 제4)호 가목 가. \"본 사채\"를 소유",
+"rcept_no": "20260908800548"
+}
+],
+"price_now": 1857.0,
+"price_now_dt": "2026-09-08",
+"stock_code": "009190"
 },
 "01703849-CB-3": {
 "key": "01703849-CB-3",
@@ -34150,7 +35230,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "473980"
 },
 "01093007-CB-1": {
 "key": "01093007-CB-1",
@@ -34197,7 +35278,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "229640"
 },
 "00403766-CB-4": {
 "key": "00403766-CB-4",
@@ -34253,7 +35335,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "062970"
 },
 "01098792-CB-5": {
 "key": "01098792-CB-5",
@@ -34300,7 +35383,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "226340"
 },
 "01098792-CB-6": {
 "key": "01098792-CB-6",
@@ -34347,7 +35431,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "226340"
 },
 "00138242-CB-124": {
 "key": "00138242-CB-124",
@@ -34394,7 +35479,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "003620"
 },
 "00181712-CB-1": {
 "key": "00181712-CB-1",
@@ -34450,7 +35536,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "034730"
 },
 "00660750-EB-2": {
 "key": "00660750-EB-2",
@@ -34498,7 +35585,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "166090",
+"target_name": "본건 사채 발행을 위한 이사회 결의일 전 영업일을 기산일로 하여 산정한 다음 각 항의 가액 중 높은 가액에 10%를 할증한 금액으로 한다. 단, 위의 산식에 의한 교환가액의 일(1)원 단위 미만은 절상한다. (1) 대상회사의 직전 1개월 간 가중산술평균주가, 직전 1주일 간 가중산술평균주가(가중산술평균주가는 해당 기간 동안 한국거래소에서 거래된 교환대상주식의 총 거래금액을 총 거래량으로 나눈 가격을 말한다.), 최근일(기산일) 가중산술평균주가를 산술평균한 가액 (2) 대상회사의 최근일(기산일) 가중산술평균주가",
+"target_code": null,
+"target_self": false
 },
 "00231044-CB-20": {
 "key": "00231044-CB-20",
@@ -34955,7 +36046,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "032820"
 },
 "00296078-CB-5": {
 "key": "00296078-CB-5",
@@ -35002,7 +36094,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "054620"
 },
 "00199252-CB-44": {
 "key": "00199252-CB-44",
@@ -35069,7 +36162,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "028300"
 },
 "00169048-CB-37": {
 "key": "00169048-CB-37",
@@ -35116,7 +36210,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "003580"
 },
 "00317210-CB-20": {
 "key": "00317210-CB-20",
@@ -35628,7 +36723,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "043260"
 },
 "01480708-CB-2": {
 "key": "01480708-CB-2",
@@ -36146,7 +37242,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "376270"
 },
 "00116426-CB-25": {
 "key": "00116426-CB-25",
@@ -36202,7 +37299,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "009730"
 },
 "00152385-CB-33": {
 "key": "00152385-CB-33",
@@ -36249,7 +37347,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "007460"
 },
 "00152385-CB-34": {
 "key": "00152385-CB-34",
@@ -36296,7 +37395,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "007460"
 },
 "01187494-CB-4": {
 "key": "01187494-CB-4",
@@ -36424,7 +37524,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "261200"
 },
 "00474588-CB-2": {
 "key": "00474588-CB-2",
@@ -36657,7 +37758,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "107640"
 },
 "00563518-CB-4": {
 "key": "00563518-CB-4",
@@ -36875,7 +37977,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "126340"
 },
 "01274310-CB-6": {
 "key": "01274310-CB-6",
@@ -36922,7 +38025,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "294090"
 },
 "00276834-CB-14": {
 "key": "00276834-CB-14",
@@ -36970,7 +38074,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "052900"
 },
 "01546101-CB-6": {
 "key": "01546101-CB-6",
@@ -37148,7 +38253,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "451220"
 },
 "00115287-CB-118": {
 "key": "00115287-CB-118",
@@ -37196,7 +38302,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "004140"
 },
 "00416414-CB-10": {
 "key": "00416414-CB-10",
@@ -37252,7 +38359,8 @@
 "call_ytc"
 ],
 "corrections": 2,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "089140"
 },
 "01105621-CB-19": {
 "key": "01105621-CB-19",
@@ -37299,7 +38407,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "227950"
 },
 "01142075-CB-8": {
 "key": "01142075-CB-8",
@@ -37346,7 +38455,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "163730"
 },
 "01299203-CB-1": {
 "key": "01299203-CB-1",
@@ -37565,7 +38675,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "453450"
 },
 "01299203-CB-2": {
 "key": "01299203-CB-2",
@@ -37614,7 +38725,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "453450"
 },
 "00838005-CB-41": {
 "key": "00838005-CB-41",
@@ -37680,7 +38792,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "178320"
 },
 "00297989-CB-13": {
 "key": "00297989-CB-13",
@@ -37728,7 +38841,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "046120"
 },
 "00838005-CB-40": {
 "key": "00838005-CB-40",
@@ -38085,7 +39199,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "178320"
 },
 "01440153-CB-8": {
 "key": "01440153-CB-8",
@@ -38132,7 +39247,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "351320"
 },
 "00838005-CB-42": {
 "key": "00838005-CB-42",
@@ -38188,7 +39304,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "178320"
 },
 "01601222-CB-2": {
 "key": "01601222-CB-2",
@@ -38346,7 +39463,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "413630"
 },
 "00138242-CB-125": {
 "key": "00138242-CB-125",
@@ -38678,7 +39796,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "003620"
 },
 "00186559-CB-4": {
 "key": "00186559-CB-4",
@@ -38725,7 +39844,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "031820"
 },
 "00317210-CB-21": {
 "key": "00317210-CB-21",
@@ -38782,7 +39902,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "043260"
 },
 "00526951-CB-6": {
 "key": "00526951-CB-6",
@@ -38841,7 +39962,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "095190"
 },
 "00126414-CB-33": {
 "key": "00126414-CB-33",
@@ -38915,7 +40037,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "001360"
 },
 "00403766-CB-5": {
 "key": "00403766-CB-5",
@@ -38971,7 +40094,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "062970"
 },
 "00403766-CB-6": {
 "key": "00403766-CB-6",
@@ -39036,7 +40160,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "062970"
 },
 "00152385-CB-35": {
 "key": "00152385-CB-35",
@@ -39101,7 +40226,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "007460"
 },
 "01051472-CB-8": {
 "key": "01051472-CB-8",
@@ -39138,7 +40264,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "229000"
 },
 "00924931-CB-5": {
 "key": "00924931-CB-5",
@@ -39397,61 +40524,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
-},
-"00530413-CB-11": {
-"key": "00530413-CB-11",
-"rcept_no": "20260908000001",
-"first_dt": "2026-09-08",
-"corp": "더코디",
-"corp_code": "00530413",
-"market": "코스닥",
-"kind": "CB",
-"round": "11",
-"amount_eok": null,
-"coupon": null,
-"ytm": null,
-"maturity": null,
-"tenor_y": null,
-"price": null,
-"refix_floor": null,
-"pay_date": null,
-"use": [],
-"method": "사모",
-"investors": [
-{
-"name": "골드마크조합",
-"type": "기타법인",
-"group": "골드마크조합",
-"gps": [
-"골드마크조합"
-],
-"gp_src": "본인"
-},
-{
-"name": "호라이즌조합",
-"type": "기타법인",
-"group": "호라이즌조합",
-"gps": [
-"호라이즌조합"
-],
-"gp_src": "본인"
-}
-],
-"put": true,
-"put_start_m": 12,
-"call": false,
-"call_pct": null,
-"call_ytc": null,
-"est": [
-"put",
-"put_start_m",
-"call",
-"call_pct",
-"call_ytc"
-],
-"corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "0004V0"
 },
 "01141599-CB-7": {
 "key": "01141599-CB-7",
@@ -39498,7 +40572,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "261780"
 },
 "01326279-CB-9": {
 "key": "01326279-CB-9",
@@ -39545,7 +40620,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "307180"
 },
 "01657197-CB-1": {
 "key": "01657197-CB-1",
@@ -40053,7 +41129,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "489460"
 },
 "00406037-CB-6": {
 "key": "00406037-CB-6",
@@ -40109,7 +41186,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "083660"
 },
 "00618410-CB-19": {
 "key": "00618410-CB-19",
@@ -40156,7 +41234,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "101000"
 },
 "01407158-CB-2": {
 "key": "01407158-CB-2",
@@ -40393,7 +41472,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "333050"
 },
 "01764099-CB-2": {
 "key": "01764099-CB-2",
@@ -40652,7 +41732,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "474650"
 },
 "01141599-CB-8": {
 "key": "01141599-CB-8",
@@ -40699,7 +41780,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "261780"
 },
 "00169048-CB-38": {
 "key": "00169048-CB-38",
@@ -40774,7 +41856,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "003580"
 },
 "00188973-CB-2": {
 "key": "00188973-CB-2",
@@ -40831,7 +41914,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "061250"
 },
 "01370322-BW-2": {
 "key": "01370322-BW-2",
@@ -41009,7 +42093,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "0013V0"
 },
 "00350020-CB-13": {
 "key": "00350020-CB-13",
@@ -41297,7 +42382,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "049120"
 },
 "01309795-CB-4": {
 "key": "01309795-CB-4",
@@ -41427,7 +42513,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "297570"
 },
 "00186939-CB-6": {
 "key": "00186939-CB-6",
@@ -41504,7 +42591,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "026150"
 },
 "01315042-CB-8": {
 "key": "01315042-CB-8",
@@ -41551,7 +42639,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "340810"
 },
 "01430475-CB-8": {
 "key": "01430475-CB-8",
@@ -41688,7 +42777,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "357120"
 },
 "01430475-CB-9": {
 "key": "01430475-CB-9",
@@ -41745,7 +42835,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "357120"
 },
 "01514698-CB-7": {
 "key": "01514698-CB-7",
@@ -41801,7 +42892,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "373200"
 },
 "00367695-CB-36": {
 "key": "00367695-CB-36",
@@ -41848,7 +42940,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "060900"
 },
 "01689266-CB-1": {
 "key": "01689266-CB-1",
@@ -41895,7 +42988,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "431190"
 },
 "01142075-CB-9": {
 "key": "01142075-CB-9",
@@ -41932,7 +43026,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "163730"
 },
 "01437858-CB-1": {
 "key": "01437858-CB-1",
@@ -42047,7 +43142,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "363250"
 },
 "00151605-CB-16": {
 "key": "00151605-CB-16",
@@ -42094,7 +43190,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "013720"
 },
 "01310773-CB-4": {
 "key": "01310773-CB-4",
@@ -42201,7 +43298,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "333620"
 },
 "00963976-CB-22": {
 "key": "00963976-CB-22",
@@ -42649,7 +43747,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "255220"
 },
 "00367871-CB-5": {
 "key": "00367871-CB-5",
@@ -42697,7 +43796,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "352940"
 },
 "00619507-CB-9": {
 "key": "00619507-CB-9",
@@ -42805,7 +43905,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "112290"
 },
 "00619640-CB-8": {
 "key": "00619640-CB-8",
@@ -43252,7 +44353,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "101360"
 },
 "00366137-EB-4": {
 "key": "00366137-EB-4",
@@ -43406,7 +44508,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "151860",
+"target_name": "KG스틸 주식회사 기명식 보통주식",
+"target_code": "016380",
+"target_self": false
 },
 "01524118-CB-2": {
 "key": "01524118-CB-2",
@@ -43705,7 +44811,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "417010"
 },
 "00367482-CB-19": {
 "key": "00367482-CB-19",
@@ -43752,7 +44859,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "069540"
 },
 "00145598-CB-4": {
 "key": "00145598-CB-4",
@@ -43827,7 +44935,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "102460"
 },
 "01559637-CB-2": {
 "key": "01559637-CB-2",
@@ -43875,7 +44984,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "439580"
 },
 "01458161-CB-1": {
 "key": "01458161-CB-1",
@@ -44274,7 +45384,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "484810"
 },
 "01514227-CB-2": {
 "key": "01514227-CB-2",
@@ -44783,7 +45894,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "458870"
 },
 "01412725-CB-15": {
 "key": "01412725-CB-15",
@@ -44866,7 +45978,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "336260"
 },
 "01412725-BW-16": {
 "key": "01412725-BW-16",
@@ -44931,7 +46044,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "336260"
 },
 "00177816-CB-9": {
 "key": "00177816-CB-9",
@@ -45390,7 +46504,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "078600"
 },
 "01275665-CB-4": {
 "key": "01275665-CB-4",
@@ -45437,7 +46552,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "302550"
 },
 "01274310-CB-7": {
 "key": "01274310-CB-7",
@@ -45484,7 +46600,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "294090"
 },
 "00226352-CB-11": {
 "key": "00226352-CB-11",
@@ -45696,7 +46813,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "032500"
 },
 "00563518-CB-5": {
 "key": "00563518-CB-5",
@@ -46024,7 +47142,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "126340"
 },
 "00106313-CB-304": {
 "key": "00106313-CB-304",
@@ -46082,7 +47201,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "002990"
 },
 "00309831-CB-4": {
 "key": "00309831-CB-4",
@@ -46129,7 +47249,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "061040"
 },
 "00309831-CB-5": {
 "key": "00309831-CB-5",
@@ -46176,7 +47297,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "061040"
 },
 "01551042-CB-2": {
 "key": "01551042-CB-2",
@@ -46354,7 +47476,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "397810"
 },
 "01381984-CB-7": {
 "key": "01381984-CB-7",
@@ -46401,7 +47524,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "357880"
 },
 "00406329-CB-7": {
 "key": "00406329-CB-7",
@@ -46457,7 +47581,19 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"adjustments": [
+{
+"dt": "2026-11-26",
+"before": 1000.0,
+"after": 5000.0,
+"reason": "-자본감소(감자)(주1,주2)에 따른 전환가액의 조정 (주1) 5:1 감자 방식: 1주당 액면가액 1,000원인 기명식 보통주식 5주를 동일한 ",
+"rcept_no": "20261126900278"
+}
+],
+"price_now": 5000.0,
+"price_now_dt": "2026-11-26",
+"stock_code": "038060"
 },
 "00787057-CB-27": {
 "key": "00787057-CB-27",
@@ -46504,7 +47640,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "115160"
 },
 "00109286-CB-60": {
 "key": "00109286-CB-60",
@@ -46562,7 +47699,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "000490"
 },
 "01329957-CB-4": {
 "key": "01329957-CB-4",
@@ -46819,7 +47957,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "307750"
 },
 "00602279-CB-6": {
 "key": "00602279-CB-6",
@@ -46875,7 +48014,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "186230"
 },
 "01205709-EB-19": {
 "key": "01205709-EB-19",
@@ -46940,7 +48080,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "267250",
+"target_name": "에이치디현대마린솔루션 주식회사 기명식 보통주",
+"target_code": "443060",
+"target_self": false
 },
 "01142075-CB-10": {
 "key": "01142075-CB-10",
@@ -47014,7 +48158,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "163730"
 },
 "00369569-CB-8": {
 "key": "00369569-CB-8",
@@ -47079,7 +48224,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "050090"
 },
 "00493325-CB-8": {
 "key": "00493325-CB-8",
@@ -47227,7 +48373,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "172670"
 },
 "00353878-BW-8": {
 "key": "00353878-BW-8",
@@ -47334,7 +48481,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "058730"
 },
 "01406265-CB-1": {
 "key": "01406265-CB-1",
@@ -47392,202 +48540,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
-},
-"00561723-CB-1": {
-"key": "00561723-CB-1",
-"rcept_no": "20261029000654",
-"first_dt": "2026-10-29",
-"corp": "쏘닉스",
-"corp_code": "00561723",
-"market": "코스닥",
-"kind": "CB",
-"round": "1",
-"amount_eok": null,
-"coupon": null,
-"ytm": null,
-"maturity": null,
-"tenor_y": null,
-"price": null,
-"refix_floor": null,
-"pay_date": null,
-"use": [],
-"method": "사모",
-"investors": [
-{
-"name": "SP 메자닌 일반 사모투자신탁 12호",
-"type": "자산운용",
-"group": "에스피자산운용",
-"gps": [
-"에스피자산운용"
-],
-"gp_src": "펀드표",
-"via": "삼성증권 주식회사"
-},
-{
-"name": "SP 코스닥벤처 일반 사모투자신탁 9호",
-"type": "자산운용",
-"group": "에스피자산운용",
-"gps": [
-"에스피자산운용"
-],
-"gp_src": "펀드표",
-"via": "삼성증권 주식회사"
-},
-{
-"name": "수성코스닥벤처H8 일반 사모투자신탁",
-"type": "자산운용",
-"group": "수성자산운용",
-"gps": [
-"수성자산운용"
-],
-"gp_src": "펀드표",
-"via": "삼성증권 주식회사"
-},
-{
-"name": "수성코스닥벤처H9 일반 사모투자신탁(전문투자자)",
-"type": "자산운용",
-"group": "수성자산운용",
-"gps": [
-"수성자산운용"
-],
-"gp_src": "펀드표",
-"via": "미래에셋증권 주식회사"
-},
-{
-"name": "수성코스닥벤처H10 일반 사모투자신탁",
-"type": "자산운용",
-"group": "수성자산운용",
-"gps": [
-"수성자산운용"
-],
-"gp_src": "펀드표",
-"via": "KB증권 주식회사"
-},
-{
-"name": "GVA 코벤-6 일반 사모투자신탁 제1호",
-"type": "자산운용",
-"group": "지브이에이자산운용",
-"gps": [
-"지브이에이자산운용"
-],
-"gp_src": "펀드표",
-"via": "한국투자증권 주식회사"
-},
-{
-"name": "GVA 코벤-0 일반 사모투자신탁 제2호",
-"type": "자산운용",
-"group": "지브이에이자산운용",
-"gps": [
-"지브이에이자산운용"
-],
-"gp_src": "펀드표",
-"via": "한국투자증권 주식회사"
-},
-{
-"name": "라이프IPO코스닥벤처일반사모투자신탁제13호",
-"type": "자산운용",
-"group": "라이프자산운용",
-"gps": [
-"라이프자산운용"
-],
-"gp_src": "펀드표",
-"via": "NH투자증권 주식회사"
-},
-{
-"name": "라이프IPO코스닥벤처일반사모투자신탁제15호",
-"type": "자산운용",
-"group": "라이프자산운용",
-"gps": [
-"라이프자산운용"
-],
-"gp_src": "펀드표",
-"via": "케이비증권 주식회사"
-},
-{
-"name": "라이프IPO코스닥벤처일반사모투자신탁제16호",
-"type": "자산운용",
-"group": "라이프자산운용",
-"gps": [
-"라이프자산운용"
-],
-"gp_src": "펀드표",
-"via": "케이비증권 주식회사"
-},
-{
-"name": "오라이언 명품 코스닥벤처 일반 사모투자신탁 제129호",
-"type": "자산운용",
-"group": "오라이언자산운용",
-"gps": [
-"오라이언자산운용"
-],
-"gp_src": "펀드표",
-"via": "신한투자증권 주식회사"
-},
-{
-"name": "오라이언 명품 코스닥벤처 일반 사모투자신탁 제145호",
-"type": "자산운용",
-"group": "오라이언자산운용",
-"gps": [
-"오라이언자산운용"
-],
-"gp_src": "펀드표",
-"via": "신한투자증권 주식회사"
-},
-{
-"name": "오라이언 명품 코스닥벤처 일반 사모투자신탁 제149호",
-"type": "자산운용",
-"group": "오라이언자산운용",
-"gps": [
-"오라이언자산운용"
-],
-"gp_src": "펀드표",
-"via": "NH투자증권 주식회사"
-},
-{
-"name": "씨엘코스닥벤처일반사모투자신탁제 3호",
-"type": "자산운용",
-"group": "씨엘자산운용",
-"gps": [
-"씨엘자산운용"
-],
-"gp_src": "펀드표",
-"via": "한국투자증권 주식회사"
-},
-{
-"name": "Sh수협 슈팅스타 코스닥벤처일반사모투자신탁",
-"type": "자산운용",
-"group": "SH수협자산운용",
-"gps": [
-"SH수협자산운용"
-],
-"gp_src": "펀드표",
-"via": "NH투자증권 주식회사"
-},
-{
-"name": "솔론신기술조합20호",
-"type": "신기술조합",
-"group": "솔론인베스트",
-"gps": [
-"솔론인베스트"
-],
-"gp_src": "공시"
-}
-],
-"put": true,
-"put_start_m": 27,
-"call": true,
-"call_pct": 30.0,
-"call_ytc": 0.5,
-"est": [
-"put",
-"put_start_m",
-"call",
-"call_pct",
-"call_ytc"
-],
-"corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "432430"
 },
 "01022902-CB-12": {
 "key": "01022902-CB-12",
@@ -47634,7 +48588,8 @@
 "call_ytc"
 ],
 "corrections": 2,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "179530"
 },
 "00876908-EB-11": {
 "key": "00876908-EB-11",
@@ -47681,7 +48636,11 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "118990",
+"target_name": "전진건설로봇(주) 기명식 보통주",
+"target_code": "079900",
+"target_self": false
 },
 "00104120-CB-5": {
 "key": "00104120-CB-5",
@@ -47737,7 +48696,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "026910"
 },
 "01688568-CB-1": {
 "key": "01688568-CB-1",
@@ -47882,7 +48842,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "468530"
 },
 "01397620-CB-3": {
 "key": "01397620-CB-3",
@@ -48439,7 +49400,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "328130"
 },
 "01061497-CB-16": {
 "key": "01061497-CB-16",
@@ -48486,7 +49448,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "214270"
 },
 "01366000-CB-2": {
 "key": "01366000-CB-2",
@@ -48954,7 +49917,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "323280"
 },
 "00991298-CB-1": {
 "key": "00991298-CB-1",
@@ -49072,7 +50036,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "189330"
 },
 "00381756-CB-2": {
 "key": "00381756-CB-2",
@@ -49131,7 +50096,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "125020"
 },
 "00838005-CB-44": {
 "key": "00838005-CB-44",
@@ -49188,7 +50154,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "178320"
 },
 "00838005-CB-45": {
 "key": "00838005-CB-45",
@@ -49245,7 +50212,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "178320"
 },
 "01326792-CB-7": {
 "key": "01326792-CB-7",
@@ -49302,7 +50270,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "307870"
 },
 "01327746-CB-5": {
 "key": "01327746-CB-5",
@@ -49574,7 +50543,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "310210"
 },
 "01437858-CB-2": {
 "key": "01437858-CB-2",
@@ -49621,7 +50591,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "363250"
 },
 "00110884-CB-26": {
 "key": "00110884-CB-26",
@@ -49668,7 +50639,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "032790"
 },
 "00103547-CB-6": {
 "key": "00103547-CB-6",
@@ -49715,7 +50687,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "018620"
 },
 "01182408-CB-3": {
 "key": "01182408-CB-3",
@@ -49762,7 +50735,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "258790"
 },
 "00528791-CB-3": {
 "key": "00528791-CB-3",
@@ -49810,7 +50784,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "412540"
 },
 "00398701-CB-9": {
 "key": "00398701-CB-9",
@@ -50069,7 +51044,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "066970"
 },
 "00398701-CB-10": {
 "key": "00398701-CB-10",
@@ -50328,7 +51304,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "066970"
 },
 "00105156-CB-5": {
 "key": "00105156-CB-5",
@@ -50375,7 +51352,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "014530"
 },
 "01095722-CB-11": {
 "key": "01095722-CB-11",
@@ -50488,7 +51466,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "222800"
 },
 "00398701-CB-12": {
 "key": "00398701-CB-12",
@@ -50535,7 +51514,8 @@
 "call_ytc"
 ],
 "corrections": 1,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "066970"
 },
 "01095722-BW-12": {
 "key": "01095722-BW-12",
@@ -50766,7 +51746,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "222800"
 },
 "00398701-CB-11": {
 "key": "00398701-CB-11",
@@ -50813,7 +51794,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "066970"
 },
 "00843900-CB-4": {
 "key": "00843900-CB-4",
@@ -50878,7 +51860,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "191410"
 },
 "01498974-CB-2": {
 "key": "01498974-CB-2",
@@ -51116,7 +52099,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "445680"
 },
 "00103130-CB-39": {
 "key": "00103130-CB-39",
@@ -51173,7 +52157,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "009810"
 },
 "00442905-CB-6": {
 "key": "00442905-CB-6",
@@ -51370,7 +52355,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "104040"
 },
 "00367695-CB-37": {
 "key": "00367695-CB-37",
@@ -51417,7 +52403,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "060900"
 },
 "00989664-CB-5": {
 "key": "00989664-CB-5",
@@ -51465,7 +52452,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "166480"
 },
 "01810477-CB-1": {
 "key": "01810477-CB-1",
@@ -51531,7 +52519,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "486990"
 },
 "01588189-CB-1": {
 "key": "01588189-CB-1",
@@ -51596,7 +52585,8 @@
 "call_ytc"
 ],
 "corrections": 0,
-"withdrawn": false
+"withdrawn": false,
+"stock_code": "475400"
 },
 "00398701-CB-13": {
 "key": "00398701-CB-13",
@@ -51625,6 +52615,656 @@
 "call": true,
 "call_pct": null,
 "call_ytc": null,
+"est": [
+"put",
+"put_start_m",
+"call",
+"call_pct",
+"call_ytc"
+],
+"corrections": 0,
+"withdrawn": false,
+"stock_code": "066970"
+},
+"00220109-CB-19": {
+"key": "00220109-CB-19",
+"rcept_no": "20260127000435",
+"first_dt": "2026-01-27",
+"corp": "알파AI",
+"corp_code": "00220109",
+"stock_code": "043100",
+"market": "코스닥",
+"kind": "CB",
+"round": "19",
+"amount_eok": 50.0,
+"coupon": 3.0,
+"ytm": 5.0,
+"maturity": "2029-02-26",
+"tenor_y": 3.0,
+"price": 1894.0,
+"refix_floor": 70.0,
+"pay_date": "2026-02-26",
+"use": [],
+"method": null,
+"investors": [
+{
+"name": "이인순",
+"type": "개인/기타",
+"group": "이인순",
+"gps": [
+"이인순"
+],
+"gp_src": "본인"
+},
+{
+"name": "김용우",
+"type": "개인/기타",
+"group": "김용우",
+"gps": [
+"김용우"
+],
+"gp_src": "본인"
+},
+{
+"name": "김정태",
+"type": "개인/기타",
+"group": "김정태",
+"gps": [
+"김정태"
+],
+"gp_src": "본인"
+},
+{
+"name": "구현숙",
+"type": "개인/기타",
+"group": "구현숙",
+"gps": [
+"구현숙"
+],
+"gp_src": "본인"
+},
+{
+"name": "이창훈",
+"type": "개인/기타",
+"group": "이창훈",
+"gps": [
+"이창훈"
+],
+"gp_src": "본인"
+},
+{
+"name": "임이자",
+"type": "개인/기타",
+"group": "임이자",
+"gps": [
+"임이자"
+],
+"gp_src": "본인"
+},
+{
+"name": "오윤만",
+"type": "개인/기타",
+"group": "오윤만",
+"gps": [
+"오윤만"
+],
+"gp_src": "본인"
+}
+],
+"put": true,
+"put_start_m": 12,
+"call": false,
+"call_pct": null,
+"call_ytc": null,
+"est": [
+"put",
+"put_start_m",
+"call",
+"call_pct",
+"call_ytc"
+],
+"corrections": 2,
+"withdrawn": false
+},
+"00556615-CB-7": {
+"key": "00556615-CB-7",
+"rcept_no": "20260220002116",
+"first_dt": "2026-02-20",
+"corp": "모바일어플라이언스",
+"corp_code": "00556615",
+"stock_code": "087260",
+"market": "코스닥",
+"kind": "CB",
+"round": "7",
+"amount_eok": 100.0,
+"coupon": 0.0,
+"ytm": 0.0,
+"maturity": "2031-04-28",
+"tenor_y": 5.0,
+"price": 2139.0,
+"refix_floor": 70.0,
+"pay_date": "2026-04-28",
+"use": [],
+"method": null,
+"investors": [
+{
+"name": "드라마카트 주식회사",
+"type": "기타법인",
+"group": "드라마카트",
+"gps": [
+"드라마카트"
+],
+"gp_src": "본인"
+}
+],
+"put": true,
+"put_start_m": 18,
+"call": true,
+"call_pct": 30.0,
+"call_ytc": 0.5,
+"est": [
+"put",
+"put_start_m",
+"call",
+"call_pct",
+"call_ytc"
+],
+"corrections": 0,
+"withdrawn": false
+},
+"00293886-EB-5": {
+"key": "00293886-EB-5",
+"rcept_no": "20260224002371",
+"first_dt": "2026-02-24",
+"corp": "위닉스",
+"corp_code": "00293886",
+"stock_code": "044340",
+"market": "코스닥",
+"kind": "EB",
+"round": "5",
+"amount_eok": 60.0,
+"coupon": 0.0,
+"ytm": 1.0,
+"maturity": "2031-03-06",
+"tenor_y": 5.0,
+"price": 5357.0,
+"refix_floor": null,
+"pay_date": "2026-03-06",
+"use": [],
+"method": null,
+"investors": [
+{
+"name": "제이비우리캐피탈(주)",
+"type": "캐피탈",
+"group": "제이비우리캐피탈",
+"gps": [
+"제이비우리캐피탈"
+],
+"gp_src": "본인"
+},
+{
+"name": "부국증권 주식회사",
+"type": "증권사",
+"group": "부국증권",
+"gps": [
+"부국증권"
+],
+"gp_src": "본인"
+},
+{
+"name": "주식회사 이브이오리서치",
+"type": "기타법인",
+"group": "이브이오리서치",
+"gps": [
+"이브이오리서치"
+],
+"gp_src": "본인"
+},
+{
+"name": "라이프코스닥IPO벤처일반사모투자신탁 제11호",
+"type": "자산운용",
+"group": "라이프자산운용",
+"gps": [
+"라이프자산운용"
+],
+"gp_src": "펀드표",
+"via": "삼성증권 주식회사"
+},
+{
+"name": "라이프코스닥IPO벤처일반사모투자신탁 제12호",
+"type": "자산운용",
+"group": "라이프코스닥IPO벤처일반",
+"gps": [
+"라이프코스닥IPO벤처일반"
+],
+"gp_src": "이름",
+"via": "삼성증권 주식회사"
+},
+{
+"name": "이진수",
+"type": "개인/기타",
+"group": "이진수",
+"gps": [
+"이진수"
+],
+"gp_src": "본인"
+},
+{
+"name": "박상선",
+"type": "개인/기타",
+"group": "박상선",
+"gps": [
+"박상선"
+],
+"gp_src": "본인"
+},
+{
+"name": "서정애",
+"type": "개인/기타",
+"group": "서정애",
+"gps": [
+"서정애"
+],
+"gp_src": "본인"
+}
+],
+"put": true,
+"put_start_m": 24,
+"call": true,
+"call_pct": null,
+"call_ytc": null,
+"est": [
+"put",
+"put_start_m",
+"call",
+"call_pct",
+"call_ytc"
+],
+"corrections": 0,
+"withdrawn": false,
+"target_name": "교환가격은 본 사채 발행을 위한 발행회사의 이사회결의일 전 영업일인 2026년 2월 23일을 기산일로 하여, 그 기산일로부터 소급 산정한 아래 항목의 가액 중 높은 가액으로 하되, 호가단위 미만은 절상한다.(1) 교환대상 주식의 1개월 가중산술평균주가(가중산술평균주가는 해당 기간 동안 한국거래소에서 거래된 교환대상 주식의 총 거래금액을 총 거래량으로 나눈 가격을 말한다.), 1주일 가중산술평균주가 및 최근일 가중산술평균주가를 산술평균한 가액(2) 교환대상 주식의 최근일 가중산술평균주가",
+"target_code": null,
+"target_self": false
+},
+"00530413-CB-10": {
+"key": "00530413-CB-10",
+"rcept_no": "20260313000004",
+"first_dt": "2026-03-13",
+"corp": "더코디",
+"corp_code": "00530413",
+"stock_code": "224060",
+"market": "코스닥",
+"kind": "CB",
+"round": "10",
+"amount_eok": 50.0,
+"coupon": 3.0,
+"ytm": 4.0,
+"maturity": "2029-04-10",
+"tenor_y": 3.0,
+"price": 4783.0,
+"refix_floor": null,
+"pay_date": "2026-04-10",
+"use": [],
+"method": null,
+"investors": [
+{
+"name": "주식회사 카이로스",
+"type": "기타법인",
+"group": "카이로스",
+"gps": [
+"카이로스"
+],
+"gp_src": "본인"
+}
+],
+"put": true,
+"put_start_m": 12,
+"call": false,
+"call_pct": null,
+"call_ytc": null,
+"est": [
+"put",
+"put_start_m",
+"call",
+"call_pct",
+"call_ytc"
+],
+"corrections": 0,
+"withdrawn": false
+},
+"00683007-CB-5": {
+"key": "00683007-CB-5",
+"rcept_no": "20260414002446",
+"first_dt": "2026-04-14",
+"corp": "퀀텀레일",
+"corp_code": "00683007",
+"stock_code": "070300",
+"market": "코스닥",
+"kind": "CB",
+"round": "5",
+"amount_eok": 100.0,
+"coupon": 5.0,
+"ytm": 5.0,
+"maturity": "2029-05-13",
+"tenor_y": 3.0,
+"price": 2450.0,
+"refix_floor": null,
+"pay_date": "2026-05-13",
+"use": [],
+"method": null,
+"investors": [
+{
+"name": "스카이라인투자조합",
+"type": "VC펀드",
+"group": "스카이라인",
+"gps": [
+"스카이라인"
+],
+"gp_src": "이름"
+}
+],
+"put": true,
+"put_start_m": 12,
+"call": false,
+"call_pct": null,
+"call_ytc": null,
+"est": [
+"put",
+"put_start_m",
+"call",
+"call_pct",
+"call_ytc"
+],
+"corrections": 0,
+"withdrawn": false
+},
+"00587925-CB-13": {
+"key": "00587925-CB-13",
+"rcept_no": "20260416000488",
+"first_dt": "2026-04-16",
+"corp": "모아라이프플러스",
+"corp_code": "00587925",
+"stock_code": "142760",
+"market": "코스닥",
+"kind": "CB",
+"round": "13",
+"amount_eok": 50.0,
+"coupon": 2.0,
+"ytm": 4.0,
+"maturity": "2029-05-14",
+"tenor_y": 3.0,
+"price": 977.0,
+"refix_floor": null,
+"pay_date": "2026-05-14",
+"use": [],
+"method": null,
+"investors": [
+{
+"name": "아레스1호투자조합",
+"type": "VC펀드",
+"group": "아레스",
+"gps": [
+"아레스"
+],
+"gp_src": "이름"
+}
+],
+"put": true,
+"put_start_m": 12,
+"call": true,
+"call_pct": 4.0,
+"call_ytc": 4.0,
+"est": [
+"put",
+"put_start_m",
+"call",
+"call_pct",
+"call_ytc"
+],
+"corrections": 0,
+"withdrawn": false
+},
+"00530413-CB-11": {
+"key": "00530413-CB-11",
+"rcept_no": "20260908000001",
+"first_dt": "2026-09-08",
+"corp": "더코디",
+"corp_code": "00530413",
+"stock_code": "224060",
+"market": "코스닥",
+"kind": "CB",
+"round": "11",
+"amount_eok": 300.0,
+"coupon": 3.0,
+"ytm": 4.0,
+"maturity": "2029-10-06",
+"tenor_y": 3.0,
+"price": 3550.0,
+"refix_floor": null,
+"pay_date": "2026-10-06",
+"use": [],
+"method": null,
+"investors": [
+{
+"name": "골드마크조합",
+"type": "기타법인",
+"group": "골드마크조합",
+"gps": [
+"골드마크조합"
+],
+"gp_src": "본인"
+},
+{
+"name": "호라이즌조합",
+"type": "기타법인",
+"group": "호라이즌조합",
+"gps": [
+"호라이즌조합"
+],
+"gp_src": "본인"
+}
+],
+"put": true,
+"put_start_m": 12,
+"call": false,
+"call_pct": null,
+"call_ytc": null,
+"est": [
+"put",
+"put_start_m",
+"call",
+"call_pct",
+"call_ytc"
+],
+"corrections": 0,
+"withdrawn": false
+},
+"00561723-CB-1": {
+"key": "00561723-CB-1",
+"rcept_no": "20261029000654",
+"first_dt": "2026-10-29",
+"corp": "쏘닉스",
+"corp_code": "00561723",
+"stock_code": "088280",
+"market": "코스닥",
+"kind": "CB",
+"round": "1",
+"amount_eok": 100.0,
+"coupon": 0.0,
+"ytm": 0.0,
+"maturity": "2031-11-09",
+"tenor_y": 5.0,
+"price": 4813.0,
+"refix_floor": null,
+"pay_date": "2026-11-09",
+"use": [],
+"method": null,
+"investors": [
+{
+"name": "SP 메자닌 일반 사모투자신탁 12호",
+"type": "자산운용",
+"group": "에스피자산운용",
+"gps": [
+"에스피자산운용"
+],
+"gp_src": "펀드표",
+"via": "삼성증권 주식회사"
+},
+{
+"name": "SP 코스닥벤처 일반 사모투자신탁 9호",
+"type": "자산운용",
+"group": "에스피자산운용",
+"gps": [
+"에스피자산운용"
+],
+"gp_src": "펀드표",
+"via": "삼성증권 주식회사"
+},
+{
+"name": "수성코스닥벤처H8 일반 사모투자신탁",
+"type": "자산운용",
+"group": "수성자산운용",
+"gps": [
+"수성자산운용"
+],
+"gp_src": "펀드표",
+"via": "삼성증권 주식회사"
+},
+{
+"name": "수성코스닥벤처H9 일반 사모투자신탁(전문투자자)",
+"type": "자산운용",
+"group": "수성자산운용",
+"gps": [
+"수성자산운용"
+],
+"gp_src": "펀드표",
+"via": "미래에셋증권 주식회사"
+},
+{
+"name": "수성코스닥벤처H10 일반 사모투자신탁",
+"type": "자산운용",
+"group": "수성자산운용",
+"gps": [
+"수성자산운용"
+],
+"gp_src": "펀드표",
+"via": "KB증권 주식회사"
+},
+{
+"name": "GVA 코벤-6 일반 사모투자신탁 제1호",
+"type": "자산운용",
+"group": "지브이에이자산운용",
+"gps": [
+"지브이에이자산운용"
+],
+"gp_src": "펀드표",
+"via": "한국투자증권 주식회사"
+},
+{
+"name": "GVA 코벤-0 일반 사모투자신탁 제2호",
+"type": "자산운용",
+"group": "지브이에이자산운용",
+"gps": [
+"지브이에이자산운용"
+],
+"gp_src": "펀드표",
+"via": "한국투자증권 주식회사"
+},
+{
+"name": "라이프IPO코스닥벤처일반사모투자신탁제13호",
+"type": "자산운용",
+"group": "라이프자산운용",
+"gps": [
+"라이프자산운용"
+],
+"gp_src": "펀드표",
+"via": "NH투자증권 주식회사"
+},
+{
+"name": "라이프IPO코스닥벤처일반사모투자신탁제15호",
+"type": "자산운용",
+"group": "라이프자산운용",
+"gps": [
+"라이프자산운용"
+],
+"gp_src": "펀드표",
+"via": "케이비증권 주식회사"
+},
+{
+"name": "라이프IPO코스닥벤처일반사모투자신탁제16호",
+"type": "자산운용",
+"group": "라이프자산운용",
+"gps": [
+"라이프자산운용"
+],
+"gp_src": "펀드표",
+"via": "케이비증권 주식회사"
+},
+{
+"name": "오라이언 명품 코스닥벤처 일반 사모투자신탁 제129호",
+"type": "자산운용",
+"group": "오라이언자산운용",
+"gps": [
+"오라이언자산운용"
+],
+"gp_src": "펀드표",
+"via": "신한투자증권 주식회사"
+},
+{
+"name": "오라이언 명품 코스닥벤처 일반 사모투자신탁 제145호",
+"type": "자산운용",
+"group": "오라이언자산운용",
+"gps": [
+"오라이언자산운용"
+],
+"gp_src": "펀드표",
+"via": "신한투자증권 주식회사"
+},
+{
+"name": "오라이언 명품 코스닥벤처 일반 사모투자신탁 제149호",
+"type": "자산운용",
+"group": "오라이언자산운용",
+"gps": [
+"오라이언자산운용"
+],
+"gp_src": "펀드표",
+"via": "NH투자증권 주식회사"
+},
+{
+"name": "씨엘코스닥벤처일반사모투자신탁제 3호",
+"type": "자산운용",
+"group": "씨엘자산운용",
+"gps": [
+"씨엘자산운용"
+],
+"gp_src": "펀드표",
+"via": "한국투자증권 주식회사"
+},
+{
+"name": "Sh수협 슈팅스타 코스닥벤처일반사모투자신탁",
+"type": "자산운용",
+"group": "SH수협자산운용",
+"gps": [
+"SH수협자산운용"
+],
+"gp_src": "펀드표",
+"via": "NH투자증권 주식회사"
+},
+{
+"name": "솔론신기술조합20호",
+"type": "신기술조합",
+"group": "솔론인베스트",
+"gps": [
+"솔론인베스트"
+],
+"gp_src": "공시"
+}
+],
+"put": true,
+"put_start_m": 27,
+"call": true,
+"call_pct": 30.0,
+"call_ytc": 0.5,
 "est": [
 "put",
 "put_start_m",
@@ -52869,5 +54509,1053 @@
 "20261201000311",
 "20261201000430",
 "20261201000440"
-]
+],
+"event_corps_done": [
+"00101044",
+"00101433",
+"00103130",
+"00103547",
+"00104120",
+"00104999",
+"00105138",
+"00105156",
+"00105299",
+"00106313",
+"00107677",
+"00108612",
+"00109286",
+"00110431",
+"00110750",
+"00110884",
+"00111111",
+"00112378",
+"00115287",
+"00115612",
+"00116268",
+"00116426",
+"00117276",
+"00117300",
+"00120872",
+"00122205",
+"00122825",
+"00125664",
+"00125822",
+"00126186",
+"00126414",
+"00128032",
+"00129989",
+"00130879",
+"00138242",
+"00141404",
+"00144243",
+"00145598",
+"00146427",
+"00148531",
+"00151605",
+"00152127",
+"00152385",
+"00152862",
+"00155586",
+"00158024",
+"00159254",
+"00161781",
+"00164478",
+"00164830",
+"00169048",
+"00173449",
+"00177816",
+"00180865",
+"00181299",
+"00181712",
+"00186559",
+"00186939",
+"00187770",
+"00188973",
+"00199252",
+"00220109",
+"00220613",
+"00226352",
+"00230814",
+"00231044",
+"00233653",
+"00244747",
+"00247975",
+"00252269",
+"00259545",
+"00260392",
+"00267906",
+"00276834",
+"00292434",
+"00293886",
+"00296078",
+"00297989",
+"00298377",
+"00303703",
+"00308896",
+"00309503",
+"00309831",
+"00313649",
+"00317210",
+"00327396",
+"00332927",
+"00346407",
+"00350020",
+"00351579",
+"00353878",
+"00356802",
+"00363510",
+"00364740",
+"00365590",
+"00366137",
+"00367482",
+"00367695",
+"00367871",
+"00369569",
+"00372226",
+"00380429",
+"00381756",
+"00389998",
+"00392691",
+"00398701",
+"00403766",
+"00406037",
+"00406329",
+"00409140",
+"00416414",
+"00426086",
+"00429694",
+"00442905",
+"00447487",
+"00453442",
+"00463342",
+"00469799",
+"00474588",
+"00475976",
+"00479705",
+"00480783",
+"00486705",
+"00492894",
+"00493325",
+"00494546",
+"00495633",
+"00519252",
+"00521390",
+"00525882",
+"00526951",
+"00527002",
+"00527491",
+"00528791",
+"00530413",
+"00541163",
+"00542898",
+"00543107",
+"00545114",
+"00550082",
+"00556615",
+"00561723",
+"00562245",
+"00563518",
+"00568461",
+"00577335",
+"00579980",
+"00587925",
+"00601191",
+"00602279",
+"00605522",
+"00608839",
+"00615723",
+"00617314",
+"00618410",
+"00619507",
+"00619640",
+"00620558",
+"00620868",
+"00626011",
+"00642541",
+"00657002",
+"00660750",
+"00667425",
+"00672603",
+"00681249",
+"00681373",
+"00683007",
+"00753643",
+"00761952",
+"00765897",
+"00766106",
+"00769158",
+"00781202",
+"00787057",
+"00795135",
+"00799539",
+"00808022",
+"00814582",
+"00816933",
+"00838005",
+"00838962",
+"00842619",
+"00843900",
+"00872656",
+"00874803",
+"00876908",
+"00896753",
+"00909835",
+"00914341",
+"00918222",
+"00924931",
+"00925295",
+"00942131",
+"00961774",
+"00963976",
+"00989664",
+"00991298",
+"01011368",
+"01011526",
+"01015160",
+"01022902",
+"01023211",
+"01035368",
+"01035678",
+"01038693",
+"01042429",
+"01046391",
+"01047707",
+"01051472",
+"01061497",
+"01062867",
+"01065013",
+"01075126",
+"01093007",
+"01095722",
+"01098792",
+"01105621",
+"01110474",
+"01113499",
+"01114586",
+"01136001",
+"01136348",
+"01137383",
+"01141599",
+"01142075",
+"01144569",
+"01146220",
+"01160512",
+"01169434",
+"01182408",
+"01187494",
+"01205709",
+"01222867",
+"01228515",
+"01230255",
+"01231786",
+"01243161",
+"01246034",
+"01253636",
+"01255652",
+"01258020",
+"01265251",
+"01274310",
+"01275489",
+"01275665",
+"01276026",
+"01291317",
+"01299106",
+"01299203",
+"01305869",
+"01309795",
+"01310773",
+"01315042",
+"01325429",
+"01326279",
+"01326792",
+"01327746",
+"01329957",
+"01335453",
+"01336762",
+"01344202",
+"01353024",
+"01359815",
+"01364297",
+"01366000",
+"01370322",
+"01370863",
+"01376715",
+"01381984",
+"01387164",
+"01397620",
+"01405451",
+"01406265",
+"01407158",
+"01407909",
+"01409095",
+"01412725",
+"01416642",
+"01423837",
+"01423916",
+"01429840",
+"01430475",
+"01435489",
+"01437432",
+"01437858",
+"01440153",
+"01458161",
+"01480708",
+"01492651",
+"01498974",
+"01506617",
+"01506848",
+"01512575",
+"01514005",
+"01514227",
+"01514698",
+"01515864",
+"01516456",
+"01524118",
+"01534577",
+"01540453",
+"01546101",
+"01551042",
+"01555215",
+"01559637",
+"01565054",
+"01569102",
+"01573381",
+"01577952",
+"01579570",
+"01585155",
+"01587056",
+"01588189",
+"01594791",
+"01601222",
+"01626391",
+"01636565",
+"01657197",
+"01686755",
+"01688568",
+"01689266",
+"01703849",
+"01718407",
+"01764099",
+"01782004",
+"01810477"
+],
+"event_seen": [
+"20260102900442",
+"20260105900399",
+"20260105900401",
+"20260105900505",
+"20260106900224",
+"20260106900225",
+"20260108900157",
+"20260108900408",
+"20260109900207",
+"20260112900446",
+"20260112900462",
+"20260112900532",
+"20260113900244",
+"20260113900264",
+"20260113900266",
+"20260114900083",
+"20260115900255",
+"20260115900277",
+"20260115900606",
+"20260116900672",
+"20260119800626",
+"20260119900634",
+"20260119900669",
+"20260119900788",
+"20260119900839",
+"20260120800323",
+"20260120800324",
+"20260120800388",
+"20260121800446",
+"20260121900228",
+"20260121900431",
+"20260126800635",
+"20260126800671",
+"20260126900707",
+"20260126900771",
+"20260126900775",
+"20260126900880",
+"20260127900609",
+"20260128900866",
+"20260129900279",
+"20260129900647",
+"20260129900687",
+"20260130900880",
+"20260130900911",
+"20260202901176",
+"20260204900291",
+"20260206800577",
+"20260209900887",
+"20260209901444",
+"20260209901651",
+"20260209901682",
+"20260211800011",
+"20260219900473",
+"20260219900581",
+"20260219900725",
+"20260219900829",
+"20260220800663",
+"20260220800677",
+"20260220801005",
+"20260223901259",
+"20260223901294",
+"20260224900964",
+"20260225900840",
+"20260226900968",
+"20260303900364",
+"20260303900685",
+"20260303900981",
+"20260303901034",
+"20260303901255",
+"20260303901267",
+"20260305901559",
+"20260306900818",
+"20260310901248",
+"20260313902167",
+"20260316900551",
+"20260316902106",
+"20260317900320",
+"20260317900344",
+"20260318902398",
+"20260320800924",
+"20260320900609",
+"20260323900705",
+"20260324901260",
+"20260324901303",
+"20260324901423",
+"20260325900764",
+"20260326901604",
+"20260326901843",
+"20260326902630",
+"20260330801380",
+"20260330900793",
+"20260330901659",
+"20260330902395",
+"20260401901050",
+"20260401901289",
+"20260402900816",
+"20260403900810",
+"20260406900699",
+"20260406900992",
+"20260406900995",
+"20260407900571",
+"20260408900640",
+"20260408900691",
+"20260408901276",
+"20260413800497",
+"20260413800586",
+"20260413900659",
+"20260414900503",
+"20260414900537",
+"20260415900196",
+"20260415900204",
+"20260415900605",
+"20260415900781",
+"20260416800388",
+"20260416900406",
+"20260416900737",
+"20260420900616",
+"20260421900088",
+"20260421900566",
+"20260424900328",
+"20260424900748",
+"20260427900526",
+"20260427900542",
+"20260427900634",
+"20260429801157",
+"20260429900497",
+"20260429900924",
+"20260430900387",
+"20260430900431",
+"20260430901407",
+"20260506900490",
+"20260506900640",
+"20260507900693",
+"20260508800853",
+"20260508800874",
+"20260508801197",
+"20260508900625",
+"20260511800696",
+"20260511800706",
+"20260511900498",
+"20260511900558",
+"20260511900814",
+"20260518800646",
+"20260518800650",
+"20260518900672",
+"20260520900735",
+"20260521900511",
+"20260526900356",
+"20260526900437",
+"20260526900438",
+"20260526900489",
+"20260526900788",
+"20260527900565",
+"20260529900963",
+"20260601900316",
+"20260601901804",
+"20260608900569",
+"20260608900730",
+"20260609900492",
+"20260609900598",
+"20260609900836",
+"20260611800474",
+"20260611900653",
+"20260615900561",
+"20260616900226",
+"20260617800420",
+"20260618900462",
+"20260619900755",
+"20260622900230",
+"20260622900465",
+"20260622900557",
+"20260623900439",
+"20260624900824",
+"20260625900468",
+"20260626900269",
+"20260626900746",
+"20260626900775",
+"20260629900598",
+"20260629900975",
+"20260630900557",
+"20260630900796",
+"20260630900934",
+"20260630901096",
+"20260630901370",
+"20260701801099",
+"20260706900563",
+"20260706900566",
+"20260706900610",
+"20260708800443",
+"20260708900633",
+"20260710900574",
+"20260713900292",
+"20260713900334",
+"20260715900545",
+"20260716900712",
+"20260716900713",
+"20260721900876",
+"20260721900972",
+"20260723900521",
+"20260724900996",
+"20260727900656",
+"20260728800825",
+"20260728900584",
+"20260729800785",
+"20260729900960",
+"20260730900248",
+"20260730900682",
+"20260730900785",
+"20260804900495",
+"20260804900932",
+"20260805900293",
+"20260806800326",
+"20260810900127",
+"20260810900508",
+"20260811800111",
+"20260811900909",
+"20260813900705",
+"20260813900709",
+"20260813901196",
+"20260814900546",
+"20260819900332",
+"20260820900095",
+"20260820900096",
+"20260820900239",
+"20260820900247",
+"20260820900312",
+"20260820900342",
+"20260824900356",
+"20260826900332",
+"20260826900441",
+"20260826900489",
+"20260826900492",
+"20260826900493",
+"20260828900517",
+"20260831800449",
+"20260831800558",
+"20260831900215",
+"20260831900218",
+"20260831900301",
+"20260831900425",
+"20260831900576",
+"20260831900617",
+"20260831900900",
+"20260831900945",
+"20260901900324",
+"20260904900349",
+"20260904900638",
+"20260907800477",
+"20260907900103",
+"20260907900289",
+"20260907900444",
+"20260908800364",
+"20260908800371",
+"20260908800548",
+"20260908900212",
+"20260908900491",
+"20260909900386",
+"20260909900484",
+"20260909900607",
+"20260909900632",
+"20260910900380",
+"20260911900140",
+"20260911900247",
+"20260911900450",
+"20260911900788",
+"20260914900307",
+"20260914900311",
+"20260914900375",
+"20260915800610",
+"20260915900475",
+"20260916900571",
+"20260917800396",
+"20260918800602",
+"20260918900339",
+"20260918900344",
+"20260921900463",
+"20260922900100",
+"20260923900169",
+"20260923900310",
+"20260923900344",
+"20260928900272",
+"20260928900273",
+"20260928900384",
+"20260928900406",
+"20260928900504",
+"20260928900531",
+"20260928900694",
+"20260929900480",
+"20260929900493",
+"20260930800280",
+"20260930900203",
+"20260930900377",
+"20260930900648",
+"20260930900817",
+"20261001900466",
+"20261006900133",
+"20261006900542",
+"20261006900631",
+"20261006900634",
+"20261008900742",
+"20261008900841",
+"20261012900301",
+"20261012900386",
+"20261012900651",
+"20261013900328",
+"20261013900486",
+"20261014900226",
+"20261014900502",
+"20261015900184",
+"20261016800511",
+"20261016900598",
+"20261019900454",
+"20261019900517",
+"20261019900560",
+"20261020900320",
+"20261020900418",
+"20261021900354",
+"20261021900369",
+"20261021900573",
+"20261022800524",
+"20261022800539",
+"20261022900607",
+"20261023900816",
+"20261026800475",
+"20261026900433",
+"20261026900681",
+"20261027900338",
+"20261029900268",
+"20261030900451",
+"20261030901102",
+"20261030901174",
+"20261102900540",
+"20261106800725",
+"20261109900503",
+"20261109900727",
+"20261110900472",
+"20261111900136",
+"20261111900191",
+"20261111900307",
+"20261113901387",
+"20261113901833",
+"20261113901877",
+"20261116900414",
+"20261116900812",
+"20261116901666",
+"20261116902345",
+"20261117900358",
+"20261117900359",
+"20261118900295",
+"20261118900441",
+"20261119900543",
+"20261120900606",
+"20261120900611",
+"20261120900755",
+"20261120900769",
+"20261123900226",
+"20261123900351",
+"20261123900567",
+"20261123900660",
+"20261123900740",
+"20261124800525",
+"20261124900366",
+"20261125900408",
+"20261126900278",
+"20261126900610",
+"20261126900654",
+"20261127900498",
+"20261127901010",
+"20261130800710",
+"20261130801109",
+"20261130900510",
+"20261130900800",
+"20261130900884",
+"20261130900897",
+"20261130900991",
+"20261130901150",
+"20261130901237",
+"20261130901259"
+],
+"prices": {
+"date": "2026-11-30",
+"px": {
+"900270": 1125.0,
+"900300": 1966.0,
+"000040": 1093.0,
+"000490": 5060.0,
+"0004V0": 4450.0,
+"000520": 7800.0,
+"000720": 75600.0,
+"001080": 5110.0,
+"001360": 1303.0,
+"0013V0": 4485.0,
+"002020": 21600.0,
+"002070": 3050.0,
+"002100": 8620.0,
+"002210": 1019.0,
+"002710": 9390.0,
+"002990": 9660.0,
+"003060": 1205.0,
+"003580": 1262.0,
+"003620": 2045.0,
+"004140": 1467.0,
+"004410": 1378.0,
+"005070": 36050.0,
+"005930": 191700.0,
+"005960": 6060.0,
+"006200": 1358.0,
+"006340": 8280.0,
+"006490": 940.0,
+"006740": 3255.0,
+"007390": 21950.0,
+"007460": 1493.0,
+"008600": 2620.0,
+"009190": 830.0,
+"009540": 238500.0,
+"009620": 4715.0,
+"009730": 2130.0,
+"009810": 1754.0,
+"009900": 6360.0,
+"012210": 6740.0,
+"013720": 1935.0,
+"014280": 3955.0,
+"014530": 3020.0,
+"016380": 4245.0,
+"017860": 8080.0,
+"018000": 4430.0,
+"018260": 207000.0,
+"018620": 2525.0,
+"018700": 1023.0,
+"019010": 3185.0,
+"019570": 2185.0,
+"023440": 521.0,
+"024840": 3785.0,
+"024850": 17700.0,
+"025550": 1925.0,
+"025980": 3745.0,
+"026150": 3290.0,
+"026910": 1494.0,
+"028300": 30200.0,
+"031820": 5210.0,
+"031860": 6930.0,
+"032300": 7560.0,
+"032500": 26450.0,
+"032790": 906.0,
+"032820": 9220.0,
+"033540": 3060.0,
+"034730": 527000.0,
+"034830": 1000.0,
+"036710": 6980.0,
+"036830": 37200.0,
+"038060": 599.0,
+"038880": 2430.0,
+"040350": 1982.0,
+"040910": 3610.0,
+"041910": 4835.0,
+"043100": 520.0,
+"043260": 26050.0,
+"044340": 2560.0,
+"044480": 2100.0,
+"046120": 3105.0,
+"047810": 105000.0,
+"048410": 7070.0,
+"048530": 2550.0,
+"049120": 1947.0,
+"049470": 1896.0,
+"050090": 2750.0,
+"052900": 1044.0,
+"054620": 3750.0,
+"058450": 599.0,
+"058730": 2620.0,
+"058820": 3745.0,
+"059270": 4270.0,
+"060230": 768.0,
+"060280": 7590.0,
+"060900": 1487.0,
+"061040": 5650.0,
+"061250": 5660.0,
+"062970": 2420.0,
+"064800": 1881.0,
+"065770": 733.0,
+"066970": 74900.0,
+"066980": 1096.0,
+"067290": 2310.0,
+"067630": 2480.0,
+"068940": 778.0,
+"069260": 11090.0,
+"069540": 3315.0,
+"070300": 305.0,
+"074610": 5110.0,
+"078590": 4005.0,
+"078600": 105100.0,
+"079190": 1419.0,
+"079900": 41300.0,
+"080220": 55700.0,
+"080580": 14820.0,
+"082210": 1712.0,
+"082270": 10490.0,
+"083640": 4270.0,
+"083660": 1004.0,
+"084650": 2240.0,
+"084850": 7030.0,
+"087260": 247.0,
+"088280": 3720.0,
+"088290": 2520.0,
+"089140": 1936.0,
+"089230": 2350.0,
+"089980": 12700.0,
+"091120": 4760.0,
+"091580": 20000.0,
+"092790": 7830.0,
+"095190": 1477.0,
+"096240": 7950.0,
+"096690": 6510.0,
+"100590": 4480.0,
+"101000": 724.0,
+"101360": 8140.0,
+"101670": 219.0,
+"102460": 9000.0,
+"104040": 3010.0,
+"105550": 1235.0,
+"106080": 1650.0,
+"107640": 34650.0,
+"109070": 4905.0,
+"112290": 8050.0,
+"115160": 4355.0,
+"115480": 1659.0,
+"118990": 5510.0,
+"119830": 6470.0,
+"120110": 36400.0,
+"122310": 2995.0,
+"123010": 2550.0,
+"123040": 1431.0,
+"123860": 9920.0,
+"124500": 21400.0,
+"124560": 1941.0,
+"125020": 3610.0,
+"126340": 95200.0,
+"127120": 18250.0,
+"127980": 2220.0,
+"129920": 8860.0,
+"131290": 170000.0,
+"131370": 1306.0,
+"139990": 1977.0,
+"140410": 65900.0,
+"140860": 211000.0,
+"141080": 69200.0,
+"142760": 117.0,
+"144960": 10100.0,
+"146060": 1027.0,
+"151860": 3635.0,
+"156100": 5150.0,
+"159910": 3295.0,
+"163730": 10820.0,
+"166090": 45600.0,
+"166480": 1630.0,
+"172670": 7140.0,
+"173940": 2245.0,
+"177830": 2270.0,
+"178320": 35450.0,
+"179530": 923.0,
+"179900": 2250.0,
+"186230": 3955.0,
+"188260": 1989.0,
+"189330": 6980.0,
+"191410": 2840.0,
+"193250": 1714.0,
+"194370": 11510.0,
+"195990": 1248.0,
+"197140": 2510.0,
+"199430": 17370.0,
+"200470": 6480.0,
+"200710": 16460.0,
+"203650": 2800.0,
+"205500": 1534.0,
+"208710": 2445.0,
+"209640": 3900.0,
+"210120": 2345.0,
+"211270": 9750.0,
+"214270": 1181.0,
+"214680": 4135.0,
+"215380": 1882.0,
+"216080": 5750.0,
+"217330": 2880.0,
+"219130": 85400.0,
+"222800": 111500.0,
+"223310": 2250.0,
+"224060": 1431.0,
+"225530": 2120.0,
+"226340": 3015.0,
+"227950": 1452.0,
+"229000": 1957.0,
+"229640": 37950.0,
+"232830": 2350.0,
+"238090": 1092.0,
+"242040": 2400.0,
+"255220": 966.0,
+"257370": 1454.0,
+"258790": 5340.0,
+"261200": 2380.0,
+"261780": 4435.0,
+"267250": 126400.0,
+"270520": 289.0,
+"271830": 926.0,
+"272110": 23350.0,
+"276730": 808.0,
+"277410": 6020.0,
+"281740": 13100.0,
+"282720": 11090.0,
+"285800": 2540.0,
+"286750": 1758.0,
+"288980": 521.0,
+"290660": 1109.0,
+"290690": 2310.0,
+"291650": 1997.0,
+"293490": 13360.0,
+"294090": 1490.0,
+"295310": 62600.0,
+"297570": 3850.0,
+"298060": 2275.0,
+"299030": 10620.0,
+"302550": 2720.0,
+"304360": 20700.0,
+"306620": 1365.0,
+"307180": 4395.0,
+"307750": 1984.0,
+"307870": 915.0,
+"308430": 14400.0,
+"309710": 21000.0,
+"309930": 850.0,
+"310210": 153800.0,
+"314130": 2500.0,
+"317240": 797.0,
+"317770": 1930.0,
+"318060": 10720.0,
+"320000": 5090.0,
+"322780": 1370.0,
+"323280": 54000.0,
+"328130": 18560.0,
+"329180": 256500.0,
+"331920": 4750.0,
+"332570": 6870.0,
+"333050": 5700.0,
+"333620": 3565.0,
+"336260": 27300.0,
+"336570": 3620.0,
+"336680": 2295.0,
+"338220": 6640.0,
+"340360": 321.0,
+"340810": 2590.0,
+"347700": 25150.0,
+"347850": 43450.0,
+"347860": 1150.0,
+"348370": 10060.0,
+"351320": 4400.0,
+"351870": 1750.0,
+"352910": 3885.0,
+"352940": 1813.0,
+"355390": 830.0,
+"357120": 2950.0,
+"357880": 1261.0,
+"362320": 5550.0,
+"363250": 3980.0,
+"372320": 27200.0,
+"372800": 2825.0,
+"373200": 1955.0,
+"376270": 27800.0,
+"377030": 1682.0,
+"378800": 2415.0,
+"380550": 6270.0,
+"382150": 3230.0,
+"382900": 18930.0,
+"383930": 2015.0,
+"384470": 2045.0,
+"388790": 3465.0,
+"389470": 25150.0,
+"393890": 6510.0,
+"394800": 8130.0,
+"396270": 1465.0,
+"397810": 6460.0,
+"402490": 4500.0,
+"403490": 2140.0,
+"412350": 4160.0,
+"412540": 3935.0,
+"413630": 3045.0,
+"417010": 6500.0,
+"418250": 6550.0,
+"419080": 4405.0,
+"419540": 3340.0,
+"424960": 2445.0,
+"425420": 58200.0,
+"431190": 2250.0,
+"432430": 1492.0,
+"435570": 8170.0,
+"439580": 1811.0,
+"440320": 1854.0,
+"441270": 6740.0,
+"443060": 189900.0,
+"445090": 15310.0,
+"445680": 50400.0,
+"448900": 63200.0,
+"451220": 6530.0,
+"453450": 9680.0,
+"456160": 49950.0,
+"458870": 16100.0,
+"459510": 12790.0,
+"468530": 69700.0,
+"473980": 12360.0,
+"474170": 5040.0,
+"474650": 16940.0,
+"475400": 24150.0,
+"476040": 5140.0,
+"478560": 3105.0,
+"484810": 9420.0,
+"486990": 13840.0,
+"489460": 17240.0,
+"900100": 1009.0
+}
+}
 }
