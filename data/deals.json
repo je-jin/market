@@ -1,6 +1,6 @@
 {
 "version": 4,
-"updated": "2026-12-01 08:34",
+"updated": "2026-12-02 09:11",
 "backfill_done": true,
 "deals": {
 "01336762-CB-5": {
@@ -51466,6 +51466,174 @@
 ],
 "corrections": 0,
 "withdrawn": false
+},
+"01810477-CB-1": {
+"key": "01810477-CB-1",
+"rcept_no": "20261201000311",
+"first_dt": "2026-12-01",
+"corp": "노타",
+"corp_code": "01810477",
+"market": "코스닥",
+"kind": "CB",
+"round": "1",
+"amount_eok": 334.0,
+"coupon": 0.0,
+"ytm": 0.0,
+"maturity": "2031-12-14",
+"tenor_y": 5.0,
+"price": 13654.0,
+"refix_floor": 80.0,
+"pay_date": "2026-12-14",
+"use": [
+"운영"
+],
+"method": "사모",
+"investors": [
+{
+"name": "알파에이아이그로스 사모투자 합자회사",
+"type": "PEF",
+"group": "에스비브이에이",
+"gps": [
+"에스비브이에이"
+],
+"gp_src": "공시"
+},
+{
+"name": "에스케이네트웍스 주식회사",
+"type": "기타법인",
+"group": "에스케이네트웍스",
+"gps": [
+"에스케이네트웍스"
+],
+"gp_src": "본인"
+},
+{
+"name": "인터레이스 코스닥벤처 일반사모투자신탁 제11호",
+"type": "자산운용",
+"group": "인터레이스자산운용",
+"gps": [
+"인터레이스자산운용"
+],
+"gp_src": "펀드표",
+"via": "케이비증권 주식회사"
+}
+],
+"put": true,
+"put_start_m": 30,
+"call": true,
+"call_pct": 30.0,
+"call_ytc": null,
+"est": [
+"put",
+"put_start_m",
+"call",
+"call_pct",
+"call_ytc"
+],
+"corrections": 0,
+"withdrawn": false
+},
+"01588189-CB-1": {
+"key": "01588189-CB-1",
+"rcept_no": "20261201000430",
+"first_dt": "2026-12-01",
+"corp": "씨메스로보틱스",
+"corp_code": "01588189",
+"market": "코스닥",
+"kind": "CB",
+"round": "1",
+"amount_eok": 100.0,
+"coupon": 0.0,
+"ytm": 3.0,
+"maturity": "2031-12-22",
+"tenor_y": 5.0,
+"price": 25000.0,
+"refix_floor": 85.0,
+"pay_date": "2026-12-22",
+"use": [
+"운영"
+],
+"method": "사모",
+"investors": [
+{
+"name": "한국투자파트너스 주식회사가업무집행조합원인 투자조합(중소벤처기업부 승인 진행 중)",
+"type": "VC펀드",
+"group": "한국투자파트너스",
+"gps": [
+"한국투자파트너스"
+],
+"gp_src": "공시"
+},
+{
+"name": "케이투 엑스페디오 4호 투자조합",
+"type": "VC펀드",
+"group": "케이투인베스트먼트파트너스",
+"gps": [
+"케이투인베스트먼트파트너스"
+],
+"gp_src": "공시"
+},
+{
+"name": "케이투 엑스페디오 4-1호 투자조합",
+"type": "VC펀드",
+"group": "케이투인베스트먼트파트너스",
+"gps": [
+"케이투인베스트먼트파트너스"
+],
+"gp_src": "공시"
+}
+],
+"put": true,
+"put_start_m": 42,
+"call": true,
+"call_pct": 27.0,
+"call_ytc": 3.0,
+"est": [
+"put",
+"put_start_m",
+"call",
+"call_pct",
+"call_ytc"
+],
+"corrections": 0,
+"withdrawn": false
+},
+"00398701-CB-13": {
+"key": "00398701-CB-13",
+"rcept_no": "20261201000440",
+"first_dt": "2026-12-02",
+"corp": "엘앤에프",
+"corp_code": "00398701",
+"market": "유가",
+"kind": "CB",
+"round": "13",
+"amount_eok": 2000.5,
+"coupon": 4.875,
+"ytm": 4.875,
+"maturity": "2031-12-01",
+"tenor_y": 5.0,
+"price": 85567.0,
+"refix_floor": null,
+"pay_date": "2026-12-15",
+"use": [
+"채무상환"
+],
+"method": "사모",
+"investors": [],
+"put": true,
+"put_start_m": 1,
+"call": true,
+"call_pct": null,
+"call_ytc": null,
+"est": [
+"put",
+"put_start_m",
+"call",
+"call_pct",
+"call_ytc"
+],
+"corrections": 0,
+"withdrawn": false
 }
 },
 "seen": [
@@ -52696,6 +52864,10 @@
 "20261130001804",
 "20261130001806",
 "20261201000001",
-"20261201000011"
+"20261201000011",
+"20261201000257",
+"20261201000311",
+"20261201000430",
+"20261201000440"
 ]
 }
