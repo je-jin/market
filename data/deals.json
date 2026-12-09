@@ -1,6 +1,6 @@
 {
 "version": 4,
-"updated": "2026-12-09 15:55",
+"updated": "2026-12-10 08:39",
 "backfill_done": true,
 "deals": {
 "01336762-CB-5": {
@@ -33906,7 +33906,7 @@
 },
 "01416642-CB-4": {
 "key": "01416642-CB-4",
-"rcept_no": "20261208000345",
+"rcept_no": "20261209000369",
 "first_dt": "2026-07-16",
 "corp": "다보링크",
 "corp_code": "01416642",
@@ -33920,26 +33920,26 @@
 "maturity": "2029-12-28",
 "tenor_y": 3.0,
 "price": 314.0,
-"refix_floor": 82.5,
-"pay_date": "2026-12-15",
+"refix_floor": null,
+"pay_date": "2026-12-28",
 "use": [],
 "method": null,
 "investors": [
 {
-"name": "뉴머티리얼즈 신기술투자조합 1호",
-"type": "신기술조합",
-"group": "뉴머티리얼즈",
+"name": "비엠투자조합",
+"type": "VC펀드",
+"group": "비엠",
 "gps": [
-"뉴머티리얼즈"
+"비엠"
 ],
 "gp_src": "이름"
 }
 ],
 "put": true,
 "put_start_m": 12,
-"call": true,
-"call_pct": 50.0,
-"call_ytc": 1.0,
+"call": false,
+"call_pct": null,
+"call_ytc": null,
 "est": [
 "put",
 "put_start_m",
@@ -33947,7 +33947,7 @@
 "call_pct",
 "call_ytc"
 ],
-"corrections": 1,
+"corrections": 2,
 "withdrawn": false
 },
 "00122205-CB-37": {
@@ -50648,25 +50648,24 @@
 },
 "00110884-CB-26": {
 "key": "00110884-CB-26",
-"rcept_no": "20261117000152",
+"rcept_no": "20261209000487",
 "first_dt": "2026-11-17",
 "corp": "엠젠솔루션",
 "corp_code": "00110884",
+"stock_code": "032790",
 "market": "코스닥",
 "kind": "CB",
 "round": "26",
 "amount_eok": 100.0,
 "coupon": 2.0,
 "ytm": 6.0,
-"maturity": "2029-12-09",
-"tenor_y": 3.0,
-"price": 1046.0,
-"refix_floor": 95.6,
+"maturity": "2030-01-14",
+"tenor_y": 3.1,
+"price": 1352.0,
+"refix_floor": 74.0,
 "pay_date": "2026-12-09",
-"use": [
-"운영"
-],
-"method": "사모",
+"use": [],
+"method": null,
 "investors": [
 {
 "name": "(주)그린하버",
@@ -50690,9 +50689,8 @@
 "call_pct",
 "call_ytc"
 ],
-"corrections": 1,
-"withdrawn": false,
-"stock_code": "032790"
+"corrections": 2,
+"withdrawn": false
 },
 "00103547-CB-6": {
 "key": "00103547-CB-6",
@@ -54181,7 +54179,7 @@
 },
 "01764099-CB-3": {
 "key": "01764099-CB-3",
-"rcept_no": "20261207000397",
+"rcept_no": "20261209000510",
 "first_dt": "2026-12-07",
 "corp": "링크솔루션",
 "corp_code": "01764099",
@@ -54189,18 +54187,16 @@
 "market": "코스닥",
 "kind": "CB",
 "round": "3",
-"amount_eok": 40.0,
+"amount_eok": 20.2,
 "coupon": 0.0,
 "ytm": 0.0,
 "maturity": "2031-12-24",
 "tenor_y": 5.0,
-"price": 16770.0,
-"refix_floor": 70.0,
+"price": 16154.0,
+"refix_floor": null,
 "pay_date": "2026-12-24",
-"use": [
-"운영"
-],
-"method": "사모",
+"use": [],
+"method": null,
 "investors": [
 {
 "name": "엘앤에스제4호 사모투자합자회사(가칭)",
@@ -54242,7 +54238,7 @@
 "call_pct",
 "call_ytc"
 ],
-"corrections": 0,
+"corrections": 1,
 "withdrawn": false
 },
 "01573381-CB-5": {
@@ -54395,7 +54391,7 @@
 },
 "01416642-CB-5": {
 "key": "01416642-CB-5",
-"rcept_no": "20261208000350",
+"rcept_no": "20261209000381",
 "first_dt": "2026-12-08",
 "corp": "다보링크",
 "corp_code": "01416642",
@@ -54411,10 +54407,8 @@
 "price": 314.0,
 "refix_floor": null,
 "pay_date": "2026-12-28",
-"use": [
-"채무상환"
-],
-"method": "사모",
+"use": [],
+"method": null,
 "investors": [
 {
 "name": "비엠투자조합",
@@ -54438,7 +54432,7 @@
 "call_pct",
 "call_ytc"
 ],
-"corrections": 0,
+"corrections": 1,
 "withdrawn": false
 },
 "00152862-EB-260": {
@@ -55752,7 +55746,11 @@
 "20261208000350",
 "20261208000351",
 "20261208000355",
-"20261209000069"
+"20261209000069",
+"20261209000369",
+"20261209000381",
+"20261209000487",
+"20261209000510"
 ],
 "event_corps_done": [
 "00101044",
