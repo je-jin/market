@@ -1,6 +1,6 @@
 {
 "version": 4,
-"updated": "2026-12-11 15:48",
+"updated": "2026-12-12 08:37",
 "backfill_done": true,
 "deals": {
 "01336762-CB-5": {
@@ -53687,7 +53687,7 @@
 },
 "01042650-CB-5": {
 "key": "01042650-CB-5",
-"rcept_no": "20261203000455",
+"rcept_no": "20261211000443",
 "first_dt": "2026-12-03",
 "corp": "큐리언트",
 "corp_code": "01042650",
@@ -53703,10 +53703,8 @@
 "price": 19061.0,
 "refix_floor": 70.0,
 "pay_date": "2026-12-11",
-"use": [
-"운영"
-],
-"method": "사모",
+"use": [],
+"method": null,
 "investors": [
 {
 "name": "(주)상상인저축은행",
@@ -53728,7 +53726,7 @@
 }
 ],
 "put": true,
-"put_start_m": 24,
+"put_start_m": 1,
 "call": true,
 "call_pct": 10.0,
 "call_ytc": 2.0,
@@ -53739,12 +53737,12 @@
 "call_pct",
 "call_ytc"
 ],
-"corrections": 0,
+"corrections": 1,
 "withdrawn": false
 },
 "01042650-CB-6": {
 "key": "01042650-CB-6",
-"rcept_no": "20261203000456",
+"rcept_no": "20261211000450",
 "first_dt": "2026-12-03",
 "corp": "큐리언트",
 "corp_code": "01042650",
@@ -53760,10 +53758,8 @@
 "price": 19061.0,
 "refix_floor": null,
 "pay_date": "2026-12-11",
-"use": [
-"운영"
-],
-"method": "사모",
+"use": [],
+"method": null,
 "investors": [
 {
 "name": "프리미어 IBK KDB K-바이오 백신 투자조합",
@@ -53805,7 +53801,7 @@
 "call_pct",
 "call_ytc"
 ],
-"corrections": 0,
+"corrections": 1,
 "withdrawn": false
 },
 "01327092-CB-5": {
@@ -54666,6 +54662,104 @@
 "put": true,
 "put_start_m": 24,
 "call": true,
+"call_pct": null,
+"call_ytc": null,
+"est": [
+"put",
+"put_start_m",
+"call",
+"call_pct",
+"call_ytc"
+],
+"corrections": 0,
+"withdrawn": false
+},
+"00579980-CB-7": {
+"key": "00579980-CB-7",
+"rcept_no": "20261211000611",
+"first_dt": "2026-12-11",
+"corp": "아이티엠반도체",
+"corp_code": "00579980",
+"stock_code": "084850",
+"market": "코스닥",
+"kind": "CB",
+"round": "7",
+"amount_eok": 450.0,
+"coupon": 4.6,
+"ytm": 4.6,
+"maturity": "2056-12-23",
+"tenor_y": 30.0,
+"price": 6334.0,
+"refix_floor": null,
+"pay_date": "2026-12-23",
+"use": [
+"운영",
+"채무상환"
+],
+"method": "사모",
+"investors": [
+{
+"name": "오메가7 유한회사",
+"type": "기타법인",
+"group": "오메가7",
+"gps": [
+"오메가7"
+],
+"gp_src": "본인"
+}
+],
+"put": false,
+"put_start_m": null,
+"call": false,
+"call_pct": null,
+"call_ytc": null,
+"est": [
+"put",
+"put_start_m",
+"call",
+"call_pct",
+"call_ytc"
+],
+"corrections": 0,
+"withdrawn": false
+},
+"00579980-CB-8": {
+"key": "00579980-CB-8",
+"rcept_no": "20261211000612",
+"first_dt": "2026-12-11",
+"corp": "아이티엠반도체",
+"corp_code": "00579980",
+"stock_code": "084850",
+"market": "코스닥",
+"kind": "CB",
+"round": "8",
+"amount_eok": 250.0,
+"coupon": 4.6,
+"ytm": 4.6,
+"maturity": "2056-12-23",
+"tenor_y": 30.0,
+"price": 6334.0,
+"refix_floor": null,
+"pay_date": "2026-12-23",
+"use": [
+"운영",
+"채무상환"
+],
+"method": "사모",
+"investors": [
+{
+"name": "나이스페이먼츠 주식회사",
+"type": "기타법인",
+"group": "나이스페이먼츠",
+"gps": [
+"나이스페이먼츠"
+],
+"gp_src": "본인"
+}
+],
+"put": false,
+"put_start_m": null,
+"call": false,
 "call_pct": null,
 "call_ytc": null,
 "est": [
@@ -55948,7 +56042,11 @@
 "20261210000565",
 "20261210000679",
 "20261210000721",
-"20261211000347"
+"20261211000347",
+"20261211000443",
+"20261211000450",
+"20261211000611",
+"20261211000612"
 ],
 "event_corps_done": [
 "00101044",
