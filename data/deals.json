@@ -1,6 +1,6 @@
 {
 "version": 4,
-"updated": "2026-12-24 14:58",
+"updated": "2026-12-25 08:17",
 "backfill_done": true,
 "deals": {
 "01336762-CB-5": {
@@ -21812,7 +21812,7 @@
 },
 "00615723-CB-7": {
 "key": "00615723-CB-7",
-"rcept_no": "20261223000335",
+"rcept_no": "20261224000646",
 "first_dt": "2026-05-12",
 "corp": "MSDI",
 "corp_code": "00615723",
@@ -21820,14 +21820,14 @@
 "market": "코스닥",
 "kind": "CB",
 "round": "7",
-"amount_eok": 200.0,
-"coupon": 2.0,
-"ytm": 6.0,
-"maturity": "2029-12-24",
+"amount_eok": 100.0,
+"coupon": 4.0,
+"ytm": 8.0,
+"maturity": "2030-01-05",
 "tenor_y": 3.0,
 "price": 2954.0,
 "refix_floor": 70.0,
-"pay_date": "2026-12-24",
+"pay_date": "2027-01-05",
 "use": [],
 "method": null,
 "investors": [
@@ -21862,7 +21862,7 @@
 "call_pct",
 "call_ytc"
 ],
-"corrections": 5,
+"corrections": 6,
 "withdrawn": false
 },
 "00605522-CB-8": {
@@ -23694,7 +23694,18 @@
 ],
 "corrections": 0,
 "withdrawn": false,
-"stock_code": "217330"
+"stock_code": "217330",
+"adjustments": [
+{
+"dt": "2026-12-26",
+"before": 5445.0,
+"after": 3812.0,
+"reason": "- 상기 사항은 전환가액 조정사유에 의한 조정으로, 별도의 이사회를 개최하지 않았습니다.",
+"rcept_no": "20261224900888"
+}
+],
+"price_now": 3812.0,
+"price_now_dt": "2026-12-26"
 },
 "00453442-CB-3": {
 "key": "00453442-CB-3",
@@ -30671,10 +30682,17 @@
 "after": 9000.0,
 "reason": "자본감소(감자)에 따른 전환가액 조정",
 "rcept_no": "20261217900509"
+},
+{
+"dt": "2026-12-24",
+"before": 9000.0,
+"after": 6300.0,
+"reason": "시가 하락에 따른 전환가액 조정",
+"rcept_no": "20261224900750"
 }
 ],
-"price_now": 9000.0,
-"price_now_dt": "2026-12-17"
+"price_now": 6300.0,
+"price_now_dt": "2026-12-24"
 },
 "00842619-CB-6": {
 "key": "00842619-CB-6",
@@ -41366,7 +41384,7 @@
 },
 "00618410-CB-19": {
 "key": "00618410-CB-19",
-"rcept_no": "20261221000389",
+"rcept_no": "20261224000394",
 "first_dt": "2026-09-14",
 "corp": "KS인더스트리",
 "corp_code": "00618410",
@@ -41377,8 +41395,8 @@
 "amount_eok": 70.0,
 "coupon": 0.0,
 "ytm": 3.0,
-"maturity": "2029-12-24",
-"tenor_y": 3.0,
+"maturity": "2030-03-22",
+"tenor_y": 3.2,
 "price": 842.0,
 "refix_floor": 70.1,
 "pay_date": "2026-12-24",
@@ -41407,7 +41425,7 @@
 "call_pct",
 "call_ytc"
 ],
-"corrections": 1,
+"corrections": 2,
 "withdrawn": false
 },
 "01407158-CB-2": {
@@ -56494,6 +56512,150 @@
 ],
 "corrections": 0,
 "withdrawn": false
+},
+"00128546-CB-5": {
+"key": "00128546-CB-5",
+"rcept_no": "20261224000520",
+"first_dt": "2026-12-24",
+"corp": "삼천당제약",
+"corp_code": "00128546",
+"stock_code": "000250",
+"market": "코스닥",
+"kind": "CB",
+"round": "5",
+"amount_eok": 100.0,
+"coupon": 0.0,
+"ytm": 1.0,
+"maturity": "2030-01-05",
+"tenor_y": 3.0,
+"price": 191265.0,
+"refix_floor": null,
+"pay_date": "2027-01-05",
+"use": [
+"운영"
+],
+"method": "사모",
+"investors": [
+{
+"name": "Jane Street Global Trading, LLC",
+"type": "개인/기타",
+"group": "Jane Street Global Trading, LLC",
+"gps": [
+"Jane Street Global Trading, LLC"
+],
+"gp_src": "본인"
+}
+],
+"put": true,
+"put_start_m": null,
+"call": true,
+"call_pct": null,
+"call_ytc": null,
+"est": [
+"put",
+"put_start_m",
+"call",
+"call_pct",
+"call_ytc"
+],
+"corrections": 0,
+"withdrawn": false
+},
+"00128546-BW-6": {
+"key": "00128546-BW-6",
+"rcept_no": "20261224000523",
+"first_dt": "2026-12-24",
+"corp": "삼천당제약",
+"corp_code": "00128546",
+"stock_code": "000250",
+"market": "코스닥",
+"kind": "BW",
+"round": "6",
+"amount_eok": 230.0,
+"coupon": 0.0,
+"ytm": 1.0,
+"maturity": "2030-01-22",
+"tenor_y": 3.0,
+"price": 191265.0,
+"refix_floor": null,
+"pay_date": "2027-01-22",
+"use": [
+"운영"
+],
+"method": "사모",
+"investors": [
+{
+"name": "㈜푸른인베스트먼트",
+"type": "기타법인",
+"group": "푸른인베스트먼트",
+"gps": [
+"푸른인베스트먼트"
+],
+"gp_src": "본인"
+}
+],
+"put": true,
+"put_start_m": null,
+"call": true,
+"call_pct": null,
+"call_ytc": null,
+"est": [
+"put",
+"put_start_m",
+"call",
+"call_pct",
+"call_ytc"
+],
+"corrections": 0,
+"withdrawn": false
+},
+"00128546-BW-7": {
+"key": "00128546-BW-7",
+"rcept_no": "20261224000530",
+"first_dt": "2026-12-24",
+"corp": "삼천당제약",
+"corp_code": "00128546",
+"stock_code": "000250",
+"market": "코스닥",
+"kind": "BW",
+"round": "7",
+"amount_eok": 70.0,
+"coupon": 0.0,
+"ytm": 1.0,
+"maturity": "2030-01-22",
+"tenor_y": 3.0,
+"price": 191265.0,
+"refix_floor": null,
+"pay_date": "2027-01-22",
+"use": [
+"운영"
+],
+"method": "사모",
+"investors": [
+{
+"name": "㈜메리디안원자산운용",
+"type": "자산운용",
+"group": "메리디안원",
+"gps": [
+"메리디안원"
+],
+"gp_src": "이름"
+}
+],
+"put": true,
+"put_start_m": null,
+"call": true,
+"call_pct": null,
+"call_ytc": null,
+"est": [
+"put",
+"put_start_m",
+"call",
+"call_pct",
+"call_ytc"
+],
+"corrections": 0,
+"withdrawn": false
 }
 },
 "seen": [
@@ -57816,7 +57978,12 @@
 "20261223000774",
 "20261223000780",
 "20261223000782",
-"20261224000145"
+"20261224000145",
+"20261224000394",
+"20261224000520",
+"20261224000523",
+"20261224000530",
+"20261224000646"
 ],
 "event_corps_done": [
 "00101044",
@@ -57853,6 +58020,7 @@
 "00126186",
 "00126414",
 "00128032",
+"00128546",
 "00129989",
 "00130879",
 "00138242",
@@ -58592,7 +58760,9 @@
 "20261222900266",
 "20261222900308",
 "20261222900604",
-"20261223900480"
+"20261223900480",
+"20261224900750",
+"20261224900888"
 ],
 "prices": {
 "date": "2026-12-23",
@@ -58600,6 +58770,7 @@
 "900270": 1462.0,
 "900300": 1461.0,
 "000040": 1213.0,
+"000250": 188500.0,
 "000490": 3790.0,
 "0004V0": 4705.0,
 "000520": 7220.0,
