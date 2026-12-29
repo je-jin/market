@@ -1,6 +1,6 @@
 {
 "version": 4,
-"updated": "2026-12-29 13:23",
+"updated": "2026-12-29 22:30",
 "backfill_done": true,
 "deals": {
 "01336762-CB-5": {
@@ -25195,7 +25195,18 @@
 ],
 "corrections": 0,
 "withdrawn": false,
-"stock_code": "441270"
+"stock_code": "441270",
+"adjustments": [
+{
+"dt": "2026-12-29",
+"before": 9920.0,
+"after": 7936.0,
+"reason": "시가하락에 의한 전환가액 조정",
+"rcept_no": "20261229900634"
+}
+],
+"price_now": 7936.0,
+"price_now_dt": "2026-12-29"
 },
 "00152385-CB-31": {
 "key": "00152385-CB-31",
@@ -34052,7 +34063,7 @@
 },
 "01416642-CB-4": {
 "key": "01416642-CB-4",
-"rcept_no": "20261223000448",
+"rcept_no": "20261229000258",
 "first_dt": "2026-07-16",
 "corp": "다보링크",
 "corp_code": "01416642",
@@ -34093,7 +34104,7 @@
 "call_pct",
 "call_ytc"
 ],
-"corrections": 4,
+"corrections": 5,
 "withdrawn": false
 },
 "00122205-CB-37": {
@@ -54388,7 +54399,7 @@
 },
 "01416642-CB-5": {
 "key": "01416642-CB-5",
-"rcept_no": "20261223000455",
+"rcept_no": "20261229000250",
 "first_dt": "2026-12-08",
 "corp": "다보링크",
 "corp_code": "01416642",
@@ -54408,11 +54419,11 @@
 "method": null,
 "investors": [
 {
-"name": "비엠투자조합",
+"name": "케이투자조합",
 "type": "VC펀드",
-"group": "비엠",
+"group": "케이",
 "gps": [
-"비엠"
+"케이"
 ],
 "gp_src": "이름"
 }
@@ -54429,7 +54440,7 @@
 "call_pct",
 "call_ytc"
 ],
-"corrections": 3,
+"corrections": 4,
 "withdrawn": false
 },
 "00152862-EB-260": {
@@ -56772,6 +56783,54 @@
 ],
 "corrections": 0,
 "withdrawn": false
+},
+"00169048-CB-39": {
+"key": "00169048-CB-39",
+"rcept_no": "20261229000513",
+"first_dt": "2026-12-29",
+"corp": "HLB글로벌",
+"corp_code": "00169048",
+"stock_code": "003580",
+"market": "유가",
+"kind": "CB",
+"round": "39",
+"amount_eok": 41.0,
+"coupon": 0.0,
+"ytm": 0.0,
+"maturity": "2057-01-06",
+"tenor_y": 30.0,
+"price": 1157.0,
+"refix_floor": null,
+"pay_date": "2027-01-06",
+"use": [
+"타법인증권"
+],
+"method": "사모",
+"investors": [
+{
+"name": "에이치엘비 주식회사",
+"type": "기타법인",
+"group": "에이치엘비",
+"gps": [
+"에이치엘비"
+],
+"gp_src": "본인"
+}
+],
+"put": true,
+"put_start_m": null,
+"call": true,
+"call_pct": null,
+"call_ytc": 0.0,
+"est": [
+"put",
+"put_start_m",
+"call",
+"call_pct",
+"call_ytc"
+],
+"corrections": 0,
+"withdrawn": false
 }
 },
 "seen": [
@@ -58103,7 +58162,10 @@
 "20261228000361",
 "20261228000517",
 "20261228000536",
-"20261228000574"
+"20261228000574",
+"20261229000250",
+"20261229000258",
+"20261229000513"
 ],
 "event_corps_done": [
 "00101044",
@@ -58887,7 +58949,8 @@
 "20261228900363",
 "20261228900495",
 "20261228900592",
-"20261228900611"
+"20261228900611",
+"20261229900634"
 ],
 "prices": {
 "date": "2026-12-28",
