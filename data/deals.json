@@ -1,6 +1,6 @@
 {
 "version": 4,
-"updated": "2026-12-31 12:00",
+"updated": "2026-12-31 22:05",
 "backfill_done": true,
 "deals": {
 "01336762-CB-5": {
@@ -30718,10 +30718,17 @@
 "after": 6300.0,
 "reason": "시가 하락에 따른 전환가액 조정",
 "rcept_no": "20261224900750"
+},
+{
+"dt": "2026-12-31",
+"before": 6300.0,
+"after": 5829.0,
+"reason": "직전 전환가액 및 시가를 하회하는 발행가액으로 유상증자를 시행함에 따른 전환가액 조정",
+"rcept_no": "20261231900340"
 }
 ],
-"price_now": 6300.0,
-"price_now_dt": "2026-12-24"
+"price_now": 5829.0,
+"price_now_dt": "2026-12-31"
 },
 "00842619-CB-6": {
 "key": "00842619-CB-6",
@@ -55498,7 +55505,7 @@
 },
 "00766106-CB-15": {
 "key": "00766106-CB-15",
-"rcept_no": "20261218000486",
+"rcept_no": "20261231000498",
 "first_dt": "2026-12-18",
 "corp": "엣지파운드리",
 "corp_code": "00766106",
@@ -55539,7 +55546,7 @@
 "call_pct",
 "call_ytc"
 ],
-"corrections": 0,
+"corrections": 1,
 "withdrawn": false
 },
 "00997812-CB-6": {
@@ -56120,7 +56127,7 @@
 },
 "00125974-CB-73": {
 "key": "00125974-CB-73",
-"rcept_no": "20261222000655",
+"rcept_no": "20261231000319",
 "first_dt": "2026-12-22",
 "corp": "삼부토건",
 "corp_code": "00125974",
@@ -56131,15 +56138,13 @@
 "amount_eok": 100.0,
 "coupon": 3.0,
 "ytm": 4.0,
-"maturity": "2029-12-31",
-"tenor_y": 3.0,
+"maturity": "2030-01-22",
+"tenor_y": 3.1,
 "price": 1000.0,
 "refix_floor": null,
 "pay_date": "2026-12-31",
-"use": [
-"운영"
-],
-"method": "사모",
+"use": [],
+"method": null,
 "investors": [
 {
 "name": "아크조합 제1호",
@@ -56163,7 +56168,7 @@
 "call_pct",
 "call_ytc"
 ],
-"corrections": 0,
+"corrections": 1,
 "withdrawn": false
 },
 "00252269-CB-10": {
@@ -56262,7 +56267,7 @@
 },
 "00125974-CB-74": {
 "key": "00125974-CB-74",
-"rcept_no": "20261223000517",
+"rcept_no": "20261231000360",
 "first_dt": "2026-12-23",
 "corp": "삼부토건",
 "corp_code": "00125974",
@@ -56278,10 +56283,8 @@
 "price": 1000.0,
 "refix_floor": null,
 "pay_date": "2027-01-22",
-"use": [
-"운영"
-],
-"method": "사모",
+"use": [],
+"method": null,
 "investors": [
 {
 "name": "골든키투자조합",
@@ -56305,7 +56308,7 @@
 "call_pct",
 "call_ytc"
 ],
-"corrections": 0,
+"corrections": 1,
 "withdrawn": false
 },
 "00111704-CB-9": {
@@ -56827,6 +56830,98 @@
 "call": true,
 "call_pct": null,
 "call_ytc": 0.0,
+"est": [
+"put",
+"put_start_m",
+"call",
+"call_pct",
+"call_ytc"
+],
+"corrections": 0,
+"withdrawn": false
+},
+"00896753-CB-12": {
+"key": "00896753-CB-12",
+"rcept_no": "20261231000512",
+"first_dt": "2026-12-31",
+"corp": "에코글로우",
+"corp_code": "00896753",
+"stock_code": "159910",
+"market": "코스닥",
+"kind": "CB",
+"round": "12",
+"amount_eok": 40.0,
+"coupon": 2.0,
+"ytm": 6.0,
+"maturity": "2028-01-22",
+"tenor_y": 3.0,
+"price": 616.0,
+"refix_floor": 70.1,
+"pay_date": "2025-01-22",
+"use": [],
+"method": null,
+"investors": [
+{
+"name": "(주)상상인저축은행",
+"type": "은행",
+"group": "상상인저축은행",
+"gps": [
+"상상인저축은행"
+],
+"gp_src": "본인"
+}
+],
+"put": true,
+"put_start_m": 12,
+"call": true,
+"call_pct": 50.0,
+"call_ytc": 7.0,
+"est": [
+"put",
+"put_start_m",
+"call",
+"call_pct",
+"call_ytc"
+],
+"corrections": 0,
+"withdrawn": false
+},
+"00896753-CB-15": {
+"key": "00896753-CB-15",
+"rcept_no": "20261231000520",
+"first_dt": "2026-12-31",
+"corp": "에코글로우",
+"corp_code": "00896753",
+"stock_code": "159910",
+"market": "코스닥",
+"kind": "CB",
+"round": "15",
+"amount_eok": 20.0,
+"coupon": 2.0,
+"ytm": 6.0,
+"maturity": "2028-12-16",
+"tenor_y": 3.0,
+"price": 759.0,
+"refix_floor": 70.1,
+"pay_date": "2025-12-16",
+"use": [],
+"method": null,
+"investors": [
+{
+"name": "권 두 홍",
+"type": "개인/기타",
+"group": "권 두 홍",
+"gps": [
+"권 두 홍"
+],
+"gp_src": "본인"
+}
+],
+"put": true,
+"put_start_m": 12,
+"call": true,
+"call_pct": 50.0,
+"call_ytc": 7.0,
 "est": [
 "put",
 "put_start_m",
@@ -58172,7 +58267,12 @@
 "20261229000258",
 "20261229000513",
 "20261230000888",
-"20261230001055"
+"20261230001055",
+"20261231000319",
+"20261231000360",
+"20261231000498",
+"20261231000512",
+"20261231000520"
 ],
 "event_corps_done": [
 "00101044",
@@ -58958,7 +59058,8 @@
 "20261228900592",
 "20261228900611",
 "20261229900634",
-"20261230900643"
+"20261230900643",
+"20261231900340"
 ],
 "prices": {
 "date": "2026-12-29",
